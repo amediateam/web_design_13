@@ -1,0 +1,59 @@
+name: V8.1 targeted hydration proxy, headers, bundle and root fault
+on:
+  push:
+    branches: [recovery/production-audit]
+permissions:
+  contents: read
+jobs:
+  closing:
+    if: contains(github.event.head_commit.message, '[v81-close]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 8197f2d250cb728054d1dbdc99987ac3d03d52f9
+          path: historical/v8-source
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build independent baseline, candidate and root fault fixture
+        run: |
+          mkdir -p historical/root-fault
+          cp -a apps/next/. historical/root-fault/
+          cat > historical/root-fault/src/components/RootFaultFixture.jsx <<'EOF'
+          'use client';
+          import {useState} from 'react';
+          export default function RootFaultFixture(){const [bad,setBad]=useState(false);if(bad)throw Error('Isolated synthetic root failure');return <button onClick={()=>setBad(true)}>Trigger root failure</button>}
+          EOF
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('historical/root-fault/src/app/layout.jsx')
+          s=p.read_text()
+          s="import RootFaultFixture from '../components/RootFaultFixture.jsx';\n"+s
+          s=s.replace('<body>','<body><RootFaultFixture/>')
+          p.write_text(s)
+          PY
+          (cd historical/v8-source/apps/next && npm ci --no-audit --no-fund && npm run build)
+          (cd apps/next && npm ci --no-audit --no-fund && npm run build)
+          (cd historical/root-fault && npm ci --no-audit --no-fund && npm run build)
+      - run: npx playwright install --with-deps chromium
+        working-directory: apps/next
+      - name: Run closing probe
+        run: |
+          (cd historical/v8-source/apps/next && exec npm run start -- --hostname 127.0.0.1 --port 4174) >/tmp/v81-close-old.log 2>&1 &
+          old=$!
+          (cd apps/next && exec npm run start -- --hostname 127.0.0.1 --port 4173) >/tmp/v81-close-new.log 2>&1 &
+          new=$!
+          (cd historical/root-fault && exec npm run start -- --hostname 127.0.0.1 --port 4176) >/tmp/v81-close-fault.log 2>&1 &
+          fault=$!
+          trap 'kill "$old" "$new" "$fault" 2>/dev/null || true' EXIT
+          for port in 4173 4174 4176; do for i in $(seq 1 30); do if curl -fsS http://127.0.0.1:$port/ >/dev/null; then break; fi; sleep 1; done; done
+          cd apps/next
+          node scripts/v81-closing-probe.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v81-closing-evidence
+          path: audit-output/v81-closing/
