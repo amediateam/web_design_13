@@ -21,3 +21,19 @@
 @media (prefers-reduced-motion: reduce) {
   [role="tab"], [aria-label="Billing period"] button, .header .nav a { transition: none; }
 }
+
+/* V5.1: independent H1 model consistent with six archived late-phase samples.
+   Only observed routes; no extrapolation to other solution pages. */
+@keyframes lab-rise {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  h1[data-rise] { animation: lab-rise 900ms cubic-bezier(.22,1,.36,1) both; }
+  h1[data-rise="portal"] { animation-delay: 100ms; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  h1[data-rise] { animation: none; }
+}

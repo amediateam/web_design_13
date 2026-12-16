@@ -1,0 +1,59 @@
+name: V5.1 archive-only timeline and protected replay
+on:
+  push:
+    branches: [recovery/production-audit]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  acceptance:
+    if: contains(github.event.head_commit.message, '[v51-run]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/v51-archive.mjs
+      - uses: actions/download-artifact@v4
+        with:
+          name: v41-final-evidence
+          run-id: 49721648963
+          github-token: ${{ github.token }}
+          path: historical/v41
+      - run: npm ci --no-audit --no-fund
+        working-directory: apps/next
+      - run: npm test
+        working-directory: apps/next
+      - run: npm run build
+        working-directory: apps/next
+      - run: npx playwright install --with-deps chromium
+        working-directory: apps/next
+      - run: npm run test:browser
+        working-directory: apps/next
+      - name: Protected archive replay
+        working-directory: apps/next
+        run: |
+          npm run start -- --hostname 127.0.0.1 --port 4173 >/tmp/v51-next.log 2>&1 &
+          trap 'kill $! 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do if curl -fsS http://127.0.0.1:4173/ >/dev/null; then break; fi; sleep 1; done
+          node scripts/v5-replay.mjs
+      - name: Preserve archived analysis
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add evidence/v51-measured
+          git commit -m "V5.1 preserve archived target, oracle and scroll registries"
+          git push origin HEAD:recovery/production-audit
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v51-evidence
+          path: |
+            evidence/v51-measured/
+            audit-output/v5/
+            apps/next/test-results/

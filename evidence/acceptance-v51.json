@@ -1,0 +1,17 @@
+{
+  "baseline": "ec4f4cda46c9adbb95cc86b3ed24b6b8a2a7977b",
+  "historicalTests": 121,
+  "archivedH1": 48,
+  "archivedPng": 16,
+  "archivedMAE": 0.12526204442820832,
+  "originalRequests": 0,
+  "archiveAnalysis": "PENDING_CI",
+  "integration": "PENDING_CI",
+  "originalKeyframes": "HOLD_EXACT_SOURCE",
+  "originalScrollController": "HOLD",
+  "originalHeader": "HOLD",
+  "originalFAQ": "HOLD",
+  "originalMenuClose": "HOLD",
+  "originalReducedMotion": "HOLD",
+  "deployment": "NOT_RUN"
+}

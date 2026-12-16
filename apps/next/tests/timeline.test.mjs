@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {riseState,riseProgress} from '../src/utils/timelineOracle.js';
+test('rise oracle endpoints and delay',()=>{assert.deepEqual(riseState(0),{opacity:0,y:12});assert.deepEqual(riseState(100,100),{opacity:0,y:12});assert.deepEqual(riseState(1000,100),{opacity:1,y:0})});
+test('rise oracle monotonic bounded',()=>{let last=0;for(let t=0;t<=900;t++){const p=riseProgress(t);assert.ok(p>=last&&p<=1);last=p}});
+test('six archived late phase samples agree within serialized precision',()=>{for(const [t,d,o,y] of [[516.626,0,.979324,.248115],[499.945,100,.940428,.714865],[599.905,0,.991577,.101074],[716.671,0,.998433,.0188091],[766.705,0,.999443,.00667862],[816.703,0,.999874,.00151168]]){const s=riseState(t,d);assert.ok(Math.abs(s.opacity-o)<=1e-6);assert.ok(Math.abs(s.y-y)<=1e-6)}});
