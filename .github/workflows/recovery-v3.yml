@@ -1,0 +1,76 @@
+name: V3 semantic acceptance
+on:
+  push:
+    branches: [recovery/production-audit]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  semantic:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[v3-run]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: recovery/production-audit
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          name: v1-discovery-metadata
+          run-id: 49716084959
+          github-token: ${{ github.token }}
+          path: historical/v1
+      - uses: actions/download-artifact@v4
+        with:
+          name: v2-public-architecture
+          run-id: 49716669470
+          github-token: ${{ github.token }}
+          path: historical/v2
+      - uses: actions/download-artifact@v4
+        with:
+          name: v2-next-evidence
+          run-id: 49716669470
+          github-token: ${{ github.token }}
+          path: historical/next
+      - run: node scripts/v3-history.mjs
+      - name: Commit verified historical lock and metadata
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add apps/next/package-lock.json evidence/v3-history evidence/v3-module-candidate-registry.json
+          if ! git diff --cached --quiet; then
+            git commit -m "V3 preserve exact V2 lock and historical registries"
+            git push origin HEAD:recovery/production-audit
+          fi
+      - run: npm ci --no-audit --no-fund
+        working-directory: apps/next
+      - run: npm test
+        working-directory: apps/next
+      - run: npm run build
+        working-directory: apps/next
+      - run: npx playwright install --with-deps chromium
+        working-directory: apps/next
+      - run: npm run test:browser
+        working-directory: apps/next
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v3-local-evidence
+          path: |
+            apps/next/test-results/
+            apps/next/package-lock.json
+            evidence/v3-history/
+            evidence/v3-module-candidate-registry.json
+      - run: python scripts/discover-v3.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v3-public-structure
+          path: audit-output/v3-public-structure.json

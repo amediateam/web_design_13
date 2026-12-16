@@ -1,0 +1,122 @@
+[
+  {
+    "id": "C01",
+    "file": "apps/next/src/app/layout.jsx",
+    "role": "shared shell",
+    "boundary": "server",
+    "implementation": "INDEPENDENT_V1_V2_REFACTOR",
+    "originalIdentity": "HOLD"
+  },
+  {
+    "id": "C02",
+    "file": "apps/next/src/components/Header.jsx",
+    "role": "navigation",
+    "boundary": "client",
+    "implementation": "INDEPENDENT_V1_V2_REFACTOR",
+    "originalIdentity": "HOLD"
+  },
+  {
+    "id": "C03",
+    "file": "apps/next/src/components/Footer.jsx",
+    "role": "footer",
+    "boundary": "server",
+    "implementation": "INDEPENDENT_V1_V2_REFACTOR",
+    "originalIdentity": "HOLD"
+  },
+  {
+    "id": "C04",
+    "file": "apps/next/src/components/home/HomeHero.jsx",
+    "role": "hero",
+    "boundary": "server",
+    "implementation": "INDEPENDENT_V1_V2_REFACTOR",
+    "originalIdentity": "HOLD"
+  },
+  {
+    "id": "C05",
+    "file": "apps/next/src/components/DemoTabs.jsx",
+    "role": "use cases",
+    "boundary": "client",
+    "implementation": "INDEPENDENT_V1_V2_REFACTOR",
+    "originalIdentity": "HOLD"
+  },
+  {
+    "id": "C06",
+    "file": "apps/next/src/components/solution/SolutionHero.jsx",
+    "role": "solution hero",
+    "boundary": "server",
+    "implementation": "INDEPENDENT_V1_V2_REFACTOR",
+    "originalIdentity": "HOLD"
+  },
+  {
+    "id": "C07",
+    "file": "apps/next/src/components/Section.jsx",
+    "role": "section and cards",
+    "boundary": "server-compatible",
+    "implementation": "INDEPENDENT_V1_V2_REFACTOR",
+    "originalIdentity": "HOLD"
+  },
+  {
+    "id": "C08",
+    "file": "apps/next/src/components/FAQ.jsx",
+    "role": "FAQ",
+    "boundary": "server",
+    "implementation": "INDEPENDENT_V1_V2_REFACTOR",
+    "originalIdentity": "HOLD"
+  },
+  {
+    "id": "C09",
+    "file": "apps/next/src/components/CTA.jsx",
+    "role": "local CTA",
+    "boundary": "server",
+    "implementation": "INDEPENDENT_V1_V2_REFACTOR",
+    "originalIdentity": "HOLD"
+  },
+  {
+    "id": "C10",
+    "file": "apps/next/src/components/pricing/BillingPlans.jsx",
+    "role": "billing",
+    "boundary": "client",
+    "implementation": "INDEPENDENT_V1_V2_REFACTOR",
+    "originalIdentity": "HOLD"
+  },
+  {
+    "id": "C11",
+    "file": "apps/next/src/components/demos/Frame.jsx",
+    "role": "demo Frame",
+    "boundary": "server-compatible",
+    "implementation": "INDEPENDENT_V1_V2_REFACTOR",
+    "originalIdentity": "HOLD"
+  },
+  {
+    "id": "C12",
+    "file": "apps/next/src/components/demos/Portal.jsx",
+    "role": "demo Portal",
+    "boundary": "server-compatible",
+    "implementation": "INDEPENDENT_V1_V2_REFACTOR",
+    "originalIdentity": "HOLD"
+  },
+  {
+    "id": "C13",
+    "file": "apps/next/src/components/demos/Orders.jsx",
+    "role": "demo Orders",
+    "boundary": "client",
+    "implementation": "INDEPENDENT_V1_V2_REFACTOR",
+    "originalIdentity": "HOLD"
+  },
+  {
+    "id": "C14",
+    "file": "apps/next/src/components/demos/Partners.jsx",
+    "role": "demo Partners",
+    "boundary": "client",
+    "implementation": "INDEPENDENT_V1_V2_REFACTOR",
+    "originalIdentity": "HOLD"
+  },
+  {
+    "id": "C15",
+    "file": "apps/next/src/components/demos/Sources.jsx",
+    "role": "demo Sources",
+    "boundary": "server-compatible",
+    "implementation": "INDEPENDENT_V1_V2_REFACTOR",
+    "originalIdentity": "HOLD"
+  }
+]

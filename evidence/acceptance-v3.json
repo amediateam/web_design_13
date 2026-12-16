@@ -1,0 +1,13 @@
+{
+  "baseline": "PASS_HISTORICAL",
+  "lockfile": "PENDING_CI_IMPORT",
+  "historicalEvidence": "PENDING_CI_IMPORT",
+  "localNext": "PENDING_CI",
+  "publicStructure": "PENDING_CI",
+  "originalModuleIdentity": "HOLD",
+  "originalInteractionParity": "HOLD",
+  "originalVisualParity": "HOLD",
+  "originalAPI": "HOLD",
+  "yearlyPrice": "HOLD",
+  "deployment": "NOT_RUN"
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "I01",
+    "area": "Home tabs",
+    "behavior": "tab selection and keyboard",
+    "source": "V1 public controls",
+    "localAcceptance": "PENDING_CI",
+    "originalRuntime": "HOLD"
+  },
+  {
+    "id": "I02",
+    "area": "Search",
+    "behavior": "local filtering",
+    "source": "synthetic fixture",
+    "localAcceptance": "PENDING_CI",
+    "originalRuntime": "HOLD"
+  },
+  {
+    "id": "I03",
+    "area": "Partner task",
+    "behavior": "local completion",
+    "source": "synthetic fixture",
+    "localAcceptance": "PENDING_CI",
+    "originalRuntime": "HOLD"
+  },
+  {
+    "id": "I04",
+    "area": "Billing",
+    "behavior": "monthly/yearly selector",
+    "source": "V1 public controls; annual values HOLD",
+    "localAcceptance": "PENDING_CI",
+    "originalRuntime": "HOLD"
+  },
+  {
+    "id": "I05",
+    "area": "Mobile menu",
+    "behavior": "open/close",
+    "source": "local implementation",
+    "localAcceptance": "PENDING_CI",
+    "originalRuntime": "HOLD"
+  },
+  {
+    "id": "I06",
+    "area": "FAQ",
+    "behavior": "native details toggle",
+    "source": "local implementation",
+    "localAcceptance": "PENDING_CI",
+    "originalRuntime": "HOLD"
+  },
+  {
+    "id": "I07",
+    "area": "CTA",
+    "behavior": "local navigation",
+    "source": "local implementation",
+    "localAcceptance": "PENDING_CI",
+    "originalRuntime": "HOLD"
+  },
+  {
+    "id": "I08",
+    "area": "Skip link",
+    "behavior": "keyboard access",
+    "source": "local accessibility improvement",
+    "localAcceptance": "PENDING_CI",
+    "originalRuntime": "HOLD"
+  },
+  {
+    "id": "I09",
+    "area": "Status filter",
+    "behavior": "local filtering",
+    "source": "synthetic fixture",
+    "localAcceptance": "PENDING_CI",
+    "originalRuntime": "HOLD"
+  }
+]

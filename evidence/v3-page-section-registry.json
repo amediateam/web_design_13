@@ -1,0 +1,89 @@
+[
+  {
+    "path": "/",
+    "localSections": [
+      "home-hero",
+      "home-examples",
+      "home-process",
+      "home-capabilities",
+      "home-next"
+    ],
+    "originalSectionMapping": "HOLD",
+    "source": "local V2 behavior retained; original coarse counts separate"
+  },
+  {
+    "path": "/customer-portals",
+    "localSections": [
+      "solution-hero",
+      "solution-capabilities",
+      "faq",
+      "solution-next"
+    ],
+    "originalSectionMapping": "HOLD",
+    "source": "local V2 behavior retained; original coarse counts separate"
+  },
+  {
+    "path": "/internal-tools",
+    "localSections": [
+      "solution-hero",
+      "solution-capabilities",
+      "faq",
+      "solution-next"
+    ],
+    "originalSectionMapping": "HOLD",
+    "source": "local V2 behavior retained; original coarse counts separate"
+  },
+  {
+    "path": "/partner-apps",
+    "localSections": [
+      "solution-hero",
+      "solution-capabilities",
+      "faq",
+      "solution-next"
+    ],
+    "originalSectionMapping": "HOLD",
+    "source": "local V2 behavior retained; original coarse counts separate"
+  },
+  {
+    "path": "/pricing",
+    "localSections": [
+      "pricing-plans",
+      "faq"
+    ],
+    "originalSectionMapping": "HOLD",
+    "source": "local V2 behavior retained; original coarse counts separate"
+  },
+  {
+    "path": "/airtable",
+    "localSections": [
+      "solution-hero",
+      "solution-capabilities",
+      "faq",
+      "solution-next"
+    ],
+    "originalSectionMapping": "HOLD",
+    "source": "local V2 behavior retained; original coarse counts separate"
+  },
+  {
+    "path": "/google-sheets",
+    "localSections": [
+      "solution-hero",
+      "solution-capabilities",
+      "faq",
+      "solution-next"
+    ],
+    "originalSectionMapping": "HOLD",
+    "source": "local V2 behavior retained; original coarse counts separate"
+  },
+  {
+    "path": "/data-sources",
+    "localSections": [
+      "solution-hero",
+      "solution-capabilities",
+      "faq",
+      "solution-next"
+    ],
+    "originalSectionMapping": "HOLD",
+    "source": "local V2 behavior retained; original coarse counts separate"
+  }
+]

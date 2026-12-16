@@ -1,2 +1,2 @@
-export function Section({eyebrow,title,children,id}){return <section id={id} className="section">{eyebrow&&<p className="eyebrow">{eyebrow}</p>}<h2>{title}</h2>{children}</section>}
+export function Section({eyebrow,title,children,id,sectionKey}){return <section id={id} data-section={sectionKey} className="section">{eyebrow&&<p className="eyebrow">{eyebrow}</p>}<h2>{title}</h2>{children}</section>}
 export function Cards({items}){return <div className="cards">{items.map((item,i)=><article className="card" key={typeof item==='string'?item:item.title}><span className="number">{String(i+1).padStart(2,'0')}</span><h3>{typeof item==='string'?item:item.title}</h3>{typeof item!=='string'&&<p>{item.text}</p>}</article>)}</div>}

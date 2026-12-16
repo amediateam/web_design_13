@@ -1,0 +1,1 @@
+export default function Frame({title,children}){return <div className="demo"><div className="demo-bar"><span className="dots">● ● ●</span><b>{title}</b><span>Demo</span></div><div className="demo-body">{children}</div></div>}
