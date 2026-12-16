@@ -1,0 +1,19 @@
+{
+  "baseline": "a9cc5ed01e1960fc6895e2dabdbe467f98a63203",
+  "historicalTests": 134,
+  "geometryChecks": 1512,
+  "adaptiveChecks": 44,
+  "responsiveProfiles": 168,
+  "protectedPng": 16,
+  "h1Matches": 48,
+  "labComparisons": 174,
+  "mae": 0.12526204442820832,
+  "originalRequests": 0,
+  "archiveAnalysis": "PENDING_CI",
+  "candidateAcceptance": "PENDING_CI",
+  "defaultIntegration": "UNCHANGED",
+  "originalVisualParity": "HOLD",
+  "originalHoldout": "HOLD",
+  "deployment": "NOT_RUN",
+  "v8": "NOT_STARTED"
+}

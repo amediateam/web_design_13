@@ -1,0 +1,26 @@
+{
+  "scope": "Archive-only independent layout hypotheses; no new original traffic",
+  "baseline": "a9cc5ed01e1960fc6895e2dabdbe467f98a63203",
+  "calibration": [
+    "/airtable",
+    "/google-sheets"
+  ],
+  "routeValidation": [
+    "/customer-portals",
+    "/internal-tools",
+    "/partner-apps",
+    "/data-sources"
+  ],
+  "protected": "16 exact static PNG and 48 H1; unchanged default, V6 grid contract protected",
+  "method": "Choose by two calibration route strict gates and mean MAE, then report four route validation results; no tuning after validation. All routes were historically available, no independent original holdout.",
+  "candidateGates": [
+    "Per-route MAE <= V4.1 accepted final MAE (not looser historic threshold)",
+    "H1 size/weight/leading preserved",
+    "No root overflow, notice and content counts preserved",
+    "H1 L1 geometry error not increased",
+    "All 6 routes for shared candidate",
+    "No default integration without full V6 responsive and protected PNG replay"
+  ],
+  "originalHoldout": "HOLD",
+  "componentROI": "Fixed original and baseline local boxes; overlapping diagnostics not additive; out-of-frame excluded from pixel claims"
+}
