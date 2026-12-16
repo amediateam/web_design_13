@@ -1,0 +1,77 @@
+name: V8 local production hardening and paired audit
+on:
+  push:
+    branches: [recovery/production-audit]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    if: contains(github.event.head_commit.message, '[v8-audit]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 90b210337e05c5e98247404d87c07b524deb8c56
+          path: historical/v8-source
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          name: v4-design-evidence
+          run-id: 49718528343
+          github-token: ${{ github.token }}
+          path: historical/v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: v41-final-evidence
+          run-id: 49721648963
+          github-token: ${{ github.token }}
+          path: historical/v41
+      - uses: actions/download-artifact@v4
+        with:
+          name: v7-visual-evidence
+          run-id: 49732432998
+          github-token: ${{ github.token }}
+          path: historical/v7
+      - uses: actions/download-artifact@v4
+        with:
+          name: v71-renderer-evidence
+          run-id: 49742908235
+          github-token: ${{ github.token }}
+          path: historical/v71-first
+      - run: npm install --prefix historical/audit-tools --no-audit --no-fund --save-exact lighthouse@12.6.0 axe-core@4.10.3
+      - run: npm ci --no-audit --no-fund && npm run build
+        working-directory: historical/v8-source/apps/next
+      - run: npm ci --no-audit --no-fund && npm test && npm run build
+        working-directory: apps/next
+      - run: npx playwright install --with-deps chromium
+        working-directory: apps/next
+      - run: npm run test:browser
+        working-directory: apps/next
+      - name: Paired browser audit and protected replay
+        run: |
+          (cd historical/v8-source/apps/next && exec npm run start -- --hostname 127.0.0.1 --port 4174) >/tmp/v8-old.log 2>&1 &
+          old=$!
+          (cd apps/next && exec npm run start -- --hostname 127.0.0.1 --port 4173) >/tmp/v8-new.log 2>&1 &
+          new=$!
+          trap 'kill "$old" "$new" 2>/dev/null || true' EXIT
+          for port in 4173 4174; do for i in $(seq 1 30); do if curl -fsS http://127.0.0.1:$port/ >/dev/null; then break; fi; sleep 1; done; done
+          cd apps/next
+          node scripts/v5-replay.mjs
+          node scripts/v8-candidate-replay.mjs
+          node scripts/v8-browser-audit.mjs
+          node scripts/v8-lighthouse.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v8-hardening-evidence
+          path: |
+            audit-output/v8/
+            audit-output/v8-candidate/
+            audit-output/v5/
+            apps/next/test-results/
+            historical/audit-tools/package-lock.json

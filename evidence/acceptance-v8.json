@@ -1,0 +1,20 @@
+{
+  "baseline": "90b210337e05c5e98247404d87c07b524deb8c56",
+  "protected": {
+    "tests": 141,
+    "geometry": 1680,
+    "adaptive": 45,
+    "defaultPNG": 16,
+    "unchangedMatrixPNG": 38,
+    "h1": 48,
+    "cleanMatches": 24,
+    "rasterCaptures": 60,
+    "independentRGB": 180,
+    "defaultMAE": 0.12526204442820832,
+    "candidateMAE": 0.12000284883896437
+  },
+  "status": "PENDING_CI",
+  "scope": "Local hardening; historical archive exact 14/16 remains HOLD; no original requests",
+  "deployment": "NOT_RUN",
+  "v9": "NOT_STARTED"
+}
