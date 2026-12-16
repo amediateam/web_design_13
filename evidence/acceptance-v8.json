@@ -13,7 +13,7 @@
     "defaultMAE": 0.12526204442820832,
     "candidateMAE": 0.12000284883896437
   },
-  "status": "PASS_FUNCTIONAL_VISUAL_BROWSER_AUDIT__LIGHTHOUSE_RETEST_PENDING",
+  "status": "PASS_SCOPED_LOCAL_HARDENING_AND_PROTECTED_REPLAY__PERFORMANCE_AND_FINAL_PRODUCTION_HOLD",
   "scope": "Local hardening; historical archive exact 14/16 remains HOLD; no original requests",
   "deployment": "NOT_RUN",
   "v9": "NOT_STARTED",
@@ -47,7 +47,65 @@
     "blockedExternal": 0
   },
   "lighthouse": {
-    "status": "PENDING_TARGETED_RETEST",
-    "reason": "ERR_MODULE_NOT_FOUND incorrect module-relative path, no Lighthouse results from first run"
+    "status": "PASS_MEASUREMENT__OPTIMIZATION_HOLD",
+    "run": 49747040209,
+    "artifact": 16974898544,
+    "sha256": "97b5334cfb993733eafc1f0d37687f3ac36108af448b7d8b0a37a8c985720654",
+    "trials": 12,
+    "medianPerformance": 99,
+    "medianTBT": {
+      "home": [
+        24,
+        51
+      ],
+      "airtable": [
+        26,
+        51
+      ]
+    },
+    "medianLCP": {
+      "home": [
+        2057.2324,
+        2057.8585
+      ],
+      "airtable": [
+        2060.6387,
+        2058.4771
+      ]
+    },
+    "cls": 0
+  },
+  "preservation": {
+    "baselineFiles": 255,
+    "identical": 251,
+    "changed": 4,
+    "priorEvidenceFiles": 106,
+    "priorEvidenceIdentical": 106,
+    "lockBlob": "a13d05c7f656fc1458455b1c9d71cccec21bddb6",
+    "viteChanges": 0,
+    "defaultExact": 16,
+    "candidateCleanExact": 16,
+    "fullResponsiveMatrix": "HISTORICAL_ACCEPTED_NOT_REPEATED",
+    "originalArchiveGate": "HOLD_14_OF_16"
+  },
+  "gates": {
+    "functional": "PASS_147_OF_147",
+    "securityHeaders": "PASS_LOCAL_18_OF_18",
+    "browserCSP": "PASS_SAMPLED",
+    "accessibility": "PASS_AUTOMATED_SCOPE_ONLY",
+    "contrast": "HOLD_44_INCOMPLETE",
+    "headingOrder": "HOLD",
+    "favicon": "HOLD_404",
+    "seo": "PASS_INTENTIONAL_LAB_NOINDEX",
+    "publicSEO": "HOLD",
+    "errorBoundary": "IMPLEMENTED_BUILD_PASS_FAULT_INJECTION_HOLD",
+    "performance": "HOLD_TBT_AND_LIGHTHOUSE_TRANSFER_REGRESSION",
+    "memory": "MEASURED_SHORT_SESSION_LEAK_HOLD",
+    "hydration": "PASS_FUNCTIONAL_TIMING_HOLD",
+    "productionInfrastructure": "HOLD",
+    "dependencyVulnerabilityAudit": "NOT_RUN_HOLD",
+    "originalParity": "HOLD",
+    "deployment": "NOT_RUN",
+    "v9": "NOT_STARTED"
   }
 }

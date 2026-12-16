@@ -1,0 +1,224 @@
+{
+  "run": 49746330740,
+  "artifact": 16975390349,
+  "artifactSha256": "4ffe6820886922a81c0cdd9336f9f920ae1240c168fc4ab0acd1c117255d6e8f",
+  "performanceTrials": 24,
+  "accessibilityProfiles": 32,
+  "securityResponses": 36,
+  "memoryTrials": 6,
+  "originalRequests": 0,
+  "blockedExternal": 0,
+  "observedJSExceptions": 0,
+  "cspViolations": 0,
+  "clsNonzero": 0,
+  "observedLongTasks": 0,
+  "registrySha256": {
+    "performance": "af99df60e7c0563abd2b460d3fa51c815cdb9ab61f17d9204dfb5e8347d2b8c3",
+    "accessibility": "fba50ede559a4d0f0ea32062466ca3a877550d766a9714dfa11fd241c24b99f3",
+    "security": "6e6ba0bd6306da67783fd8320f51a48b9b52c48c9148ffce2e0acdbf3fbc8f9e",
+    "memory": "bc7dff55130a2c949cebf06637b0bd5b9462369c60024c54a1bcf4653f031919",
+    "bundle": "6171400715d8a44389d9c21773501f0539a9a775d187f98190ec385d3ca4d69c",
+    "summary": "0fd4fb55ac08e5f3dbb0326f3abd905635c83da22162f54714fd86cb887a18af"
+  },
+  "rows": [
+    {
+      "path": "/",
+      "baseline": {
+        "lcp": [
+          132,
+          72,
+          72
+        ],
+        "action": [
+          64,
+          45,
+          55
+        ],
+        "transfer": 176869
+      },
+      "candidate": {
+        "lcp": [
+          68,
+          76,
+          72
+        ],
+        "action": [
+          59,
+          55,
+          46
+        ],
+        "transfer": 176754
+      }
+    },
+    {
+      "path": "/pricing",
+      "baseline": {
+        "lcp": [
+          64,
+          72,
+          68
+        ],
+        "action": [
+          51,
+          59,
+          55
+        ],
+        "transfer": 176869
+      },
+      "candidate": {
+        "lcp": [
+          72,
+          72,
+          68
+        ],
+        "action": [
+          47,
+          52,
+          47
+        ],
+        "transfer": 176754
+      }
+    },
+    {
+      "path": "/lab/center-stack",
+      "baseline": {
+        "lcp": [
+          84,
+          72,
+          72
+        ],
+        "action": [
+          58,
+          59,
+          51
+        ],
+        "transfer": 175508
+      },
+      "candidate": {
+        "lcp": [
+          76,
+          72,
+          72
+        ],
+        "action": [
+          52,
+          58,
+          59
+        ],
+        "transfer": 175370
+      }
+    },
+    {
+      "path": "/lab/center-stack/airtable",
+      "baseline": {
+        "lcp": [
+          84,
+          72,
+          68
+        ],
+        "action": [
+          30,
+          30,
+          28
+        ],
+        "transfer": 175508
+      },
+      "candidate": {
+        "lcp": [
+          72,
+          72,
+          68
+        ],
+        "action": [
+          29,
+          35,
+          28
+        ],
+        "transfer": 175370
+      }
+    }
+  ],
+  "bundle": {
+    "baseline": {
+      "js": 614939,
+      "css": 7639,
+      "files": 17,
+      "maps": 0
+    },
+    "candidate": {
+      "js": 616058,
+      "css": 7639,
+      "files": 17,
+      "maps": 0
+    }
+  },
+  "memory": {
+    "baselineDeltas": [
+      1298020,
+      1253356,
+      1297852
+    ],
+    "candidateDeltas": [
+      1253072,
+      1298244,
+      1298900
+    ],
+    "medianDeltaDifference": 392,
+    "leakCertification": "HOLD"
+  },
+  "accessibility": {
+    "axeVersion": "4.10.3",
+    "automatedViolations": 0,
+    "rulePassObservations": 810,
+    "incompleteProfiles": 28,
+    "incompleteContrastNodeObservations": 44,
+    "headingOrder": "HOLD_LIGHTHOUSE",
+    "fullWCAG": "HOLD"
+  },
+  "security": {
+    "candidateResponses": 18,
+    "headers": [
+      {
+        "header": "content-security-policy",
+        "passes": 18
+      },
+      {
+        "header": "x-content-type-options",
+        "passes": 18
+      },
+      {
+        "header": "x-frame-options",
+        "passes": 18
+      },
+      {
+        "header": "referrer-policy",
+        "passes": 18
+      },
+      {
+        "header": "permissions-policy",
+        "passes": 18
+      },
+      {
+        "header": "x-robots-tag",
+        "passes": 18
+      }
+    ],
+    "poweredByAbsent": 18,
+    "robotsMetaOn16Routes": 16,
+    "robotsTxt": "User-Agent: *\\nDisallow: /",
+    "csp": "PASS_SCOPED_INLINE_ALLOWED_NO_UNSAFE_EVAL",
+    "nonceHashCSP": "HOLD",
+    "productionHTTPSHSTS": "HOLD"
+  },
+  "visual": {
+    "defaultExact": 16,
+    "candidateCleanExact": 16,
+    "verifiedSHA256": 32,
+    "h1Each": 48,
+    "strictDesktopMAE": 6,
+    "defaultMAE": 0.12526204442820832,
+    "candidateMAE": 0.12000284883896437,
+    "historicalArchiveExact": 14,
+    "historicalArchiveStatus": "HOLD"
+  }
+}

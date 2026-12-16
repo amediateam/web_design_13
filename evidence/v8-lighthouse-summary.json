@@ -1,0 +1,294 @@
+{
+  "run": 49747040209,
+  "artifact": 16974898544,
+  "artifactSha256": "97b5334cfb993733eafc1f0d37687f3ac36108af448b7d8b0a37a8c985720654",
+  "summarySha256": "48b64f51cd15c7dfcbf5769a8dd4e59a317c5c1986ff31be5f1c64178fd61617",
+  "version": "12.6.0",
+  "trials": 12,
+  "groups": 4,
+  "trialsPerGroup": 3,
+  "formFactor": "mobile",
+  "throttling": {
+    "method": "simulate",
+    "rttMs": 150,
+    "throughputKbps": 1638.4,
+    "cpuSlowdownMultiplier": 4
+  },
+  "runtimeErrors": 0,
+  "rows": [
+    {
+      "path": "/",
+      "version": "V7.1",
+      "lcp": [
+        2059.8184,
+        2055.3867,
+        2057.2324
+      ],
+      "tbt": [
+        23,
+        24,
+        24.5
+      ],
+      "fcp": [
+        763.8184,
+        757.3867,
+        758.2324
+      ],
+      "cls": [
+        0,
+        0,
+        0
+      ],
+      "performance": [
+        0.99,
+        0.99,
+        0.99
+      ],
+      "accessibility": [
+        0.98,
+        0.98,
+        0.98
+      ],
+      "bestPractices": [
+        0.96,
+        0.96,
+        0.96
+      ],
+      "seo": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "bytes": [
+        163346,
+        163346,
+        163346
+      ],
+      "tti": [
+        2142.3184,
+        2137.8867,
+        2139.7324
+      ],
+      "median": {
+        "lcp": 2057.2324,
+        "tbt": 24,
+        "fcp": 758.2324,
+        "cls": 0,
+        "performance": 0.99,
+        "accessibility": 0.98,
+        "bestPractices": 0.96,
+        "seo": 0.6,
+        "bytes": 163346,
+        "tti": 2139.7324
+      }
+    },
+    {
+      "path": "/",
+      "version": "V8",
+      "lcp": [
+        2069.1659,
+        2057.8585,
+        1508.928
+      ],
+      "tbt": [
+        51,
+        51,
+        52.00000000000023
+      ],
+      "fcp": [
+        768.1659,
+        756.8585,
+        758.928
+      ],
+      "cls": [
+        0,
+        0,
+        0
+      ],
+      "performance": [
+        0.99,
+        0.99,
+        1
+      ],
+      "accessibility": [
+        0.99,
+        0.99,
+        0.99
+      ],
+      "bestPractices": [
+        0.96,
+        0.96,
+        0.96
+      ],
+      "seo": [
+        0.63,
+        0.63,
+        0.63
+      ],
+      "bytes": [
+        170876,
+        170876,
+        170876
+      ],
+      "tti": [
+        2069.1659,
+        2057.8585,
+        2060.928
+      ],
+      "median": {
+        "lcp": 2057.8585,
+        "tbt": 51,
+        "fcp": 758.928,
+        "cls": 0,
+        "performance": 0.99,
+        "accessibility": 0.99,
+        "bestPractices": 0.96,
+        "seo": 0.63,
+        "bytes": 170876,
+        "tti": 2060.928
+      }
+    },
+    {
+      "path": "/lab/center-stack/airtable",
+      "version": "V7.1",
+      "lcp": [
+        2091.7299,
+        2057.2437,
+        2060.6387
+      ],
+      "tbt": [
+        38,
+        25.5,
+        26
+      ],
+      "fcp": [
+        765.7299,
+        756.2437,
+        758.6387
+      ],
+      "cls": [
+        0,
+        0,
+        0
+      ],
+      "performance": [
+        0.99,
+        0.99,
+        0.99
+      ],
+      "accessibility": [
+        0.98,
+        0.98,
+        0.98
+      ],
+      "bestPractices": [
+        0.96,
+        0.96,
+        0.96
+      ],
+      "seo": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "bytes": [
+        162110,
+        162110,
+        162110
+      ],
+      "tti": [
+        2174.2299,
+        2139.7437,
+        2143.1387
+      ],
+      "median": {
+        "lcp": 2060.6387,
+        "tbt": 26,
+        "fcp": 758.6387,
+        "cls": 0,
+        "performance": 0.99,
+        "accessibility": 0.98,
+        "bestPractices": 0.96,
+        "seo": 0.6,
+        "bytes": 162110,
+        "tti": 2143.1387
+      }
+    },
+    {
+      "path": "/lab/center-stack/airtable",
+      "version": "V8",
+      "lcp": [
+        2077.2643,
+        2057.4792,
+        2058.4771
+      ],
+      "tbt": [
+        52,
+        51,
+        49
+      ],
+      "fcp": [
+        775.2643,
+        756.4792,
+        759.4771
+      ],
+      "cls": [
+        0,
+        0,
+        0
+      ],
+      "performance": [
+        0.99,
+        0.99,
+        0.99
+      ],
+      "accessibility": [
+        0.98,
+        0.98,
+        0.98
+      ],
+      "bestPractices": [
+        0.96,
+        0.96,
+        0.96
+      ],
+      "seo": [
+        0.63,
+        0.63,
+        0.63
+      ],
+      "bytes": [
+        169161,
+        169161,
+        169161
+      ],
+      "tti": [
+        2077.2643,
+        2057.4792,
+        2058.4771
+      ],
+      "median": {
+        "lcp": 2058.4771,
+        "tbt": 51,
+        "fcp": 759.4771,
+        "cls": 0,
+        "performance": 0.99,
+        "accessibility": 0.98,
+        "bestPractices": 0.96,
+        "seo": 0.63,
+        "bytes": 169161,
+        "tti": 2058.4771
+      }
+    }
+  ],
+  "findings": {
+    "performanceScore": "Median 99 for both builds; no substantial speedup established",
+    "tbt": "All candidate observations exceed paired baseline; median Home +27 ms, Airtable +25 ms; optimization HOLD",
+    "transfer": "Lighthouse median bytes +7530 Home, +7051 Airtable; broader than browser resource timing sample. Header/resource contributions not isolated",
+    "console": "favicon.ico 404 in both builds, network error not uncaught JS exception",
+    "headingOrder": "H3 in demo without preceding H2 observed in both builds; HOLD",
+    "seo": "Intentional noindex/nofollow and robots disallow; public SEO HOLD",
+    "fieldCoreWebVitals": "HOLD",
+    "causalAttribution": "Combined hardening changes measured, not isolated per-change causal effects"
+  }
+}
