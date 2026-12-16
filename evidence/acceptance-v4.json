@@ -63,11 +63,12 @@
   "calibration": {
     "commit": "ea6390d2a35bedf6e9519b8de98717e95612944d",
     "run": 49719022867,
-    "status": "PENDING_FINAL_ARTIFACT_INSPECTION",
+    "status": "FAILED_TEST_PARSE_RETEST_REQUIRED",
     "npmCi": "PASS",
     "unitStep": "PASS",
     "build": "PASS",
-    "originalRequests": 0
+    "originalRequests": 0,
+    "failure": "CI 49719022867: generated pricing test string contained replacement expansion; syntax fixed from protected previous file"
   },
   "originalSource": "HOLD",
   "originalModuleIdentity": "HOLD",
