@@ -1,0 +1,78 @@
+name: V7.1 targeted raster repeat and full responsive matrix
+on:
+  push:
+    branches: [recovery/production-audit]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  acceptance:
+    if: contains(github.event.head_commit.message, '[v71-retest]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          name: v4-design-evidence
+          run-id: 49718528343
+          github-token: ${{ github.token }}
+          path: historical/v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: v7-visual-evidence
+          run-id: 49732432998
+          github-token: ${{ github.token }}
+          path: historical/v7
+      - uses: actions/download-artifact@v4
+        with:
+          name: v6-responsive-evidence
+          run-id: 49730696496
+          github-token: ${{ github.token }}
+          path: historical/v6
+      - uses: actions/download-artifact@v4
+        with:
+          name: v71-renderer-evidence
+          run-id: 49742908235
+          github-token: ${{ github.token }}
+          path: historical/v71-first
+      - run: npm ci --no-audit --no-fund
+        working-directory: apps/next
+      - run: npm run build
+        working-directory: apps/next
+      - run: npx playwright install --with-deps chromium
+        working-directory: apps/next
+      - name: Repeat only two discrepant captures and run pending matrix
+        working-directory: apps/next
+        run: |
+          npm run start -- --hostname 127.0.0.1 --port 4173 >/tmp/v71-retest.log 2>&1 &
+          trap 'kill $! 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do if curl -fsS http://127.0.0.1:4173/ >/dev/null; then break; fi; sleep 1; done
+          node scripts/v71-targeted-retest.mjs
+          node scripts/v71-matrix.mjs
+      - name: Retain strict acceptance gates
+        run: node scripts/v71-close-retest.mjs
+      - name: Preserve measured metadata including any HOLD
+        if: always()
+        run: |
+          if [ -f evidence/v71-measured/final-summary.json ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add evidence/v71-measured
+            git commit -m "V7.1 preserve targeted raster and full responsive evidence"
+            git push origin HEAD:recovery/production-audit
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v71-retest-evidence
+          path: |
+            audit-output/v71-matrix/
+            audit-output/v71-retest/
+            evidence/v71-measured/

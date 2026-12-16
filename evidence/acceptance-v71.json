@@ -14,11 +14,54 @@
     "prefix": "/lab/center-stack",
     "default": "canonical",
     "scope": "solution hero >=851px",
-    "status": "PENDING_CI"
+    "status": "PENDING_TARGETED_RASTER_AND_FULL_MATRIX"
   },
   "originalRequests": 0,
   "originalParity": "HOLD",
   "independentHoldout": "HOLD",
   "deployment": "NOT_RUN",
-  "v8": "NOT_STARTED"
+  "v8": "NOT_STARTED",
+  "firstRun": {
+    "run": 49742908235,
+    "artifact": 16973297374,
+    "artifactSha256": "d81af1c015249754205e82042e19f75b45594736d7e3a7934eadb90f33e423b2",
+    "status": "FAIL_EXACT_CANDIDATE_REPLAY",
+    "defaultExact": 16,
+    "candidateExact": 14,
+    "candidateH1": 48,
+    "strictDesktopMAE": 6,
+    "meanMAE": 0.12000284883896437,
+    "discrepancies": [
+      {
+        "route": "/customer-portals",
+        "viewport": "desktop",
+        "changedPixels": 1,
+        "absoluteRGBDifference": 6,
+        "coordinates": [
+          [
+            163,
+            195
+          ]
+        ]
+      },
+      {
+        "route": "/google-sheets",
+        "viewport": "desktop",
+        "changedPixels": 2,
+        "absoluteRGBDifference": 31,
+        "coordinates": [
+          [
+            163,
+            454
+          ],
+          [
+            163,
+            708
+          ]
+        ]
+      }
+    ],
+    "rootCause": "HOLD_NO_CONFIRMED_APPLICATION_DEFECT"
+  },
+  "stageStatus": "PENDING_RETEST"
 }

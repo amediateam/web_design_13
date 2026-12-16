@@ -1,0 +1,113 @@
+{
+  "sourceArtifact": 16967679017,
+  "scope": "Fixed ROI comparisons for six desktop solution routes, arithmetic mean of measured ROI MAE, not additive",
+  "rows": [
+    {
+      "roi": "original-header",
+      "baseline": 0.15627,
+      "candidate": 0.15627,
+      "improved": 0,
+      "worse": 0,
+      "pairs": 6,
+      "status": "HOLD_EXACT_COMPONENT_IDENTITY"
+    },
+    {
+      "roi": "original-nav",
+      "baseline": 0.129422,
+      "candidate": 0.129422,
+      "improved": 0,
+      "worse": 0,
+      "pairs": 6,
+      "status": "HOLD_EXACT_COMPONENT_IDENTITY"
+    },
+    {
+      "roi": "original-h1",
+      "baseline": 0.228642,
+      "candidate": 0.239686,
+      "improved": 3,
+      "worse": 3,
+      "pairs": 6,
+      "status": "HOLD_EXACT_COMPONENT_IDENTITY"
+    },
+    {
+      "roi": "original-p",
+      "baseline": 0.114893,
+      "candidate": 0.138845,
+      "improved": 1,
+      "worse": 5,
+      "pairs": 6,
+      "status": "HOLD_EXACT_COMPONENT_IDENTITY"
+    },
+    {
+      "roi": "local-cta-0",
+      "baseline": 0.598821,
+      "candidate": 0.084537,
+      "improved": 6,
+      "worse": 0,
+      "pairs": 6,
+      "status": "HOLD_EXACT_COMPONENT_IDENTITY"
+    },
+    {
+      "roi": "local-demo-0",
+      "baseline": 0.124143,
+      "candidate": 0.13171,
+      "improved": 1,
+      "worse": 5,
+      "pairs": 6,
+      "status": "HOLD_EXACT_COMPONENT_IDENTITY"
+    }
+  ],
+  "h1": {
+    "x": 6,
+    "y": 6,
+    "width": 6,
+    "height": 1
+  },
+  "pricing": {
+    "desktopH1": {
+      "original": {
+        "x": 120,
+        "y": 160,
+        "w": 1200,
+        "h": 53.1875
+      },
+      "local": {
+        "x": 164,
+        "y": 217.921875,
+        "w": 900,
+        "h": 53.1875
+      }
+    },
+    "desktopHeader": {
+      "original": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 72
+      },
+      "local": {
+        "x": 110,
+        "y": 34.203125,
+        "w": 1220,
+        "h": 65.9375
+      }
+    },
+    "desktopLocalCardROIMAE": [
+      0.0514,
+      0.0524,
+      0.0565
+    ],
+    "mobileMeasuredCardROIMAE": [
+      0.0484,
+      0.0078
+    ],
+    "exactCardMapping": "HOLD"
+  },
+  "notes": [
+    "Header includes intentionally retained independent reconstruction notice above local header; no attempt to remove",
+    "Fixed local CTA area improvement can result from relocation; not component parity",
+    "Original H1 and paragraph ROI worsen on average despite global MAE gain",
+    "Original fonts and exact line wrapping HOLD",
+    "Pricing controls retained; no new pricing visual change"
+  ]
+}
