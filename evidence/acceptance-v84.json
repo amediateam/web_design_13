@@ -1,7 +1,7 @@
 {
   "baseline": "a16889de8fabcd1d1c770c2bc953f3f4b8da4e87",
   "branch": "recovery/v84-secure-playwright",
-  "status": "PENDING_ISOLATED_CI",
+  "status": "PASS_ISOLATED_FULL_VISUAL_FUNCTIONAL_SECURITY_SCOPE__PAIRED_PERFORMANCE_PENDING",
   "authorization": "CONDITIONAL_AFTER_ACCEPTANCE",
   "candidateVersion": "1.55.1",
   "protected": {
@@ -21,5 +21,78 @@
   "mainIntegration": "NOT_RUN",
   "originalRequests": 0,
   "deployment": "NOT_RUN",
-  "v9": "NOT_STARTED"
+  "v9": "NOT_STARTED",
+  "regression": {
+    "run": 49757228011,
+    "historicalArtifact": 16979706482,
+    "supportedArtifact": 16979473480,
+    "historicalSHA256": "1190c243de2ccfd5eb537aefbb3e57c31752c16c37d0edecd4afcef40f3ce1b7",
+    "supportedSHA256": "9b573e8b65e2521ef9508bc3e8d6c18c534b394c174812cef7ba66210b882d9c",
+    "perConfiguration": {
+      "nextUnit": 20,
+      "nextBrowser": 106,
+      "viteUnit": 5,
+      "viteBrowser": 20,
+      "defaultExact": 16,
+      "candidateExact": 16,
+      "h1": 96,
+      "geometry": [
+        1512,
+        1680
+      ],
+      "adaptive": [
+        44,
+        45
+      ],
+      "matrixPNG": [
+        56,
+        56
+      ],
+      "archiveExact": 14,
+      "defaultMAE": 0.12526204442820832,
+      "candidateMAE": 0.12000284883896437
+    },
+    "viteRun": 49756841234
+  },
+  "security": {
+    "run": 49756841234,
+    "artifact": 16979261859,
+    "sha256": "239656fae682aa48d30cf9c4ab05a5c782cb6a3418f2cf682cbdf07e1dd49718",
+    "nextAudit": 0,
+    "nextProductionAudit": 0,
+    "viteHighEntries": 3,
+    "viteAffected": [
+      "react-router",
+      "react-router-dom",
+      "vite"
+    ],
+    "playwrightAdvisory": "PASS_CANDIDATE_ONLY"
+  },
+  "lighthouse": {
+    "run": 49757228011,
+    "historicalArtifact": 16979940986,
+    "supportedArtifact": 16979611271,
+    "reports": 24,
+    "medianTBT": {
+      "historical": [
+        47,
+        47,
+        52,
+        50
+      ],
+      "supported": [
+        86,
+        88,
+        86,
+        87
+      ]
+    },
+    "routes": [
+      "/",
+      "/airtable",
+      "/lab/center-stack",
+      "/lab/center-stack/airtable"
+    ],
+    "status": "HOLD_CROSS_RUNNER_TBT_REGRESSION"
+  }
 }
