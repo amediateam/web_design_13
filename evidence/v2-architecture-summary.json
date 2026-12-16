@@ -1,0 +1,218 @@
+{
+  "run": 49716669470,
+  "job": 153149971285,
+  "artifact": 16962765116,
+  "zipSha256": "103cdd5b4fa8dd9746b392c8bf316655aa5967ddf5f3eb55432cd3c1cb84d08d",
+  "requests": 19,
+  "http200": 19,
+  "sha256Matches": {
+    "pages": 8,
+    "chunks": 10,
+    "sitemap": 1
+  },
+  "flightPages": 8,
+  "turbopackChunks": 9,
+  "sourceMapDirectives": 0,
+  "sitemapPaths": [
+    "/",
+    "/customer-portals",
+    "/internal-tools",
+    "/partner-apps",
+    "/pricing",
+    "/airtable",
+    "/google-sheets",
+    "/data-sources"
+  ],
+  "pageChunkEdges": 66,
+  "routeLinkEdges": 56,
+  "chunkImportEdges": 0,
+  "moduleMarkerCandidates": 172,
+  "moduleMarkerStatus": "HEURISTIC_NOT_PROVEN",
+  "commonChunks": [
+    "0lr72eghii3x2.js",
+    "2b29-a9qs47jb.js",
+    "3nq4zu2upabtu.js",
+    "3cnuwom3i6us1.js",
+    "turbopack-2u1d16houkiyo.js",
+    "3rbea9-187so9.js",
+    "2xk2-849l7th8.js",
+    "0cz1d0mv5g_q7.js"
+  ],
+  "exclusiveChunks": {
+    "/": "17jpd2d-trcaj.js",
+    "/pricing": "34kfukjlfan9a.js"
+  },
+  "pages": [
+    {
+      "path": "/",
+      "header": 1,
+      "nav": 1,
+      "main": 0,
+      "footer": 1,
+      "section": 8,
+      "h1": 1,
+      "h2": 6,
+      "button": 6,
+      "chunkReferences": [
+        "https://www.stackerhq.com/_next/static/chunks/0lr72eghii3x2.js",
+        "https://www.stackerhq.com/_next/static/chunks/2b29-a9qs47jb.js",
+        "https://www.stackerhq.com/_next/static/chunks/3nq4zu2upabtu.js",
+        "https://www.stackerhq.com/_next/static/chunks/3cnuwom3i6us1.js",
+        "https://www.stackerhq.com/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+        "https://www.stackerhq.com/_next/static/chunks/3rbea9-187so9.js",
+        "https://www.stackerhq.com/_next/static/chunks/2xk2-849l7th8.js",
+        "https://www.stackerhq.com/_next/static/chunks/0cz1d0mv5g_q7.js",
+        "https://www.stackerhq.com/_next/static/chunks/17jpd2d-trcaj.js"
+      ]
+    },
+    {
+      "path": "/customer-portals",
+      "header": 1,
+      "nav": 1,
+      "main": 0,
+      "footer": 1,
+      "section": 7,
+      "h1": 1,
+      "h2": 4,
+      "button": 3,
+      "chunkReferences": [
+        "https://www.stackerhq.com/_next/static/chunks/0lr72eghii3x2.js",
+        "https://www.stackerhq.com/_next/static/chunks/2b29-a9qs47jb.js",
+        "https://www.stackerhq.com/_next/static/chunks/3nq4zu2upabtu.js",
+        "https://www.stackerhq.com/_next/static/chunks/3cnuwom3i6us1.js",
+        "https://www.stackerhq.com/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+        "https://www.stackerhq.com/_next/static/chunks/3rbea9-187so9.js",
+        "https://www.stackerhq.com/_next/static/chunks/2xk2-849l7th8.js",
+        "https://www.stackerhq.com/_next/static/chunks/0cz1d0mv5g_q7.js"
+      ]
+    },
+    {
+      "path": "/internal-tools",
+      "header": 1,
+      "nav": 1,
+      "main": 0,
+      "footer": 1,
+      "section": 7,
+      "h1": 1,
+      "h2": 4,
+      "button": 3,
+      "chunkReferences": [
+        "https://www.stackerhq.com/_next/static/chunks/0lr72eghii3x2.js",
+        "https://www.stackerhq.com/_next/static/chunks/2b29-a9qs47jb.js",
+        "https://www.stackerhq.com/_next/static/chunks/3nq4zu2upabtu.js",
+        "https://www.stackerhq.com/_next/static/chunks/3cnuwom3i6us1.js",
+        "https://www.stackerhq.com/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+        "https://www.stackerhq.com/_next/static/chunks/3rbea9-187so9.js",
+        "https://www.stackerhq.com/_next/static/chunks/2xk2-849l7th8.js",
+        "https://www.stackerhq.com/_next/static/chunks/0cz1d0mv5g_q7.js"
+      ]
+    },
+    {
+      "path": "/partner-apps",
+      "header": 1,
+      "nav": 1,
+      "main": 0,
+      "footer": 1,
+      "section": 7,
+      "h1": 1,
+      "h2": 4,
+      "button": 3,
+      "chunkReferences": [
+        "https://www.stackerhq.com/_next/static/chunks/0lr72eghii3x2.js",
+        "https://www.stackerhq.com/_next/static/chunks/2b29-a9qs47jb.js",
+        "https://www.stackerhq.com/_next/static/chunks/3nq4zu2upabtu.js",
+        "https://www.stackerhq.com/_next/static/chunks/3cnuwom3i6us1.js",
+        "https://www.stackerhq.com/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+        "https://www.stackerhq.com/_next/static/chunks/3rbea9-187so9.js",
+        "https://www.stackerhq.com/_next/static/chunks/2xk2-849l7th8.js",
+        "https://www.stackerhq.com/_next/static/chunks/0cz1d0mv5g_q7.js"
+      ]
+    },
+    {
+      "path": "/pricing",
+      "header": 1,
+      "nav": 1,
+      "main": 1,
+      "footer": 1,
+      "section": 4,
+      "h1": 1,
+      "h2": 6,
+      "button": 5,
+      "chunkReferences": [
+        "https://www.stackerhq.com/_next/static/chunks/0lr72eghii3x2.js",
+        "https://www.stackerhq.com/_next/static/chunks/2b29-a9qs47jb.js",
+        "https://www.stackerhq.com/_next/static/chunks/3nq4zu2upabtu.js",
+        "https://www.stackerhq.com/_next/static/chunks/3cnuwom3i6us1.js",
+        "https://www.stackerhq.com/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+        "https://www.stackerhq.com/_next/static/chunks/3rbea9-187so9.js",
+        "https://www.stackerhq.com/_next/static/chunks/2xk2-849l7th8.js",
+        "https://www.stackerhq.com/_next/static/chunks/0cz1d0mv5g_q7.js",
+        "https://www.stackerhq.com/_next/static/chunks/34kfukjlfan9a.js"
+      ]
+    },
+    {
+      "path": "/airtable",
+      "header": 1,
+      "nav": 1,
+      "main": 0,
+      "footer": 1,
+      "section": 7,
+      "h1": 1,
+      "h2": 4,
+      "button": 3,
+      "chunkReferences": [
+        "https://www.stackerhq.com/_next/static/chunks/0lr72eghii3x2.js",
+        "https://www.stackerhq.com/_next/static/chunks/2b29-a9qs47jb.js",
+        "https://www.stackerhq.com/_next/static/chunks/3nq4zu2upabtu.js",
+        "https://www.stackerhq.com/_next/static/chunks/3cnuwom3i6us1.js",
+        "https://www.stackerhq.com/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+        "https://www.stackerhq.com/_next/static/chunks/3rbea9-187so9.js",
+        "https://www.stackerhq.com/_next/static/chunks/2xk2-849l7th8.js",
+        "https://www.stackerhq.com/_next/static/chunks/0cz1d0mv5g_q7.js"
+      ]
+    },
+    {
+      "path": "/google-sheets",
+      "header": 1,
+      "nav": 1,
+      "main": 0,
+      "footer": 1,
+      "section": 7,
+      "h1": 1,
+      "h2": 4,
+      "button": 3,
+      "chunkReferences": [
+        "https://www.stackerhq.com/_next/static/chunks/0lr72eghii3x2.js",
+        "https://www.stackerhq.com/_next/static/chunks/2b29-a9qs47jb.js",
+        "https://www.stackerhq.com/_next/static/chunks/3nq4zu2upabtu.js",
+        "https://www.stackerhq.com/_next/static/chunks/3cnuwom3i6us1.js",
+        "https://www.stackerhq.com/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+        "https://www.stackerhq.com/_next/static/chunks/3rbea9-187so9.js",
+        "https://www.stackerhq.com/_next/static/chunks/2xk2-849l7th8.js",
+        "https://www.stackerhq.com/_next/static/chunks/0cz1d0mv5g_q7.js"
+      ]
+    },
+    {
+      "path": "/data-sources",
+      "header": 1,
+      "nav": 1,
+      "main": 0,
+      "footer": 1,
+      "section": 7,
+      "h1": 1,
+      "h2": 4,
+      "button": 3,
+      "chunkReferences": [
+        "https://www.stackerhq.com/_next/static/chunks/0lr72eghii3x2.js",
+        "https://www.stackerhq.com/_next/static/chunks/2b29-a9qs47jb.js",
+        "https://www.stackerhq.com/_next/static/chunks/3nq4zu2upabtu.js",
+        "https://www.stackerhq.com/_next/static/chunks/3cnuwom3i6us1.js",
+        "https://www.stackerhq.com/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+        "https://www.stackerhq.com/_next/static/chunks/3rbea9-187so9.js",
+        "https://www.stackerhq.com/_next/static/chunks/2xk2-849l7th8.js",
+        "https://www.stackerhq.com/_next/static/chunks/0cz1d0mv5g_q7.js"
+      ]
+    }
+  ],
+  "originalModuleGraph": "HOLD"
+}

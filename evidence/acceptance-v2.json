@@ -1,0 +1,38 @@
+{
+  "baseline": {
+    "status": "PASS",
+    "run": 49716669370,
+    "unit": 5,
+    "browser": 20,
+    "build": "PASS",
+    "historicalFiles": 29,
+    "unchanged": 27,
+    "documentationOnlyChanges": [
+      "README.md",
+      "RECOVERY_V1.md"
+    ]
+  },
+  "productionDiscovery": {
+    "status": "PASS_BOUNDED",
+    "run": 49716669470,
+    "artifact": 16962765116,
+    "http200": 19,
+    "shaMatches": 19
+  },
+  "next": {
+    "implementationCommit": "e3abb7808d18a3aa7bf08719f32b2464cb3b549c",
+    "run": 49716669470,
+    "build": "PASS",
+    "unit": "PASS",
+    "browser": "PENDING_FINAL_LOGS"
+  },
+  "original": {
+    "moduleGraph": "HOLD",
+    "sourceMap": "HOLD",
+    "runtimeParity": "HOLD",
+    "visualParity": "HOLD",
+    "api": "HOLD",
+    "yearlyPrice": "HOLD"
+  },
+  "deployment": "NOT_RUN"
+}
