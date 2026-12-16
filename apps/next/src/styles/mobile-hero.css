@@ -10,3 +10,11 @@
     min-height: 103.04px;
   }
 }
+
+/* Narrow viewport containment; preserve the 390px calibration endpoint. */
+@media (max-width: 360px) {
+  [data-section=solution-hero] > *,
+  [data-section=solution-hero] .sync > * { min-width: 0; }
+  [data-section=solution-hero] h1 { overflow-wrap: anywhere; }
+  [data-section=solution-hero] .sync { min-width: 0; grid-template-columns: minmax(0,1fr); }
+}
