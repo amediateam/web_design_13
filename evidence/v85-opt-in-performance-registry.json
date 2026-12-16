@@ -1,0 +1,387 @@
+{
+  "run": 49760710932,
+  "artifact": 16981062512,
+  "sha256": "7a82f2d7c86745e67eccd1cd2befc23b43879bb05625eb975f3a94873ff0926c",
+  "registryHashes": {
+    "lighthouse": "0123b94f9d2da56806e3cbbd0c995ad56eaefa20720f258a5e118d020d2903ec",
+    "readiness": "e08c5db036b05d2850aeae5e6e197f938accb2e5bc3b228bda7e43ee458a8efe"
+  },
+  "sameHost": true,
+  "trialsPerRouteAndBrowser": 5,
+  "rawLighthouseReports": 20,
+  "rawLighthouseTraces": 20,
+  "rawReadinessTraces": 20,
+  "independentTraceHashChecks": 40,
+  "independentLighthouseReportChecks": 20,
+  "totalTraceEvents": 263768,
+  "lighthouseTraceEvents": 125468,
+  "readinessTraceEvents": 138300,
+  "exactLCPTraceTimestampMatches": 20,
+  "observedLCPMinusFCPMicroseconds": 0,
+  "rawLongTaskWindows": 39,
+  "runTaskOverlapMatches": 39,
+  "actionPass": 20,
+  "allCLSZero": 40,
+  "blockedExternal": 0,
+  "originalRequests": 0,
+  "groups": [
+    {
+      "route": "/lab/center-stack",
+      "selector": "main#main > div > section.hero > p.lead",
+      "candidateSize": 27300,
+      "candidateIndex": 1,
+      "historical": {
+        "lcp": [
+          2061.3985,
+          1507.912,
+          2046.3144,
+          2044.6385,
+          2055.2598
+        ],
+        "tbt": [
+          38,
+          41,
+          39,
+          37,
+          46
+        ],
+        "observedLCP": [
+          78,
+          60,
+          66,
+          80,
+          75
+        ],
+        "directLCP": [
+          164,
+          140,
+          160,
+          220,
+          176
+        ],
+        "firstVisibleH1": [
+          168.1,
+          145,
+          168.4,
+          218.1,
+          171
+        ],
+        "action": [
+          125.1,
+          158.5,
+          145.3,
+          151.3,
+          118.4
+        ],
+        "directLongTasks": 10,
+        "directExcessMs": 437,
+        "medians": {
+          "lcp": 2046.3144,
+          "tbt": 39,
+          "observedLCP": 75,
+          "directLCP": 164,
+          "firstVisibleH1": 168.4,
+          "action": 145.3
+        }
+      },
+      "supported": {
+        "lcp": [
+          2042.8944,
+          2046.3701,
+          2046.5227,
+          2049.8516,
+          2046.3146
+        ],
+        "tbt": [
+          16,
+          19.5,
+          40,
+          42,
+          19.5
+        ],
+        "observedLCP": [
+          81,
+          74,
+          58,
+          60,
+          85
+        ],
+        "directLCP": [
+          152,
+          160,
+          164,
+          176,
+          152
+        ],
+        "firstVisibleH1": [
+          153.7,
+          171.2,
+          170,
+          184,
+          151
+        ],
+        "action": [
+          124.3,
+          127.4,
+          134.6,
+          144.5,
+          147.3
+        ],
+        "directLongTasks": 10,
+        "directExcessMs": 390,
+        "medians": {
+          "lcp": 2046.3701,
+          "tbt": 19.5,
+          "observedLCP": 74,
+          "directLCP": 160,
+          "firstVisibleH1": 170,
+          "action": 134.6
+        }
+      },
+      "pairedDeltas": {
+        "lcp": {
+          "values": [
+            -18.50409999999988,
+            538.4581000000001,
+            0.20830000000000837,
+            5.21309999999994,
+            -8.945199999999886
+          ],
+          "median": 0.20830000000000837
+        },
+        "tbt": {
+          "values": [
+            -22,
+            -21.5,
+            1,
+            5,
+            -26.5
+          ],
+          "median": -21.5
+        },
+        "observedLCP": {
+          "values": [
+            3,
+            14,
+            -8,
+            -20,
+            10
+          ],
+          "median": 3
+        },
+        "directLCP": {
+          "values": [
+            -12,
+            20,
+            4,
+            -44,
+            -24
+          ],
+          "median": -12
+        },
+        "firstVisibleH1": {
+          "values": [
+            -14.400000000000006,
+            26.19999999999999,
+            1.5999999999999943,
+            -34.099999999999994,
+            -20
+          ],
+          "median": -14.400000000000006
+        },
+        "action": {
+          "values": [
+            -0.7999999999999972,
+            -31.099999999999994,
+            -10.700000000000017,
+            -6.800000000000011,
+            28.900000000000006
+          ],
+          "median": -6.800000000000011
+        }
+      }
+    },
+    {
+      "route": "/lab/center-stack/airtable",
+      "selector": "div > section.section > div > h1",
+      "candidateSize": 42900,
+      "candidateIndex": 1,
+      "historical": {
+        "lcp": [
+          2050.0841,
+          2045.5479,
+          2044.6931,
+          2055.2586,
+          2051.0183
+        ],
+        "tbt": [
+          42,
+          40,
+          38,
+          22,
+          44
+        ],
+        "observedLCP": [
+          59,
+          55,
+          63,
+          68,
+          63
+        ],
+        "directLCP": [
+          148,
+          140,
+          136,
+          156,
+          140
+        ],
+        "firstVisibleH1": [
+          58.6,
+          60.4,
+          50.2,
+          58.6,
+          54.9
+        ],
+        "action": [
+          90.3,
+          84.1,
+          89.4,
+          100.9,
+          89.8
+        ],
+        "directLongTasks": 9,
+        "directExcessMs": 380,
+        "medians": {
+          "lcp": 2050.0841,
+          "tbt": 40,
+          "observedLCP": 63,
+          "directLCP": 140,
+          "firstVisibleH1": 58.6,
+          "action": 89.8
+        }
+      },
+      "supported": {
+        "lcp": [
+          2044.333,
+          2048.9638,
+          2046.4833,
+          2047.8532,
+          2098.0873
+        ],
+        "tbt": [
+          16.5,
+          36,
+          41,
+          40,
+          46
+        ],
+        "observedLCP": [
+          73,
+          81,
+          55,
+          57,
+          83
+        ],
+        "directLCP": [
+          148,
+          168,
+          156,
+          200,
+          144
+        ],
+        "firstVisibleH1": [
+          60.5,
+          61.2,
+          50.5,
+          81.9,
+          64.4
+        ],
+        "action": [
+          100,
+          84.1,
+          95.8,
+          89.6,
+          90.6
+        ],
+        "directLongTasks": 10,
+        "directExcessMs": 423,
+        "medians": {
+          "lcp": 2047.8532,
+          "tbt": 40,
+          "observedLCP": 73,
+          "directLCP": 156,
+          "firstVisibleH1": 61.2,
+          "action": 90.6
+        }
+      },
+      "pairedDeltas": {
+        "lcp": {
+          "values": [
+            -5.751099999999951,
+            3.415899999999965,
+            1.7902000000001408,
+            -7.4054000000001,
+            47.06899999999996
+          ],
+          "median": 1.7902000000001408
+        },
+        "tbt": {
+          "values": [
+            -25.5,
+            -4,
+            3,
+            18,
+            2
+          ],
+          "median": 2
+        },
+        "observedLCP": {
+          "values": [
+            14,
+            26,
+            -8,
+            -11,
+            20
+          ],
+          "median": 14
+        },
+        "directLCP": {
+          "values": [
+            0,
+            28,
+            20,
+            44,
+            4
+          ],
+          "median": 20
+        },
+        "firstVisibleH1": {
+          "values": [
+            1.8999999999999986,
+            0.8000000000000043,
+            0.29999999999999716,
+            23.300000000000004,
+            9.500000000000007
+          ],
+          "median": 1.8999999999999986
+        },
+        "action": {
+          "values": [
+            9.700000000000003,
+            0,
+            6.3999999999999915,
+            -11.300000000000011,
+            0.7999999999999972
+          ],
+          "median": 0.7999999999999972
+        }
+      }
+    }
+  ],
+  "scope": {
+    "lighthouse": "Mobile simulate, same runner, 5 pairs per route, fresh full Chromium/profile, pinned binary hashes; observed LCP and simulated LCP are distinct.",
+    "readiness": "Independent direct CPU 4x, no network throttling, pre-input 1.5s observation, post-settle action latency not hydration. Raw excess long-task time not Lighthouse TBT. First visible heading proxy not exact paint timestamp.",
+    "trace": "Actual LCP candidate timestamp equals observed metric in all 20 traces. 39/39 direct observed long tasks overlap RunTask events using anchored clocks; nested durations not additive. Exact internal function causal attribution HOLD.",
+    "conclusion": "Large V8.4 opt-in simulated LCP/TBT increases not reproduced. However Home simulated LCP median +0.0557ms and median paired +0.2083ms; Airtable median paired simulated LCP +1.7902ms and TBT +2ms despite equal median TBT. Direct Airtable observed LCP median +16ms and action +0.8ms. Small sample variability and inconsistent directions do not prove a persistent browser regression; strict nonregression not established. No promotion; no optimization claim."
+  }
+}

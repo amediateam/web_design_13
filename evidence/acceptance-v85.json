@@ -1,7 +1,7 @@
 {
   "baseline": "96c4d34dbc6a1b52dbbcd2fe3cdae259fd0ce1ab",
   "protectedHead": "a16889de8fabcd1d1c770c2bc953f3f4b8da4e87",
-  "status": "PENDING_MEASUREMENTS",
+  "status": "PASS_SCOPED_FIVE_PAIR_TRACE_AND_READINESS_MEASUREMENT__STRICT_PERFORMANCE_NONREGRESSION_HOLD__NOT_PROMOTED",
   "historical": {
     "functional": 302,
     "png": 288,
@@ -27,11 +27,52 @@
       "/lab/center-stack/airtable"
     ],
     "sameHost": true,
-    "promotion": "CONDITIONAL_NO_NONREGRESSION_WAIVER"
+    "promotion": "CONDITIONAL_NO_NONREGRESSION_WAIVER",
+    "run": 49760710932,
+    "artifact": 16981062512,
+    "artifactSHA256": "7a82f2d7c86745e67eccd1cd2befc23b43879bb05625eb975f3a94873ff0926c",
+    "rawLighthouseReports": 20,
+    "rawTraces": 40,
+    "traceEvents": 263768,
+    "lcpTimestampMatches": 20,
+    "readinessActionPass": 20,
+    "runTaskWindowMatches": 39,
+    "registry": "evidence/v85-opt-in-performance-registry.json"
   },
   "viteAdvisories": "HOLD",
-  "mainPromotion": "NOT_RUN",
+  "mainPromotion": "HOLD_NOT_PROMOTED_CONDITIONAL_ACCEPTANCE_NOT_MET",
   "originalRequests": 0,
   "deployment": "NOT_RUN",
-  "v9": "NOT_STARTED"
+  "v9": "NOT_STARTED",
+  "preservation": {
+    "baseline": 314,
+    "current": 319,
+    "unchanged": 314,
+    "changed": [],
+    "candidateLock": "ab0b4f11d85b21a581f9f80fff2b893a445f480d",
+    "historicalPNGRehash": 288,
+    "originalAppChanges": 0,
+    "dependencyChangesV85": 0,
+    "mainLockSHA256": "6963a22d253d1cdc8149fbd8387f784ad373743571c393c3957240566a1a5cb7",
+    "candidateLockSHA256": "b8fe9dfde3db14d7c8189bc00c236d80713ba7d9b8088a13a3b8c513d308edee",
+    "historicFunctionalAndGeometry": "PRESERVED_NOT_RERUN"
+  },
+  "lighthouseCumulative": 68,
+  "gates": {
+    "archivedEvidence": "PASS_FIVE_SHA256_288_PNG",
+    "secureProvision": "PASS_4_PINNED_EXECUTABLE_HASHES",
+    "lighthouse": "PASS_20_REPORTS",
+    "lcpCandidate": "PASS_20_TIMESTAMP_MATCHES",
+    "readiness": "PASS_20_ACTIONS",
+    "trace": "PASS_40_HASHES_39_TASK_WINDOWS",
+    "performance": "HOLD_STRICT_NONREGRESSION_NOT_ESTABLISHED",
+    "playwrightAdvisory": "FIXED_ISOLATED_MAIN_HOLD",
+    "viteAdvisories": "HOLD_EXISTING_THREE_HIGH_PACKAGE_ENTRIES",
+    "mainPromotion": "NOT_RUN",
+    "originalParity": "HOLD",
+    "historicalTBT": "HOLD",
+    "memoryLeak": "HOLD",
+    "deployment": "NOT_RUN",
+    "v9": "NOT_STARTED"
+  }
 }
