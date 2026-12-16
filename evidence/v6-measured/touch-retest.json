@@ -1,0 +1,81 @@
+{
+  "sourceRun": 49730696496,
+  "sourceArtifact": 16968725541,
+  "profiles": [
+    {
+      "profile": "phone-portrait",
+      "checks": {
+        "open": true,
+        "close": true,
+        "navigation": true,
+        "closeOnNavigate": true,
+        "prices": true,
+        "tab": true,
+        "search": true,
+        "faq": true,
+        "noPageErrors": true
+      },
+      "errors": []
+    },
+    {
+      "profile": "phone-landscape",
+      "checks": {
+        "open": true,
+        "close": true,
+        "navigation": true,
+        "closeOnNavigate": true,
+        "prices": true,
+        "tab": true,
+        "search": true,
+        "faq": true,
+        "noPageErrors": true
+      },
+      "errors": []
+    },
+    {
+      "profile": "tablet-portrait",
+      "checks": {
+        "open": true,
+        "close": true,
+        "navigation": true,
+        "closeOnNavigate": true,
+        "prices": true,
+        "tab": true,
+        "search": true,
+        "faq": true,
+        "noPageErrors": true
+      },
+      "errors": []
+    },
+    {
+      "profile": "tablet-landscape",
+      "checks": {
+        "navigation": true,
+        "prices": true,
+        "tab": true,
+        "search": true,
+        "faq": true,
+        "noPageErrors": true
+      },
+      "errors": []
+    },
+    {
+      "profile": "phone-small",
+      "checks": {
+        "open": true,
+        "close": true,
+        "navigation": true,
+        "closeOnNavigate": true,
+        "prices": true,
+        "tab": true,
+        "search": true,
+        "faq": true,
+        "noPageErrors": true
+      },
+      "errors": []
+    }
+  ],
+  "checks": 42,
+  "originalRequests": 0,
+  "blockedExternal": 0
+}

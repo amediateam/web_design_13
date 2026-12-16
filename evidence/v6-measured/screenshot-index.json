@@ -1,0 +1,450 @@
+[
+  {
+    "profile": "w320",
+    "path": "/",
+    "file": "screens/w320-home.png",
+    "sha256": "6649f8bed4b8d8be92e4dd6a6f941ed99832cf72722e9fedfa67fa42589d48f2",
+    "width": 320,
+    "height": 900
+  },
+  {
+    "profile": "w320",
+    "path": "/customer-portals",
+    "file": "screens/w320-customer-portals.png",
+    "sha256": "815d561a04331d83a940276f37437c1842f80592f1526bd4f029e7d72ff80d1e",
+    "width": 320,
+    "height": 900
+  },
+  {
+    "profile": "w320",
+    "path": "/internal-tools",
+    "file": "screens/w320-internal-tools.png",
+    "sha256": "25ac319b2f3b0028693cada718a31e52cbf98fd1c892e8ae50df60ba134525d9",
+    "width": 320,
+    "height": 900
+  },
+  {
+    "profile": "w320",
+    "path": "/partner-apps",
+    "file": "screens/w320-partner-apps.png",
+    "sha256": "5261017e40fbd5687d8d91b6cea0f7768877daba930d0027e19bcf146b5fc33f",
+    "width": 320,
+    "height": 900
+  },
+  {
+    "profile": "w320",
+    "path": "/pricing",
+    "file": "screens/w320-pricing.png",
+    "sha256": "843f0d3b3dfc1a8f5bcd6d7e21c979481dc042393f4c5a620e5d60217d2c292b",
+    "width": 320,
+    "height": 900
+  },
+  {
+    "profile": "w320",
+    "path": "/airtable",
+    "file": "screens/w320-airtable.png",
+    "sha256": "a0a739a72ad85a0f3f57fe716d79387dd800ec50f20fd09b1011bc2a2c0d50c3",
+    "width": 320,
+    "height": 900
+  },
+  {
+    "profile": "w320",
+    "path": "/google-sheets",
+    "file": "screens/w320-google-sheets.png",
+    "sha256": "12404346a00af4efc60daa4c831d119112f1e8182ebcb35799160913b1594421",
+    "width": 320,
+    "height": 900
+  },
+  {
+    "profile": "w320",
+    "path": "/data-sources",
+    "file": "screens/w320-data-sources.png",
+    "sha256": "6fd97317b80ed3dad424dab6da98771edbaca148b9daa817de8d19dd7351572f",
+    "width": 320,
+    "height": 900
+  },
+  {
+    "profile": "w521",
+    "path": "/",
+    "file": "screens/w521-home.png",
+    "sha256": "502322d6d3ae7c77cb2b275c2252ce4c830b2de6cc786e919a3ee006880ed3ff",
+    "width": 521,
+    "height": 900
+  },
+  {
+    "profile": "w521",
+    "path": "/customer-portals",
+    "file": "screens/w521-customer-portals.png",
+    "sha256": "71c6d3834526a37879f52b3c5ad2b8200c4c1425a9262af7233e91f4a35a6ef5",
+    "width": 521,
+    "height": 900
+  },
+  {
+    "profile": "w521",
+    "path": "/internal-tools",
+    "file": "screens/w521-internal-tools.png",
+    "sha256": "028632d239196d3f02118bacb79b48706ef4a2ea04ca57ab927db5035bff8934",
+    "width": 521,
+    "height": 900
+  },
+  {
+    "profile": "w521",
+    "path": "/partner-apps",
+    "file": "screens/w521-partner-apps.png",
+    "sha256": "a0bc9da8a9b4337fb42a0e91db341059e6e8363c3d93f84c7637dec3b6cf1815",
+    "width": 521,
+    "height": 900
+  },
+  {
+    "profile": "w521",
+    "path": "/pricing",
+    "file": "screens/w521-pricing.png",
+    "sha256": "a466fb5807a3b192a86fe273f3d1603cc52f43f2de1b9299fe3b0e774b279f39",
+    "width": 521,
+    "height": 900
+  },
+  {
+    "profile": "w521",
+    "path": "/airtable",
+    "file": "screens/w521-airtable.png",
+    "sha256": "9ed9c3f2df5a6b4d900c0bedceb3d1863467a1af40e3f1253a1fa466dcfd9c53",
+    "width": 521,
+    "height": 900
+  },
+  {
+    "profile": "w521",
+    "path": "/google-sheets",
+    "file": "screens/w521-google-sheets.png",
+    "sha256": "82104c73ec86cbb5cfae68acbca82aa53b697a7f1a2155c712b021dcbbeff867",
+    "width": 521,
+    "height": 900
+  },
+  {
+    "profile": "w521",
+    "path": "/data-sources",
+    "file": "screens/w521-data-sources.png",
+    "sha256": "8519d847f498271bfc679b15a47188b129ee6e06c4e8b41d49ac29989133afa9",
+    "width": 521,
+    "height": 900
+  },
+  {
+    "profile": "w851",
+    "path": "/",
+    "file": "screens/w851-home.png",
+    "sha256": "65ea0ad107bf4d7a64cc4b2689e98e5cb7a5fb31c47b2fd38d64778b8543c964",
+    "width": 851,
+    "height": 900
+  },
+  {
+    "profile": "w851",
+    "path": "/customer-portals",
+    "file": "screens/w851-customer-portals.png",
+    "sha256": "31d08f0278215beadeafd3610d1169b830c81497f887f871fe8e503363a5d84c",
+    "width": 851,
+    "height": 900
+  },
+  {
+    "profile": "w851",
+    "path": "/internal-tools",
+    "file": "screens/w851-internal-tools.png",
+    "sha256": "0b10d66755056698cac15432ad22858064a191e42bf85524a4fa085fcfced805",
+    "width": 851,
+    "height": 900
+  },
+  {
+    "profile": "w851",
+    "path": "/partner-apps",
+    "file": "screens/w851-partner-apps.png",
+    "sha256": "37edbb87e4e5f385c6a8257ad00ef571c85f54534617824d4173fa42cac2f6fc",
+    "width": 851,
+    "height": 900
+  },
+  {
+    "profile": "w851",
+    "path": "/pricing",
+    "file": "screens/w851-pricing.png",
+    "sha256": "2c1d27f98e72f5993b92212d1e567cc72123e315fab130c835ef115928b7d067",
+    "width": 851,
+    "height": 900
+  },
+  {
+    "profile": "w851",
+    "path": "/airtable",
+    "file": "screens/w851-airtable.png",
+    "sha256": "aae1cb238b9f68d91d2a18456f4f7f7f1a219112cb07c74d26c907266c09d981",
+    "width": 851,
+    "height": 900
+  },
+  {
+    "profile": "w851",
+    "path": "/google-sheets",
+    "file": "screens/w851-google-sheets.png",
+    "sha256": "39fb7bdbadd2cd37df3e1882d5bf66201030362f43a9cc61917bad4ae00e7b70",
+    "width": 851,
+    "height": 900
+  },
+  {
+    "profile": "w851",
+    "path": "/data-sources",
+    "file": "screens/w851-data-sources.png",
+    "sha256": "2d46537d093485480cd657c2a24fdc32f528919d2a8796dc23a73ae18bffe390",
+    "width": 851,
+    "height": 900
+  },
+  {
+    "profile": "phone-landscape",
+    "path": "/",
+    "file": "screens/phone-landscape-home.png",
+    "sha256": "12967fcb6f1d465175f5ffe4c62bf0ab14cc0d560aeb89fbb7cb3190fa94e802",
+    "width": 2532,
+    "height": 1170
+  },
+  {
+    "profile": "phone-landscape",
+    "path": "/customer-portals",
+    "file": "screens/phone-landscape-customer-portals.png",
+    "sha256": "5876d9d8cb0512251981be3a4ad65f388d4c3ef0a1b9acc93480f312cb410638",
+    "width": 2532,
+    "height": 1170
+  },
+  {
+    "profile": "phone-landscape",
+    "path": "/internal-tools",
+    "file": "screens/phone-landscape-internal-tools.png",
+    "sha256": "1e9b84994089200ccd48719e2cf949f60d58818920420f85357dd632662908cd",
+    "width": 2532,
+    "height": 1170
+  },
+  {
+    "profile": "phone-landscape",
+    "path": "/partner-apps",
+    "file": "screens/phone-landscape-partner-apps.png",
+    "sha256": "5dc12d741d49f426842dd8a7e5d6cbf19e6838a6cd7000888a891c036b619b88",
+    "width": 2532,
+    "height": 1170
+  },
+  {
+    "profile": "phone-landscape",
+    "path": "/pricing",
+    "file": "screens/phone-landscape-pricing.png",
+    "sha256": "978d6bd7cc9b35e9d7696b8bec2492cf49f3cab13e79ddb9e9da059ccb6413da",
+    "width": 2532,
+    "height": 1170
+  },
+  {
+    "profile": "phone-landscape",
+    "path": "/airtable",
+    "file": "screens/phone-landscape-airtable.png",
+    "sha256": "94559333d4abbfde7e8d3a1cc802dfa3a22399b0cd786194f37b38ce49258460",
+    "width": 2532,
+    "height": 1170
+  },
+  {
+    "profile": "phone-landscape",
+    "path": "/google-sheets",
+    "file": "screens/phone-landscape-google-sheets.png",
+    "sha256": "68819ce3a546b94b683b9a465317c4323d4bf4e934e37ed7eda5a22dad32e53f",
+    "width": 2532,
+    "height": 1170
+  },
+  {
+    "profile": "phone-landscape",
+    "path": "/data-sources",
+    "file": "screens/phone-landscape-data-sources.png",
+    "sha256": "3762e79397673a4a47818e3559d7da123fc450b3c6a5cb2e49defdbf9acda8b3",
+    "width": 2532,
+    "height": 1170
+  },
+  {
+    "profile": "tablet-portrait",
+    "path": "/",
+    "file": "screens/tablet-portrait-home.png",
+    "sha256": "2067ba43aa2d9f5a59a10779d9a7f20f8f29d608e8869a0c100859a06d5d5a00",
+    "width": 1536,
+    "height": 2048
+  },
+  {
+    "profile": "tablet-portrait",
+    "path": "/customer-portals",
+    "file": "screens/tablet-portrait-customer-portals.png",
+    "sha256": "99132b33eada7383f5bbbe63dd392c7bc524822450a15fc4bbab92fc46260940",
+    "width": 1536,
+    "height": 2048
+  },
+  {
+    "profile": "tablet-portrait",
+    "path": "/internal-tools",
+    "file": "screens/tablet-portrait-internal-tools.png",
+    "sha256": "26b33be6a54300da936738e1940f84320a7d8098b347d59e4dd7c9e38f67c234",
+    "width": 1536,
+    "height": 2048
+  },
+  {
+    "profile": "tablet-portrait",
+    "path": "/partner-apps",
+    "file": "screens/tablet-portrait-partner-apps.png",
+    "sha256": "96cf586c17b79bea239b89bea24483969af3d7f9c86da846d7eaea2cbd6d2b05",
+    "width": 1536,
+    "height": 2048
+  },
+  {
+    "profile": "tablet-portrait",
+    "path": "/pricing",
+    "file": "screens/tablet-portrait-pricing.png",
+    "sha256": "7a793cd6c4b8c8239dbead34d23bfdb62a71a8b704612355f5e92b4f81cf54c7",
+    "width": 1536,
+    "height": 2048
+  },
+  {
+    "profile": "tablet-portrait",
+    "path": "/airtable",
+    "file": "screens/tablet-portrait-airtable.png",
+    "sha256": "c85c1453f6550bb4ab56c2054cd417d2e53ddf1ef984030598ed1c15027ba306",
+    "width": 1536,
+    "height": 2048
+  },
+  {
+    "profile": "tablet-portrait",
+    "path": "/google-sheets",
+    "file": "screens/tablet-portrait-google-sheets.png",
+    "sha256": "be0ca7186a93e8e9be9ff479561f495ed70abc0cdeedb4490193379adf1b322c",
+    "width": 1536,
+    "height": 2048
+  },
+  {
+    "profile": "tablet-portrait",
+    "path": "/data-sources",
+    "file": "screens/tablet-portrait-data-sources.png",
+    "sha256": "8c5f3cac24d242a65e28ef77028fd1c4e0d1598fa59343a03389d41c26a2a2e9",
+    "width": 1536,
+    "height": 2048
+  },
+  {
+    "profile": "tablet-landscape",
+    "path": "/",
+    "file": "screens/tablet-landscape-home.png",
+    "sha256": "3e9b03726e92d8aca42ed1fa8a0c89cc719a462d568b452299a8bd04366efc80",
+    "width": 2048,
+    "height": 1536
+  },
+  {
+    "profile": "tablet-landscape",
+    "path": "/customer-portals",
+    "file": "screens/tablet-landscape-customer-portals.png",
+    "sha256": "42b9f6c89759678f0bf0a12308755f5ef22e7939b9159fd9397cf6f6e7e38521",
+    "width": 2048,
+    "height": 1536
+  },
+  {
+    "profile": "tablet-landscape",
+    "path": "/internal-tools",
+    "file": "screens/tablet-landscape-internal-tools.png",
+    "sha256": "fc6ad7377e10cd03910d691d3ae0fc8b450258a20e41e191825c3c7da7a8a9da",
+    "width": 2048,
+    "height": 1536
+  },
+  {
+    "profile": "tablet-landscape",
+    "path": "/partner-apps",
+    "file": "screens/tablet-landscape-partner-apps.png",
+    "sha256": "6b1501e1f122d9a1bed225b55e774d12c5181b6a1e2a8faf39124e1e212ad150",
+    "width": 2048,
+    "height": 1536
+  },
+  {
+    "profile": "tablet-landscape",
+    "path": "/pricing",
+    "file": "screens/tablet-landscape-pricing.png",
+    "sha256": "ec61294c3bb51c9ee935a32900e6bb0b3d524197bf099cfc004bea701a50e5fa",
+    "width": 2048,
+    "height": 1536
+  },
+  {
+    "profile": "tablet-landscape",
+    "path": "/airtable",
+    "file": "screens/tablet-landscape-airtable.png",
+    "sha256": "310c5f9a34f5c7e87751f92b677fdfa43d6be0c8f74e47e55afb700681dc94e6",
+    "width": 2048,
+    "height": 1536
+  },
+  {
+    "profile": "tablet-landscape",
+    "path": "/google-sheets",
+    "file": "screens/tablet-landscape-google-sheets.png",
+    "sha256": "02aa58ec43580171ca8a216f3ef91dc80872781c75edd3c460f4c5658fa012b0",
+    "width": 2048,
+    "height": 1536
+  },
+  {
+    "profile": "tablet-landscape",
+    "path": "/data-sources",
+    "file": "screens/tablet-landscape-data-sources.png",
+    "sha256": "bf7784ef27e8f5a31f51949b85aef8eaa615b3203681118a0953c5fdcb9b740e",
+    "width": 2048,
+    "height": 1536
+  },
+  {
+    "profile": "desktop-dpr2",
+    "path": "/",
+    "file": "screens/desktop-dpr2-home.png",
+    "sha256": "ea54bddfba2772591b7a3501566876fbd52c5037cce33698f3a6249c57688e93",
+    "width": 2880,
+    "height": 1800
+  },
+  {
+    "profile": "desktop-dpr2",
+    "path": "/customer-portals",
+    "file": "screens/desktop-dpr2-customer-portals.png",
+    "sha256": "651f81e9a84cdbabf098378a5bd839c2bb12f27f32f182ac65c9b8f3e498d480",
+    "width": 2880,
+    "height": 1800
+  },
+  {
+    "profile": "desktop-dpr2",
+    "path": "/internal-tools",
+    "file": "screens/desktop-dpr2-internal-tools.png",
+    "sha256": "2fc1e4122ba7934805ffc173da49373502a4e210ba57e108d75ae059cb142d3e",
+    "width": 2880,
+    "height": 1800
+  },
+  {
+    "profile": "desktop-dpr2",
+    "path": "/partner-apps",
+    "file": "screens/desktop-dpr2-partner-apps.png",
+    "sha256": "731c20731a6e313da96f959f5a8d72f26e66376fe479b4c152224bd9ab910b17",
+    "width": 2880,
+    "height": 1800
+  },
+  {
+    "profile": "desktop-dpr2",
+    "path": "/pricing",
+    "file": "screens/desktop-dpr2-pricing.png",
+    "sha256": "8dd55c49fd90a35104248cde839413497bbc742607bb718e57128a7a119fd2c1",
+    "width": 2880,
+    "height": 1800
+  },
+  {
+    "profile": "desktop-dpr2",
+    "path": "/airtable",
+    "file": "screens/desktop-dpr2-airtable.png",
+    "sha256": "95fd2a9db6726c5e341ec533534c3bb21563bdfc3a3c55179cf634ddaf93320e",
+    "width": 2880,
+    "height": 1800
+  },
+  {
+    "profile": "desktop-dpr2",
+    "path": "/google-sheets",
+    "file": "screens/desktop-dpr2-google-sheets.png",
+    "sha256": "546feee2776f702f5a3c924d089c891a3314761550917e4ed4340eb1a1939fde",
+    "width": 2880,
+    "height": 1800
+  },
+  {
+    "profile": "desktop-dpr2",
+    "path": "/data-sources",
+    "file": "screens/desktop-dpr2-data-sources.png",
+    "sha256": "2ec9473467220b6abbac0ca12d1cd53cd50e55fc2caa8b9722aa3dad18bfc8b6",
+    "width": 2880,
+    "height": 1800
+  }
+]

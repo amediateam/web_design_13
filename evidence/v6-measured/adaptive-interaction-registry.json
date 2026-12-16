@@ -1,0 +1,163 @@
+[
+  {
+    "profile": "phone-portrait",
+    "checks": {
+      "open": true,
+      "close": true,
+      "navigation": true,
+      "closeOnNavigate": true,
+      "prices": true,
+      "tab": true,
+      "search": true,
+      "faq": true,
+      "noPageErrors": true
+    },
+    "errors": []
+  },
+  {
+    "profile": "phone-landscape",
+    "checks": {
+      "open": true,
+      "close": true,
+      "navigation": true,
+      "closeOnNavigate": true,
+      "prices": true,
+      "tab": true,
+      "search": true,
+      "faq": true,
+      "noPageErrors": true
+    },
+    "errors": []
+  },
+  {
+    "profile": "tablet-portrait",
+    "checks": {
+      "open": true,
+      "close": true,
+      "navigation": true,
+      "closeOnNavigate": true,
+      "prices": true,
+      "tab": true,
+      "search": true,
+      "faq": true,
+      "noPageErrors": true
+    },
+    "errors": []
+  },
+  {
+    "profile": "tablet-landscape",
+    "checks": {
+      "navigation": true,
+      "prices": true,
+      "tab": true,
+      "search": true,
+      "faq": true,
+      "noPageErrors": true
+    },
+    "errors": []
+  },
+  {
+    "profile": "phone-small",
+    "checks": {
+      "open": true,
+      "close": true,
+      "navigation": true,
+      "closeOnNavigate": true,
+      "prices": true,
+      "tab": true,
+      "search": true,
+      "faq": true,
+      "noPageErrors": true
+    },
+    "errors": []
+  },
+  {
+    "profile": "live-resize",
+    "orientation": [
+      {
+        "width": 390,
+        "height": 844,
+        "actual": {
+          "width": 390,
+          "height": 844,
+          "dpr": 2,
+          "visualWidth": 390,
+          "visualScale": 1,
+          "touch": 1,
+          "portrait": true
+        },
+        "overflow": false,
+        "menu": 1,
+        "nav": 0
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "actual": {
+          "width": 844,
+          "height": 390,
+          "dpr": 2,
+          "visualWidth": 844,
+          "visualScale": 1,
+          "touch": 1,
+          "portrait": false
+        },
+        "overflow": false,
+        "menu": 1,
+        "nav": 0
+      },
+      {
+        "width": 1024,
+        "height": 768,
+        "actual": {
+          "width": 1024,
+          "height": 768,
+          "dpr": 2,
+          "visualWidth": 1024,
+          "visualScale": 1,
+          "touch": 1,
+          "portrait": false
+        },
+        "overflow": false,
+        "menu": 0,
+        "nav": 1
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "actual": {
+          "width": 768,
+          "height": 1024,
+          "dpr": 2,
+          "visualWidth": 768,
+          "visualScale": 1,
+          "touch": 1,
+          "portrait": true
+        },
+        "overflow": false,
+        "menu": 1,
+        "nav": 0
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "actual": {
+          "width": 390,
+          "height": 844,
+          "dpr": 2,
+          "visualWidth": 390,
+          "visualScale": 1,
+          "touch": 1,
+          "portrait": true
+        },
+        "overflow": false,
+        "menu": 1,
+        "nav": 0
+      }
+    ],
+    "checks": {
+      "noOverflow": true,
+      "breakpoint": true
+    }
+  }
+]

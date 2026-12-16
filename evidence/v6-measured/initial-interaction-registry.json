@@ -1,0 +1,126 @@
+[
+  {
+    "profile": "phone-portrait",
+    "error": "Error: locator.fill: Error: strict mode violation: getByRole('textbox', { name: 'Search orders' }) resolved to 2 elements:\n    1) <input value=\"\" placeholder=\"Search\" aria-label=\"Search orders\"/> aka locator('section').filter({ hasText: 'Data to applicationsBuild a' }).getByPlaceholder('Search')\n    2) <input value=\"\" placeholder=\"Search\" aria-label=\"Search orders\"/> aka getByRole('tabpanel', { na",
+    "checks": {
+      "completed": false
+    }
+  },
+  {
+    "profile": "phone-landscape",
+    "error": "Error: locator.fill: Error: strict mode violation: getByRole('textbox', { name: 'Search orders' }) resolved to 2 elements:\n    1) <input value=\"\" placeholder=\"Search\" aria-label=\"Search orders\"/> aka locator('section').filter({ hasText: 'Data to applicationsBuild a' }).getByPlaceholder('Search')\n    2) <input value=\"\" placeholder=\"Search\" aria-label=\"Search orders\"/> aka getByRole('tabpanel', { na",
+    "checks": {
+      "completed": false
+    }
+  },
+  {
+    "profile": "tablet-portrait",
+    "error": "Error: locator.fill: Error: strict mode violation: getByRole('textbox', { name: 'Search orders' }) resolved to 2 elements:\n    1) <input value=\"\" placeholder=\"Search\" aria-label=\"Search orders\"/> aka locator('section').filter({ hasText: 'Data to applicationsBuild a' }).getByPlaceholder('Search')\n    2) <input value=\"\" placeholder=\"Search\" aria-label=\"Search orders\"/> aka getByRole('tabpanel', { na",
+    "checks": {
+      "completed": false
+    }
+  },
+  {
+    "profile": "tablet-landscape",
+    "error": "Error: locator.fill: Error: strict mode violation: getByRole('textbox', { name: 'Search orders' }) resolved to 2 elements:\n    1) <input value=\"\" placeholder=\"Search\" aria-label=\"Search orders\"/> aka locator('section').filter({ hasText: 'Data to applicationsBuild a' }).getByPlaceholder('Search')\n    2) <input value=\"\" placeholder=\"Search\" aria-label=\"Search orders\"/> aka getByRole('tabpanel', { na",
+    "checks": {
+      "completed": false
+    }
+  },
+  {
+    "profile": "phone-small",
+    "error": "Error: locator.fill: Error: strict mode violation: getByRole('textbox', { name: 'Search orders' }) resolved to 2 elements:\n    1) <input value=\"\" placeholder=\"Search\" aria-label=\"Search orders\"/> aka locator('section').filter({ hasText: 'Data to applicationsBuild a' }).getByPlaceholder('Search')\n    2) <input value=\"\" placeholder=\"Search\" aria-label=\"Search orders\"/> aka getByRole('tabpanel', { na",
+    "checks": {
+      "completed": false
+    }
+  },
+  {
+    "profile": "live-resize",
+    "orientation": [
+      {
+        "width": 390,
+        "height": 844,
+        "actual": {
+          "width": 390,
+          "height": 844,
+          "dpr": 2,
+          "visualWidth": 390,
+          "visualScale": 1,
+          "touch": 1,
+          "portrait": true
+        },
+        "overflow": false,
+        "menu": 1,
+        "nav": 0
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "actual": {
+          "width": 844,
+          "height": 390,
+          "dpr": 2,
+          "visualWidth": 844,
+          "visualScale": 1,
+          "touch": 1,
+          "portrait": false
+        },
+        "overflow": false,
+        "menu": 1,
+        "nav": 0
+      },
+      {
+        "width": 1024,
+        "height": 768,
+        "actual": {
+          "width": 1024,
+          "height": 768,
+          "dpr": 2,
+          "visualWidth": 1024,
+          "visualScale": 1,
+          "touch": 1,
+          "portrait": false
+        },
+        "overflow": false,
+        "menu": 0,
+        "nav": 1
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "actual": {
+          "width": 768,
+          "height": 1024,
+          "dpr": 2,
+          "visualWidth": 768,
+          "visualScale": 1,
+          "touch": 1,
+          "portrait": true
+        },
+        "overflow": false,
+        "menu": 1,
+        "nav": 0
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "actual": {
+          "width": 390,
+          "height": 844,
+          "dpr": 2,
+          "visualWidth": 390,
+          "visualScale": 1,
+          "touch": 1,
+          "portrait": true
+        },
+        "overflow": false,
+        "menu": 1,
+        "nav": 0
+      }
+    ],
+    "checks": {
+      "noOverflow": true,
+      "breakpoint": true
+    }
+  }
+]

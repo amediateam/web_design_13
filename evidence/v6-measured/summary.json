@@ -1,0 +1,23 @@
+{
+  "status": "PASS_SCOPED_LOCAL_RESPONSIVE",
+  "matrixRun": 49730696496,
+  "matrixArtifact": 16968725541,
+  "geometryRecords": 168,
+  "geometryChecks": 1512,
+  "geometryFailures": 0,
+  "screenHashMatches": 56,
+  "protectedPngMatches": 16,
+  "h1Matches": 48,
+  "mae": 0.12526204442820832,
+  "touchChecks": 42,
+  "liveResizeChecks": 2,
+  "interactionChecks": 44,
+  "originalRequests": 0,
+  "accessibilityDiagnostics": {
+    "enabledTouchControlObservations": 723,
+    "below24pxEitherDimension": 415,
+    "scope": "Size screening only; spacing and applicable exceptions not assessed. Full accessibility compliance HOLD."
+  },
+  "originalResponsiveParity": "HOLD",
+  "deviceCertification": "HOLD"
+}

@@ -1,0 +1,40 @@
+{
+  "profiles": 21,
+  "routes": 8,
+  "geometryRecords": 168,
+  "geometryChecks": 1512,
+  "geometryFailures": [],
+  "errors": [],
+  "interactionChecks": 7,
+  "interactionFailures": [
+    {
+      "profile": "phone-portrait",
+      "gate": "completed",
+      "error": "Error: locator.fill: Error: strict mode violation: getByRole('textbox', { name: 'Search orders' }) resolved to 2 elements:\n    1) <input value=\"\" placeholder=\"Search\" aria-label=\"Search orders\"/> aka locator('section').filter({ hasText: 'Data to applicationsBuild a' }).getByPlaceholder('Search')\n    2) <input value=\"\" placeholder=\"Search\" aria-label=\"Search orders\"/> aka getByRole('tabpanel', { na"
+    },
+    {
+      "profile": "phone-landscape",
+      "gate": "completed",
+      "error": "Error: locator.fill: Error: strict mode violation: getByRole('textbox', { name: 'Search orders' }) resolved to 2 elements:\n    1) <input value=\"\" placeholder=\"Search\" aria-label=\"Search orders\"/> aka locator('section').filter({ hasText: 'Data to applicationsBuild a' }).getByPlaceholder('Search')\n    2) <input value=\"\" placeholder=\"Search\" aria-label=\"Search orders\"/> aka getByRole('tabpanel', { na"
+    },
+    {
+      "profile": "tablet-portrait",
+      "gate": "completed",
+      "error": "Error: locator.fill: Error: strict mode violation: getByRole('textbox', { name: 'Search orders' }) resolved to 2 elements:\n    1) <input value=\"\" placeholder=\"Search\" aria-label=\"Search orders\"/> aka locator('section').filter({ hasText: 'Data to applicationsBuild a' }).getByPlaceholder('Search')\n    2) <input value=\"\" placeholder=\"Search\" aria-label=\"Search orders\"/> aka getByRole('tabpanel', { na"
+    },
+    {
+      "profile": "tablet-landscape",
+      "gate": "completed",
+      "error": "Error: locator.fill: Error: strict mode violation: getByRole('textbox', { name: 'Search orders' }) resolved to 2 elements:\n    1) <input value=\"\" placeholder=\"Search\" aria-label=\"Search orders\"/> aka locator('section').filter({ hasText: 'Data to applicationsBuild a' }).getByPlaceholder('Search')\n    2) <input value=\"\" placeholder=\"Search\" aria-label=\"Search orders\"/> aka getByRole('tabpanel', { na"
+    },
+    {
+      "profile": "phone-small",
+      "gate": "completed",
+      "error": "Error: locator.fill: Error: strict mode violation: getByRole('textbox', { name: 'Search orders' }) resolved to 2 elements:\n    1) <input value=\"\" placeholder=\"Search\" aria-label=\"Search orders\"/> aka locator('section').filter({ hasText: 'Data to applicationsBuild a' }).getByPlaceholder('Search')\n    2) <input value=\"\" placeholder=\"Search\" aria-label=\"Search orders\"/> aka getByRole('tabpanel', { na"
+    }
+  ],
+  "screens": 56,
+  "originalRequests": 0,
+  "blockedExternal": 0,
+  "scope": "Local Chromium CSS viewport/DPR/touch emulation; not physical-device certification. Original responsive parity outside archived endpoints HOLD."
+}
