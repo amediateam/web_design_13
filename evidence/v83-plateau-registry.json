@@ -1,0 +1,304 @@
+{
+  "run": 49753911128,
+  "archived": {
+    "snapshots": 24,
+    "nodes": 1703338,
+    "edges": 7589688,
+    "reachable": 1703051,
+    "weakExcluded": 295348,
+    "maxIterations": 11,
+    "independentNetworkXChecks": 2,
+    "detachedFlag2": 0,
+    "representative": {
+      "source": "16976467771/direct-cdp-1",
+      "beforeReachableSelfBytes": 4024539,
+      "afterReachableSelfBytes": 4183463,
+      "groups": [
+        {
+          "name": "Performance",
+          "before": 42360,
+          "after": 51524
+        },
+        {
+          "name": "LayoutShift",
+          "before": 19480,
+          "after": 46800
+        },
+        {
+          "name": "LayoutShiftAttribution",
+          "before": 9880,
+          "after": 22800
+        },
+        {
+          "name": "DOMRectReadOnly",
+          "before": 8080,
+          "after": 17600
+        },
+        {
+          "name": "HTMLInputElement",
+          "before": 1632,
+          "after": 1632
+        }
+      ]
+    },
+    "scope": "Non-weak edge graph only; groups can overlap, not DevTools ephemeron-aware retained size. Two raw graph crosschecks via NetworkX matched the reported values."
+  },
+  "pairs": [
+    {
+      "trial": 1,
+      "artifact": 16977703295,
+      "sha256": "2d5ea3f795d341746b5b76f510f053a9ef5821ce96efbe2028b4084ef2743a44",
+      "registrySha256": "6843933fda89df935c5b3606e5836f6c7bb911b93c8d060b99f1e3aca776d92e",
+      "dominatorSha256": "6e442a499119735bc719653f6cff5445ebebdcf5a0aac21165922816109a3727",
+      "direct": {
+        "elapsedMs": 90009,
+        "cycles": 238,
+        "heap": [
+          3139364,
+          3230028,
+          3103596,
+          3201804,
+          3313772,
+          3313772,
+          3313772
+        ],
+        "layoutShiftRetained": [
+          19480,
+          42240
+        ],
+        "performanceRetained": [
+          25608,
+          47388
+        ],
+        "inputRetained": [
+          1648,
+          1648
+        ],
+        "delta": 174408,
+        "lateActiveDelta": 111968,
+        "cooldownDelta": 0
+      },
+      "idle": {
+        "elapsedMs": 90010,
+        "cycles": 0,
+        "heap": [
+          3137524,
+          3148104,
+          3148104,
+          3148104,
+          3148104,
+          3148104,
+          3148104
+        ],
+        "layoutShiftRetained": [
+          19480,
+          19480
+        ],
+        "performanceRetained": [
+          24584,
+          24584
+        ],
+        "inputRetained": [
+          1632,
+          1632
+        ],
+        "delta": 10580,
+        "lateActiveDelta": 0,
+        "cooldownDelta": 0
+      }
+    },
+    {
+      "trial": 2,
+      "artifact": 16977202966,
+      "sha256": "fccbd032b7b58a2007722d7e00f075dfd9e41eec5cd1dec2acfebe4d4d2172fc",
+      "registrySha256": "d04a6f85cecaab0b5e09bae677af7dee519abf2a31e15d95957871e4f99b0ac9",
+      "dominatorSha256": "c4478b59a9318828ed74533c199062a5c6974dc973c65d395dc165cc55c0fc73",
+      "direct": {
+        "elapsedMs": 90011,
+        "cycles": 237,
+        "heap": [
+          3135508,
+          3231300,
+          3288268,
+          3201988,
+          3318464,
+          3318464,
+          3318464
+        ],
+        "layoutShiftRetained": [
+          18720,
+          39960
+        ],
+        "performanceRetained": [
+          25104,
+          45108
+        ],
+        "inputRetained": [
+          1632,
+          1632
+        ],
+        "delta": 182956,
+        "lateActiveDelta": 116476,
+        "cooldownDelta": 0
+      },
+      "idle": {
+        "elapsedMs": 90009,
+        "cycles": 0,
+        "heap": [
+          3144004,
+          3148484,
+          3148484,
+          3148484,
+          3148484,
+          3148484,
+          3148484
+        ],
+        "layoutShiftRetained": [
+          17960,
+          17960
+        ],
+        "performanceRetained": [
+          36120,
+          23064
+        ],
+        "inputRetained": [
+          1632,
+          1632
+        ],
+        "delta": 4480,
+        "lateActiveDelta": 0,
+        "cooldownDelta": 0
+      }
+    },
+    {
+      "trial": 3,
+      "artifact": 16978302267,
+      "sha256": "6b29711cfa82b27d52fe249c28c845dcdcf552a0be82f153fc153e840d3142e1",
+      "registrySha256": "4bf262416a4dd71ee33e35ced8654c2613fc334f1b46f5c17a41b627d80365e8",
+      "dominatorSha256": "5b35b3a241f9ef9b9fc6ba74abd2b450fef91f886d62eb7242ba4ec35f49ae70",
+      "direct": {
+        "elapsedMs": 90014,
+        "cycles": 239,
+        "heap": [
+          3142696,
+          3235200,
+          3110184,
+          3201532,
+          3314588,
+          3314588,
+          3314588
+        ],
+        "layoutShiftRetained": [
+          19480,
+          44520
+        ],
+        "performanceRetained": [
+          41720,
+          49908
+        ],
+        "inputRetained": [
+          1648,
+          1648
+        ],
+        "delta": 171892,
+        "lateActiveDelta": 113056,
+        "cooldownDelta": 0
+      },
+      "idle": {
+        "elapsedMs": 90013,
+        "cycles": 0,
+        "heap": [
+          3128076,
+          3137940,
+          3137940,
+          3137940,
+          3137940,
+          3137940,
+          3137940
+        ],
+        "layoutShiftRetained": [
+          18720,
+          18720
+        ],
+        "performanceRetained": [
+          28688,
+          23824
+        ],
+        "inputRetained": [
+          1648,
+          1648
+        ],
+        "delta": 9864,
+        "lateActiveDelta": 0,
+        "cooldownDelta": 0
+      }
+    }
+  ],
+  "new": {
+    "sessions": 6,
+    "pairedTrials": 3,
+    "durationNominalMs": 90000,
+    "activeMs": 60000,
+    "cooldownMs": 30000,
+    "sampleTimesMs": [
+      0,
+      15000,
+      30000,
+      45000,
+      60000,
+      75000,
+      90000
+    ],
+    "postWarmupSamples": 36,
+    "warmupCycles": 180,
+    "measuredCycles": 714,
+    "snapshots": 12,
+    "verifiedSnapshotSHA256": 12,
+    "nodes": 814751,
+    "edges": 3626228,
+    "reachable": 814708,
+    "weakExcluded": 147856,
+    "detachedFlag2": 0,
+    "medianDirectDelta": 174408,
+    "medianIdleDelta": 9864,
+    "medianDirectLateActiveDelta": 113056,
+    "medianDirectSeries": [
+      3139364,
+      3231300,
+      3110184,
+      3201804,
+      3314588,
+      3314588,
+      3314588
+    ],
+    "medianIdleSeries": [
+      3137524,
+      3148104,
+      3148104,
+      3148104,
+      3148104,
+      3148104,
+      3148104
+    ],
+    "cooldownZeroGrowth": 3,
+    "activePlateau": "NOT_OBSERVED",
+    "cooldownPlateau": "PASS_SCOPED_30S",
+    "sampledDOM": {
+      "activeDocuments": 1,
+      "activeNodes": 462,
+      "activeListeners": 327,
+      "scope": "six post-warmup samples in each active session; pre-sample counters differ"
+    },
+    "scope": "Three separate paired trials, separate Chromium instances; 90s observation not long-duration certification. Matching elapsed duration does not ensure identical CPU/GC scheduling. No continuous-load plateau or leak-free claim."
+  },
+  "cumulative": {
+    "snapshots": 36,
+    "nodes": 2518089,
+    "edges": 11215916,
+    "reachable": 2517759,
+    "weakExcluded": 443204,
+    "measuredInteractionCycles": 1794,
+    "detachedFlag2": 0
+  },
+  "originalRequests": 0
+}

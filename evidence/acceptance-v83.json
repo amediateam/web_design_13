@@ -1,6 +1,6 @@
 {
   "baseline": "e4e3870c4df09643da1d143664cb5bf39ea110b6",
-  "status": "PENDING_CI",
+  "status": "PASS_SCOPED_FRAMEWORK_INVENTORY_DOMINATORS_AND_COOLDOWN_PLATEAU__ACTIVE_RETENTION_TBT_MAIN_SECURITY_HOLD",
   "protected": {
     "tests": 151,
     "png": 32,
@@ -27,5 +27,427 @@
   "lockChange": "NOT_AUTHORIZED",
   "originalRequests": 0,
   "deployment": "NOT_RUN",
-  "v9": "NOT_STARTED"
+  "v9": "NOT_STARTED",
+  "architecture": {
+    "run": 49753911128,
+    "artifact": 16977328786,
+    "sha256": "2745e77291941e9f17fb86682e1330db1188b953b22689b16c378a76159a4e91",
+    "sourceFiles": 43,
+    "clientRoots": [
+      "src/app/error.jsx",
+      "src/app/global-error.jsx",
+      "src/components/DemoTabs.jsx",
+      "src/components/Header.jsx",
+      "src/components/RendererLink.jsx",
+      "src/components/demos/Orders.jsx",
+      "src/components/demos/Partners.jsx",
+      "src/components/pricing/BillingPlans.jsx",
+      "src/hooks/useSelection.js"
+    ],
+    "clientReachable": 19,
+    "outsideClientGraph": 24,
+    "localEdges": 79,
+    "cssEdgesOutsideGraph": 5,
+    "targets": [
+      {
+        "file": "2r5mcnuwuqmrz.js",
+        "bytes": 234757,
+        "sha256": "be548cff6c5c9b75d6eb5c15ccff2299a11b23370c5709094e9f22278152897e",
+        "markers": {
+          "hydrateRoot": 2,
+          "react-dom": 1,
+          "__next_f": 2,
+          "TURBOPACK": 2,
+          "createElement": 30,
+          "useSyncExternalStore": 4
+        }
+      },
+      {
+        "file": "1cjjgoqyuobrw.js",
+        "bytes": 191240,
+        "sha256": "5db6b2803a36bcb1f26b5ba5099ae0c067dbbe16d0b7a1f7b2d87ff1b4563f6f",
+        "markers": {
+          "hydrateRoot": 0,
+          "TURBOPACK": 2,
+          "createElement": 1,
+          "useSyncExternalStore": 2
+        }
+      },
+      {
+        "file": "turbopack-2lihmh2pdnr2x.js",
+        "bytes": 10548,
+        "sha256": "8425ce667e25694132262149b9a5bee7399eba67843103caf91300c383bf20d1",
+        "markers": {
+          "TURBOPACK": 9
+        }
+      }
+    ],
+    "findings": {
+      "clientBoundaryInventory": "PASS_STATIC_SCOPE",
+      "exactModuleIdentity": "HOLD",
+      "hydrationDuration": "HOLD_NO_ISOLATED_TIMING",
+      "runtimeOptimization": "HOLD_NO_PROVEN_CHANGE",
+      "hypotheses": [
+        "Reduce imported demo variants in client DemoTabs only after measured client graph and interaction regression.",
+        "Investigate server-provided canonical href and isolated active/menu client state without changing route semantics.",
+        "Do not split or delay framework chunks or change prefetch merely on size evidence."
+      ],
+      "scope": "Source import reachability and literal markers, not compiler module graph or exclusive CPU attribution. No code optimization integrated or claimed."
+    },
+    "registry": "evidence/v83-framework-inventory.json"
+  },
+  "memory": {
+    "run": 49753911128,
+    "archived": {
+      "snapshots": 24,
+      "nodes": 1703338,
+      "edges": 7589688,
+      "reachable": 1703051,
+      "weakExcluded": 295348,
+      "maxIterations": 11,
+      "independentNetworkXChecks": 2,
+      "detachedFlag2": 0,
+      "representative": {
+        "source": "16976467771/direct-cdp-1",
+        "beforeReachableSelfBytes": 4024539,
+        "afterReachableSelfBytes": 4183463,
+        "groups": [
+          {
+            "name": "Performance",
+            "before": 42360,
+            "after": 51524
+          },
+          {
+            "name": "LayoutShift",
+            "before": 19480,
+            "after": 46800
+          },
+          {
+            "name": "LayoutShiftAttribution",
+            "before": 9880,
+            "after": 22800
+          },
+          {
+            "name": "DOMRectReadOnly",
+            "before": 8080,
+            "after": 17600
+          },
+          {
+            "name": "HTMLInputElement",
+            "before": 1632,
+            "after": 1632
+          }
+        ]
+      },
+      "scope": "Non-weak edge graph only; groups can overlap, not DevTools ephemeron-aware retained size. Two raw graph crosschecks via NetworkX matched the reported values."
+    },
+    "pairs": [
+      {
+        "trial": 1,
+        "artifact": 16977703295,
+        "sha256": "2d5ea3f795d341746b5b76f510f053a9ef5821ce96efbe2028b4084ef2743a44",
+        "registrySha256": "6843933fda89df935c5b3606e5836f6c7bb911b93c8d060b99f1e3aca776d92e",
+        "dominatorSha256": "6e442a499119735bc719653f6cff5445ebebdcf5a0aac21165922816109a3727",
+        "direct": {
+          "elapsedMs": 90009,
+          "cycles": 238,
+          "heap": [
+            3139364,
+            3230028,
+            3103596,
+            3201804,
+            3313772,
+            3313772,
+            3313772
+          ],
+          "layoutShiftRetained": [
+            19480,
+            42240
+          ],
+          "performanceRetained": [
+            25608,
+            47388
+          ],
+          "inputRetained": [
+            1648,
+            1648
+          ],
+          "delta": 174408,
+          "lateActiveDelta": 111968,
+          "cooldownDelta": 0
+        },
+        "idle": {
+          "elapsedMs": 90010,
+          "cycles": 0,
+          "heap": [
+            3137524,
+            3148104,
+            3148104,
+            3148104,
+            3148104,
+            3148104,
+            3148104
+          ],
+          "layoutShiftRetained": [
+            19480,
+            19480
+          ],
+          "performanceRetained": [
+            24584,
+            24584
+          ],
+          "inputRetained": [
+            1632,
+            1632
+          ],
+          "delta": 10580,
+          "lateActiveDelta": 0,
+          "cooldownDelta": 0
+        }
+      },
+      {
+        "trial": 2,
+        "artifact": 16977202966,
+        "sha256": "fccbd032b7b58a2007722d7e00f075dfd9e41eec5cd1dec2acfebe4d4d2172fc",
+        "registrySha256": "d04a6f85cecaab0b5e09bae677af7dee519abf2a31e15d95957871e4f99b0ac9",
+        "dominatorSha256": "c4478b59a9318828ed74533c199062a5c6974dc973c65d395dc165cc55c0fc73",
+        "direct": {
+          "elapsedMs": 90011,
+          "cycles": 237,
+          "heap": [
+            3135508,
+            3231300,
+            3288268,
+            3201988,
+            3318464,
+            3318464,
+            3318464
+          ],
+          "layoutShiftRetained": [
+            18720,
+            39960
+          ],
+          "performanceRetained": [
+            25104,
+            45108
+          ],
+          "inputRetained": [
+            1632,
+            1632
+          ],
+          "delta": 182956,
+          "lateActiveDelta": 116476,
+          "cooldownDelta": 0
+        },
+        "idle": {
+          "elapsedMs": 90009,
+          "cycles": 0,
+          "heap": [
+            3144004,
+            3148484,
+            3148484,
+            3148484,
+            3148484,
+            3148484,
+            3148484
+          ],
+          "layoutShiftRetained": [
+            17960,
+            17960
+          ],
+          "performanceRetained": [
+            36120,
+            23064
+          ],
+          "inputRetained": [
+            1632,
+            1632
+          ],
+          "delta": 4480,
+          "lateActiveDelta": 0,
+          "cooldownDelta": 0
+        }
+      },
+      {
+        "trial": 3,
+        "artifact": 16978302267,
+        "sha256": "6b29711cfa82b27d52fe249c28c845dcdcf552a0be82f153fc153e840d3142e1",
+        "registrySha256": "4bf262416a4dd71ee33e35ced8654c2613fc334f1b46f5c17a41b627d80365e8",
+        "dominatorSha256": "5b35b3a241f9ef9b9fc6ba74abd2b450fef91f886d62eb7242ba4ec35f49ae70",
+        "direct": {
+          "elapsedMs": 90014,
+          "cycles": 239,
+          "heap": [
+            3142696,
+            3235200,
+            3110184,
+            3201532,
+            3314588,
+            3314588,
+            3314588
+          ],
+          "layoutShiftRetained": [
+            19480,
+            44520
+          ],
+          "performanceRetained": [
+            41720,
+            49908
+          ],
+          "inputRetained": [
+            1648,
+            1648
+          ],
+          "delta": 171892,
+          "lateActiveDelta": 113056,
+          "cooldownDelta": 0
+        },
+        "idle": {
+          "elapsedMs": 90013,
+          "cycles": 0,
+          "heap": [
+            3128076,
+            3137940,
+            3137940,
+            3137940,
+            3137940,
+            3137940,
+            3137940
+          ],
+          "layoutShiftRetained": [
+            18720,
+            18720
+          ],
+          "performanceRetained": [
+            28688,
+            23824
+          ],
+          "inputRetained": [
+            1648,
+            1648
+          ],
+          "delta": 9864,
+          "lateActiveDelta": 0,
+          "cooldownDelta": 0
+        }
+      }
+    ],
+    "new": {
+      "sessions": 6,
+      "pairedTrials": 3,
+      "durationNominalMs": 90000,
+      "activeMs": 60000,
+      "cooldownMs": 30000,
+      "sampleTimesMs": [
+        0,
+        15000,
+        30000,
+        45000,
+        60000,
+        75000,
+        90000
+      ],
+      "postWarmupSamples": 36,
+      "warmupCycles": 180,
+      "measuredCycles": 714,
+      "snapshots": 12,
+      "verifiedSnapshotSHA256": 12,
+      "nodes": 814751,
+      "edges": 3626228,
+      "reachable": 814708,
+      "weakExcluded": 147856,
+      "detachedFlag2": 0,
+      "medianDirectDelta": 174408,
+      "medianIdleDelta": 9864,
+      "medianDirectLateActiveDelta": 113056,
+      "medianDirectSeries": [
+        3139364,
+        3231300,
+        3110184,
+        3201804,
+        3314588,
+        3314588,
+        3314588
+      ],
+      "medianIdleSeries": [
+        3137524,
+        3148104,
+        3148104,
+        3148104,
+        3148104,
+        3148104,
+        3148104
+      ],
+      "cooldownZeroGrowth": 3,
+      "activePlateau": "NOT_OBSERVED",
+      "cooldownPlateau": "PASS_SCOPED_30S",
+      "sampledDOM": {
+        "activeDocuments": 1,
+        "activeNodes": 462,
+        "activeListeners": 327,
+        "scope": "six post-warmup samples in each active session; pre-sample counters differ"
+      },
+      "scope": "Three separate paired trials, separate Chromium instances; 90s observation not long-duration certification. Matching elapsed duration does not ensure identical CPU/GC scheduling. No continuous-load plateau or leak-free claim."
+    },
+    "cumulative": {
+      "snapshots": 36,
+      "nodes": 2518089,
+      "edges": 11215916,
+      "reachable": 2517759,
+      "weakExcluded": 443204,
+      "measuredInteractionCycles": 1794,
+      "detachedFlag2": 0
+    },
+    "originalRequests": 0,
+    "registry": "evidence/v83-plateau-registry.json"
+  },
+  "migration": {
+    "plan": "evidence/v83-playwright-migration-plan.md",
+    "candidate": "1.55.1",
+    "main": "1.55.0",
+    "isolatedAudit": "HISTORICAL_PASS_V82",
+    "browserIntegrity": "HOLD_EXACT_EXECUTABLE_HASH_NOT_RECORDED",
+    "mainUpgrade": "NOT_AUTHORIZED",
+    "note": "V8.3 existing CI provisioned historical browser via pinned 1.55.0 Playwright installation; candidate browser not downloaded. Existing vulnerable downloader risk remains until approved secure provisioning migration."
+  },
+  "regression": {
+    "nextRun": 49753910430,
+    "viteRun": 49753910631,
+    "nextUnit": 20,
+    "nextBrowser": 106,
+    "viteUnit": 5,
+    "viteBrowser": 20,
+    "total": 151,
+    "status": "PASS"
+  },
+  "preservation": {
+    "baselineFiles": 291,
+    "identical": 291,
+    "appChanges": 0,
+    "lockBlob": "a13d05c7f656fc1458455b1c9d71cccec21bddb6",
+    "historicalPNGHashRechecks": 32,
+    "h1": 96,
+    "defaultMAE": 0.12526204442820832,
+    "candidateMAE": 0.12000284883896437,
+    "geometryAdaptive": "HISTORICAL_NOT_REPEATED"
+  },
+  "gates": {
+    "functional": "PASS_151_OF_151",
+    "frameworkInventory": "PASS_SCOPED",
+    "exactHydration": "HOLD",
+    "runtimeOptimization": "HOLD_NO_MEASURED_CHANGE",
+    "archivedDominators": "PASS_24",
+    "freshDominators": "PASS_12",
+    "timeMatchedControls": "PASS_3_PAIRS",
+    "cooldownPlateau": "PASS_3_OF_3_30S",
+    "activePlateau": "HOLD_POSITIVE_LATE_GROWTH",
+    "memoryLeakCertification": "HOLD",
+    "mainDependency": "HOLD_NOT_AUTHORIZED",
+    "migrationPlan": "READY_FOR_REVIEW",
+    "historicalTBT": "HOLD",
+    "originalArchiveExact": "HOLD_14_OF_16",
+    "originalParity": "HOLD",
+    "deployment": "NOT_RUN",
+    "v9": "NOT_STARTED"
+  }
 }

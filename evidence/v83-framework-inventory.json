@@ -1,0 +1,67 @@
+{
+  "run": 49753911128,
+  "artifact": 16977328786,
+  "sha256": "2745e77291941e9f17fb86682e1330db1188b953b22689b16c378a76159a4e91",
+  "sourceFiles": 43,
+  "clientRoots": [
+    "src/app/error.jsx",
+    "src/app/global-error.jsx",
+    "src/components/DemoTabs.jsx",
+    "src/components/Header.jsx",
+    "src/components/RendererLink.jsx",
+    "src/components/demos/Orders.jsx",
+    "src/components/demos/Partners.jsx",
+    "src/components/pricing/BillingPlans.jsx",
+    "src/hooks/useSelection.js"
+  ],
+  "clientReachable": 19,
+  "outsideClientGraph": 24,
+  "localEdges": 79,
+  "cssEdgesOutsideGraph": 5,
+  "targets": [
+    {
+      "file": "2r5mcnuwuqmrz.js",
+      "bytes": 234757,
+      "sha256": "be548cff6c5c9b75d6eb5c15ccff2299a11b23370c5709094e9f22278152897e",
+      "markers": {
+        "hydrateRoot": 2,
+        "react-dom": 1,
+        "__next_f": 2,
+        "TURBOPACK": 2,
+        "createElement": 30,
+        "useSyncExternalStore": 4
+      }
+    },
+    {
+      "file": "1cjjgoqyuobrw.js",
+      "bytes": 191240,
+      "sha256": "5db6b2803a36bcb1f26b5ba5099ae0c067dbbe16d0b7a1f7b2d87ff1b4563f6f",
+      "markers": {
+        "hydrateRoot": 0,
+        "TURBOPACK": 2,
+        "createElement": 1,
+        "useSyncExternalStore": 2
+      }
+    },
+    {
+      "file": "turbopack-2lihmh2pdnr2x.js",
+      "bytes": 10548,
+      "sha256": "8425ce667e25694132262149b9a5bee7399eba67843103caf91300c383bf20d1",
+      "markers": {
+        "TURBOPACK": 9
+      }
+    }
+  ],
+  "findings": {
+    "clientBoundaryInventory": "PASS_STATIC_SCOPE",
+    "exactModuleIdentity": "HOLD",
+    "hydrationDuration": "HOLD_NO_ISOLATED_TIMING",
+    "runtimeOptimization": "HOLD_NO_PROVEN_CHANGE",
+    "hypotheses": [
+      "Reduce imported demo variants in client DemoTabs only after measured client graph and interaction regression.",
+      "Investigate server-provided canonical href and isolated active/menu client state without changing route semantics.",
+      "Do not split or delay framework chunks or change prefetch merely on size evidence."
+    ],
+    "scope": "Source import reachability and literal markers, not compiler module graph or exclusive CPU attribution. No code optimization integrated or claimed."
+  }
+}
