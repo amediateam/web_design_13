@@ -3,9 +3,28 @@
   "historicalTests": 97,
   "h1Matches": 48,
   "originalRequests": 0,
-  "lab": "PENDING_CI",
-  "mobileRegression": "HOLD",
-  "integration": "NOT_ACCEPTED",
+  "lab": {
+    "status": "PASS_CANDIDATE",
+    "runs": [
+      49720602530,
+      49720916489,
+      49721135875
+    ],
+    "artifacts": [
+      16963326616,
+      16963862367,
+      16963971583
+    ],
+    "renderComparisons": 174,
+    "controlHashes": 48,
+    "eligible": [
+      "lead-min-gap-24",
+      "lead-min-gap-28"
+    ],
+    "selected": "lead-min-gap-24"
+  },
+  "integration": "PENDING_FINAL_CI",
+  "mobileRegression": "HOLD_PENDING_INTEGRATED_REPLAY",
   "originalParity": "HOLD",
   "v5": "BLOCKED",
   "deployment": "NOT_RUN"

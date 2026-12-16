@@ -1,0 +1,12 @@
+/* V4.1C: shared independent solution layout, accepted only at measured 390px endpoint.
+   No route-specific rules; desktop and non-solution pages are unchanged. */
+@media (max-width: 520px) {
+  [data-section=solution-hero] { padding-top: 27.6px; gap: 24px; }
+  [data-section=solution-hero] .lead {
+    font-size: 18.4px;
+    font-weight: 600;
+    line-height: 25.76px;
+    letter-spacing: -.3px;
+    min-height: 103.04px;
+  }
+}

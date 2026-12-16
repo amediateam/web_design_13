@@ -1,5 +1,6 @@
 import '../styles/global.css';
 import '../styles/measured-type.css';
+import '../styles/mobile-hero.css';
 import Header from '../components/Header.jsx';
 import Footer from '../components/Footer.jsx';
 export const metadata={title:{default:'Workspace Lab',template:'%s | Recovery lab'},robots:{index:false,follow:false},description:'Independent engineering demonstration with synthetic records.'};

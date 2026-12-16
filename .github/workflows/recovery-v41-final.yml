@@ -1,0 +1,86 @@
+name: V4.1 integrated archive acceptance
+on:
+  push:
+    branches: [recovery/production-audit]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  acceptance:
+    if: contains(github.event.head_commit.message, '[v41-final]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          name: v4-design-evidence
+          run-id: 49718528343
+          github-token: ${{ github.token }}
+          path: historical/v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: v4-calibration-evidence
+          run-id: 49719312158
+          github-token: ${{ github.token }}
+          path: historical/calibration
+      - uses: actions/download-artifact@v4
+        with:
+          name: v41-lab-evidence
+          run-id: 49720602530
+          github-token: ${{ github.token }}
+          path: historical/v41a
+      - uses: actions/download-artifact@v4
+        with:
+          name: v41b-lab-evidence
+          run-id: 49720916489
+          github-token: ${{ github.token }}
+          path: historical/v41b
+      - uses: actions/download-artifact@v4
+        with:
+          name: v41c-lab-evidence
+          run-id: 49721135875
+          github-token: ${{ github.token }}
+          path: historical/v41c
+      - run: npm ci --no-audit --no-fund
+        working-directory: apps/next
+      - run: npm test
+        working-directory: apps/next
+      - run: npm run build
+        working-directory: apps/next
+      - run: npx playwright install --with-deps chromium
+        working-directory: apps/next
+      - run: npm run test:browser
+        working-directory: apps/next
+      - name: Replay integrated production build against archived PNGs
+        working-directory: apps/next
+        run: |
+          npm run start -- --hostname 127.0.0.1 --port 4173 >/tmp/v41-final.log 2>&1 &
+          trap 'kill $! 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do if curl -fsS http://127.0.0.1:4173/ >/dev/null; then break; fi; sleep 1; done
+          node scripts/v41-final.mjs
+      - name: Preserve exact JSON evidence (no images)
+        run: |
+          mkdir -p evidence/v41-measured/{a,b,c,final}
+          cp historical/v41a/*.json evidence/v41-measured/a/
+          cp historical/v41b/*.json evidence/v41-measured/b/
+          cp historical/v41c/*.json evidence/v41-measured/c/
+          cp audit-output/v41-final/*.json evidence/v41-measured/final/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add evidence/v41-measured
+          git commit -m "V4.1 preserve measured lab and integrated JSON registries"
+          git push origin HEAD:recovery/production-audit
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v41-final-evidence
+          path: |
+            audit-output/v41-final/
+            apps/next/test-results/
