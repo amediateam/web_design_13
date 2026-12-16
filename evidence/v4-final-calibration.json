@@ -1,0 +1,337 @@
+{
+  "testedCommit": "30f6906a2210c044e2ca8ff213eacd1632d3bd7c",
+  "calibrationRun": 49719312158,
+  "baselineArtifact": 16961194744,
+  "calibrationArtifact": 16963330932,
+  "calibrationArchiveSha256": "6dd831bd39de853bb2af2fd0ef2c08152819a34bb8c3f7b16139901bff77f600",
+  "originalComparisonJsonSha256": "7fcde92bd1cddae6fee7dcff3b0f9397d6d7a4da5ba53086e9b6af7b19e8351a",
+  "playwrightJsonSha256": "3e9dbce9afed31e251711f68d9614e239e5b8212b2d0e065570b2a2ae128c1f1",
+  "verification": {
+    "historicalPngHashes": 32,
+    "newPngHashes": 16,
+    "independentRGBRecomputations": 32,
+    "h1ComputedPropertyMatches": 48,
+    "originalRequests": 0,
+    "method": "Decode RGB PNG using Pillow, subtract int16 arrays, mean absolute difference / 255; compare computed values from archived reports."
+  },
+  "totals": {
+    "all": {
+      "pairs": 16,
+      "baselineMean": 0.1314688299487617,
+      "candidateMean": 0.1309145158210268,
+      "improved": 11,
+      "regressed": 5
+    },
+    "desktop": {
+      "pairs": 8,
+      "baselineMean": 0.11602070372387638,
+      "candidateMean": 0.11207409840736707,
+      "improved": 8,
+      "regressed": 0
+    },
+    "mobile": {
+      "pairs": 8,
+      "baselineMean": 0.146916956173647,
+      "candidateMean": 0.1497549332346865,
+      "improved": 3,
+      "regressed": 5
+    }
+  },
+  "rows": [
+    {
+      "path": "/",
+      "viewport": "desktop",
+      "baselineMAE": 0.1252096364883402,
+      "candidateMAE": 0.12288207354958444,
+      "delta": -0.002327562938755745,
+      "h1": {
+        "size": "72px",
+        "weight": "600",
+        "leading": "68.4px",
+        "status": "PASS_SAMPLED_COMPUTED_PROPERTIES"
+      },
+      "referenceSha256": "26d155cb4337e1d3937ea14a6f4fe7648fd43fd842fb51ccbedf5414bb70a995",
+      "localSha256": "71357379713a122ad4e01cdbba46cc4c2fab8a1a5bfe24bf96cbbb8d81a3d7a9",
+      "independentRGBRecompute": "PASS",
+      "visualNonRegression": "PASS_PAIR_MAE_ONLY",
+      "pixelParity": "HOLD"
+    },
+    {
+      "path": "/customer-portals",
+      "viewport": "desktop",
+      "baselineMAE": 0.1229936607358993,
+      "candidateMAE": 0.11959746530299363,
+      "delta": -0.0033961954329056743,
+      "h1": {
+        "size": "64px",
+        "weight": "600",
+        "leading": "64px",
+        "status": "PASS_SAMPLED_COMPUTED_PROPERTIES"
+      },
+      "referenceSha256": "dd270bc0ad2aa1354c530b418a3f8c8fa1bc3a3c6c9598a38718ad0d469db71c",
+      "localSha256": "d1e56f1d2665e8f30788c9880aa6bf655aca71b0ce83d5b7fc149fa8d88b7190",
+      "independentRGBRecompute": "PASS",
+      "visualNonRegression": "PASS_PAIR_MAE_ONLY",
+      "pixelParity": "HOLD"
+    },
+    {
+      "path": "/internal-tools",
+      "viewport": "desktop",
+      "baselineMAE": 0.12308139473896554,
+      "candidateMAE": 0.12246575385298152,
+      "delta": -0.0006156408859840229,
+      "h1": {
+        "size": "64px",
+        "weight": "600",
+        "leading": "64px",
+        "status": "PASS_SAMPLED_COMPUTED_PROPERTIES"
+      },
+      "referenceSha256": "b9830f1c9467e622ab7e9e27373cfd5bb30a751ba63204e08cb2693a5c289b88",
+      "localSha256": "7aa3768a7a7c483e680e487787742736cb1f6e3023cfe61cfd809d84b0ad1be7",
+      "independentRGBRecompute": "PASS",
+      "visualNonRegression": "PASS_PAIR_MAE_ONLY",
+      "pixelParity": "HOLD"
+    },
+    {
+      "path": "/partner-apps",
+      "viewport": "desktop",
+      "baselineMAE": 0.1278548000887598,
+      "candidateMAE": 0.12205228556443154,
+      "delta": -0.005802514524328256,
+      "h1": {
+        "size": "64px",
+        "weight": "600",
+        "leading": "64px",
+        "status": "PASS_SAMPLED_COMPUTED_PROPERTIES"
+      },
+      "referenceSha256": "4434d4f19f5f485565c08a5b2d98543ec3eb805de5b435ace86af86e96cc6186",
+      "localSha256": "d203586cc0b6288d7a40ca6f4f08ec874297a525b683f26f043f8b43fc4483ae",
+      "independentRGBRecompute": "PASS",
+      "visualNonRegression": "PASS_PAIR_MAE_ONLY",
+      "pixelParity": "HOLD"
+    },
+    {
+      "path": "/pricing",
+      "viewport": "desktop",
+      "baselineMAE": 0.05863192628903413,
+      "candidateMAE": 0.05550109638505608,
+      "delta": -0.0031308299039780538,
+      "h1": {
+        "size": "56px",
+        "weight": "600",
+        "leading": "53.2px",
+        "status": "PASS_SAMPLED_COMPUTED_PROPERTIES"
+      },
+      "referenceSha256": "71456e04a6cd56a61fc6fde9eab7bed2f545a1686a6d3b974764150cae534139",
+      "localSha256": "a577a14fcaf0491ff75796851c7e57a3fc21d8200567005dc4035b8d70522027",
+      "independentRGBRecompute": "PASS",
+      "visualNonRegression": "PASS_PAIR_MAE_ONLY",
+      "pixelParity": "HOLD"
+    },
+    {
+      "path": "/airtable",
+      "viewport": "desktop",
+      "baselineMAE": 0.12209647280722989,
+      "candidateMAE": 0.11742207697893972,
+      "delta": -0.00467439582829017,
+      "h1": {
+        "size": "64px",
+        "weight": "600",
+        "leading": "64px",
+        "status": "PASS_SAMPLED_COMPUTED_PROPERTIES"
+      },
+      "referenceSha256": "fe1c66a2869a097fa2c52a8606e4a870942478ee0b0a6262e983ba9b3fadae5c",
+      "localSha256": "dbfec7bb2e957a74f37d409aaef4e90e9a3fd0e65be73d219fdeeda722c070fb",
+      "independentRGBRecompute": "PASS",
+      "visualNonRegression": "PASS_PAIR_MAE_ONLY",
+      "pixelParity": "HOLD"
+    },
+    {
+      "path": "/google-sheets",
+      "viewport": "desktop",
+      "baselineMAE": 0.12312080004841443,
+      "candidateMAE": 0.11629955720971516,
+      "delta": -0.006821242838699268,
+      "h1": {
+        "size": "64px",
+        "weight": "600",
+        "leading": "64px",
+        "status": "PASS_SAMPLED_COMPUTED_PROPERTIES"
+      },
+      "referenceSha256": "c1a2be4cfce0f4dd29cf2de9fe4f6e7538770b906d1200887899df9444417e9f",
+      "localSha256": "279a83a9292f4642145ea7cd047767cd0c6045ac45b309b1c9f68f931bc59cee",
+      "independentRGBRecompute": "PASS",
+      "visualNonRegression": "PASS_PAIR_MAE_ONLY",
+      "pixelParity": "HOLD"
+    },
+    {
+      "path": "/data-sources",
+      "viewport": "desktop",
+      "baselineMAE": 0.1251769385943678,
+      "candidateMAE": 0.12037247841523441,
+      "delta": -0.004804460179133385,
+      "h1": {
+        "size": "64px",
+        "weight": "600",
+        "leading": "64px",
+        "status": "PASS_SAMPLED_COMPUTED_PROPERTIES"
+      },
+      "referenceSha256": "c6556aaab8f69828766c70aaf5936310db861705678ad0f767c6351aef777a69",
+      "localSha256": "fe18b4b51b64ad392c98047c84045a19345c4b8cfff5587222e891c012d3144c",
+      "independentRGBRecompute": "PASS",
+      "visualNonRegression": "PASS_PAIR_MAE_ONLY",
+      "pixelParity": "HOLD"
+    },
+    {
+      "path": "/",
+      "viewport": "mobile",
+      "baselineMAE": 0.16258864513115975,
+      "candidateMAE": 0.1589099605492134,
+      "delta": -0.00367868458194634,
+      "h1": {
+        "size": "48px",
+        "weight": "600",
+        "leading": "45.6px",
+        "status": "PASS_SAMPLED_COMPUTED_PROPERTIES"
+      },
+      "referenceSha256": "9801c88ecaa9fd1ce4ffbcd10499fb0b2ffe89e20e89da8be4c3652d62422044",
+      "localSha256": "3507b82d1a956fa1f67f805643e07a462c62544c2f7a4fb83f21f5b39a05e833",
+      "independentRGBRecompute": "PASS",
+      "visualNonRegression": "PASS_PAIR_MAE_ONLY",
+      "pixelParity": "HOLD"
+    },
+    {
+      "path": "/customer-portals",
+      "viewport": "mobile",
+      "baselineMAE": 0.15245835507614153,
+      "candidateMAE": 0.15982704241416257,
+      "delta": 0.0073686873380210405,
+      "h1": {
+        "size": "41.6px",
+        "weight": "600",
+        "leading": "41.6px",
+        "status": "PASS_SAMPLED_COMPUTED_PROPERTIES"
+      },
+      "referenceSha256": "f0c5edddf1d469b37a6be81170778629cc72817672f20a59f1c2cd4e9042f715",
+      "localSha256": "2c907eec7d5050b25405851d7e45b16c3bede95ce49b601aa116921e97941edd",
+      "independentRGBRecompute": "PASS",
+      "visualNonRegression": "HOLD_REGRESSION",
+      "pixelParity": "HOLD"
+    },
+    {
+      "path": "/internal-tools",
+      "viewport": "mobile",
+      "baselineMAE": 0.1540407271589318,
+      "candidateMAE": 0.15849273690924096,
+      "delta": 0.004452009750309155,
+      "h1": {
+        "size": "41.6px",
+        "weight": "600",
+        "leading": "41.6px",
+        "status": "PASS_SAMPLED_COMPUTED_PROPERTIES"
+      },
+      "referenceSha256": "03d453907bc46af8385d08e72612bebc3617bd0a214b12203d565bd90a2b0bf4",
+      "localSha256": "8ae64f5bb404655262d7c413b8638fe74f7e18fe8dd3fd310a201640b70cefdb",
+      "independentRGBRecompute": "PASS",
+      "visualNonRegression": "HOLD_REGRESSION",
+      "pixelParity": "HOLD"
+    },
+    {
+      "path": "/partner-apps",
+      "viewport": "mobile",
+      "baselineMAE": 0.15933476538020724,
+      "candidateMAE": 0.1528288485564761,
+      "delta": -0.006505916823731139,
+      "h1": {
+        "size": "41.6px",
+        "weight": "600",
+        "leading": "41.6px",
+        "status": "PASS_SAMPLED_COMPUTED_PROPERTIES"
+      },
+      "referenceSha256": "94474ca310b5f8cce3aef7ac9c3cfd44c892525e1dd8b94a8ebf6733482d5020",
+      "localSha256": "b6fcf968c3a31ac649d68c3314af5a839467f2af3a6eb3ada810cc2118a3d744",
+      "independentRGBRecompute": "PASS",
+      "visualNonRegression": "PASS_PAIR_MAE_ONLY",
+      "pixelParity": "HOLD"
+    },
+    {
+      "path": "/pricing",
+      "viewport": "mobile",
+      "baselineMAE": 0.0815420833541826,
+      "candidateMAE": 0.08121881644463189,
+      "delta": -0.00032326690955071513,
+      "h1": {
+        "size": "36px",
+        "weight": "600",
+        "leading": "34.2px",
+        "status": "PASS_SAMPLED_COMPUTED_PROPERTIES"
+      },
+      "referenceSha256": "5278de1d00e3b7ebcfe6d16cc89698327ae04e1e613e55fd46671b93e54219f0",
+      "localSha256": "9908093ee1710d9faa6debe3096a28d023c0b0e895173593834027902e36a712",
+      "independentRGBRecompute": "PASS",
+      "visualNonRegression": "PASS_PAIR_MAE_ONLY",
+      "pixelParity": "HOLD"
+    },
+    {
+      "path": "/airtable",
+      "viewport": "mobile",
+      "baselineMAE": 0.1535486328042782,
+      "candidateMAE": 0.16124771948719538,
+      "delta": 0.007699086682917189,
+      "h1": {
+        "size": "41.6px",
+        "weight": "600",
+        "leading": "41.6px",
+        "status": "PASS_SAMPLED_COMPUTED_PROPERTIES"
+      },
+      "referenceSha256": "38803cc24f13ad7f9ff3e70b04d69d2aa05a048cddf0925f234ccf3340b788e3",
+      "localSha256": "ff0ed90fa483ae1c5ed13cad213acf60b5fe5a0368f36d0c7013a90bc19fe588",
+      "independentRGBRecompute": "PASS",
+      "visualNonRegression": "HOLD_REGRESSION",
+      "pixelParity": "HOLD"
+    },
+    {
+      "path": "/google-sheets",
+      "viewport": "mobile",
+      "baselineMAE": 0.1554343518101533,
+      "candidateMAE": 0.1652146759785455,
+      "delta": 0.009780324168392196,
+      "h1": {
+        "size": "41.6px",
+        "weight": "600",
+        "leading": "41.6px",
+        "status": "PASS_SAMPLED_COMPUTED_PROPERTIES"
+      },
+      "referenceSha256": "2c8874eedc95c72aed527ad525407f2de22d90fd11ec5efef4dbdf2e0f4c9a07",
+      "localSha256": "fbd8f114e8dbd3e0c8be47cc2efc782d47c912b758b018787ce8c25205574cab",
+      "independentRGBRecompute": "PASS",
+      "visualNonRegression": "HOLD_REGRESSION",
+      "pixelParity": "HOLD"
+    },
+    {
+      "path": "/data-sources",
+      "viewport": "mobile",
+      "baselineMAE": 0.15638808867412157,
+      "candidateMAE": 0.1602996655380263,
+      "delta": 0.0039115768639047255,
+      "h1": {
+        "size": "41.6px",
+        "weight": "600",
+        "leading": "41.6px",
+        "status": "PASS_SAMPLED_COMPUTED_PROPERTIES"
+      },
+      "referenceSha256": "9165caa44f16d052e150c11155e0bd92bcd450d734490ae98a04b25dd83e8596",
+      "localSha256": "a1cd07086091a3eaddf2cc31573f068f2e7c3f6f9c5694b32624f6182ba586b9",
+      "independentRGBRecompute": "PASS",
+      "visualNonRegression": "HOLD_REGRESSION",
+      "pixelParity": "HOLD"
+    }
+  ],
+  "limitations": [
+    "Viewport PNG only, not full-page parity",
+    "Same archived original references, no fresh original requests",
+    "Computed H1 size/weight/line-height matching does not establish font identity or optical parity",
+    "Aggregate improvement does not waive mobile regressions"
+  ],
+  "status": "PARTIAL_VISUAL_ACCEPTANCE"
+}

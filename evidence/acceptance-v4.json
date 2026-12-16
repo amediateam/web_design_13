@@ -58,9 +58,63 @@
     ],
     "unit": "USD per month",
     "annualBilling": "billed yearly",
-    "payment": "HOLD"
+    "payment": "HOLD",
+    "localDisplay": "PASS_DESKTOP_AND_MOBILE"
   },
   "calibration": {
+    "commit": "30f6906a2210c044e2ca8ff213eacd1632d3bd7c",
+    "run": 49719312158,
+    "artifact": 16963330932,
+    "status": "PASS_FUNCTIONAL_AND_SAMPLED_H1__VISUAL_NONREGRESSION_HOLD",
+    "npmCi": "PASS",
+    "build": "PASS",
+    "unit": {
+      "passed": 12,
+      "failed": 0
+    },
+    "browser": {
+      "passed": 60,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    "originalRequests": 0,
+    "h1Properties": {
+      "passed": 48,
+      "total": 48,
+      "fontIdentity": "HOLD"
+    },
+    "visual": {
+      "pairs": 16,
+      "improved": 11,
+      "regressed": 5,
+      "baselineMean": 0.1314688299487617,
+      "candidateMean": 0.1309145158210268,
+      "desktop": {
+        "pairs": 8,
+        "baselineMean": 0.11602070372387638,
+        "candidateMean": 0.11207409840736707,
+        "improved": 8,
+        "regressed": 0
+      },
+      "mobile": {
+        "pairs": 8,
+        "baselineMean": 0.146916956173647,
+        "candidateMean": 0.1497549332346865,
+        "improved": 3,
+        "regressed": 5
+      },
+      "status": "HOLD_FIVE_MOBILE_REGRESSIONS"
+    }
+  },
+  "originalSource": "HOLD",
+  "originalModuleIdentity": "HOLD",
+  "originalSectionMapping": "HOLD",
+  "originalFontIdentity": "HOLD",
+  "originalVisualParity": "HOLD",
+  "originalAPI": "HOLD",
+  "deployment": "NOT_RUN",
+  "calibrationFailedAttempt": {
     "commit": "ea6390d2a35bedf6e9519b8de98717e95612944d",
     "run": 49719022867,
     "status": "FAILED_TEST_PARSE_RETEST_REQUIRED",
@@ -70,11 +124,67 @@
     "originalRequests": 0,
     "failure": "CI 49719022867: generated pricing test string contained replacement expansion; syntax fixed from protected previous file"
   },
-  "originalSource": "HOLD",
-  "originalModuleIdentity": "HOLD",
-  "originalSectionMapping": "HOLD",
-  "originalFontIdentity": "HOLD",
-  "originalVisualParity": "HOLD",
-  "originalAPI": "HOLD",
-  "deployment": "NOT_RUN"
+  "finalLocalAcceptance": {
+    "status": "PASS",
+    "testedCommit": "30f6906a2210c044e2ca8ff213eacd1632d3bd7c",
+    "total": 97,
+    "nextUnit": 12,
+    "nextBrowser": 60,
+    "viteUnit": 5,
+    "viteBrowser": 20,
+    "runs": {
+      "calibration": 49719312158,
+      "next": 49719312253,
+      "vite": 49719312381,
+      "originalAudit": 49719312207
+    },
+    "originalAudit": "SKIPPED_EXPECTED",
+    "lockBlob": "a13d05c7f656fc1458455b1c9d71cccec21bddb6",
+    "historicalFiles": {
+      "baseline": 100,
+      "preserved": 100,
+      "identicalBlobs": 90,
+      "modified": 10,
+      "deleted": 0
+    },
+    "viteSourceChanges": 0
+  },
+  "visualRegressionHolds": [
+    {
+      "path": "/customer-portals",
+      "viewport": "mobile",
+      "delta": 0.0073686873380210405,
+      "status": "HOLD",
+      "decision": "Retain verified computed H1 targets; investigate region and layout contribution before changing code."
+    },
+    {
+      "path": "/internal-tools",
+      "viewport": "mobile",
+      "delta": 0.004452009750309155,
+      "status": "HOLD",
+      "decision": "Retain verified computed H1 targets; investigate region and layout contribution before changing code."
+    },
+    {
+      "path": "/airtable",
+      "viewport": "mobile",
+      "delta": 0.007699086682917189,
+      "status": "HOLD",
+      "decision": "Retain verified computed H1 targets; investigate region and layout contribution before changing code."
+    },
+    {
+      "path": "/google-sheets",
+      "viewport": "mobile",
+      "delta": 0.009780324168392196,
+      "status": "HOLD",
+      "decision": "Retain verified computed H1 targets; investigate region and layout contribution before changing code."
+    },
+    {
+      "path": "/data-sources",
+      "viewport": "mobile",
+      "delta": 0.0039115768639047255,
+      "status": "HOLD",
+      "decision": "Retain verified computed H1 targets; investigate region and layout contribution before changing code."
+    }
+  ],
+  "finalStageStatus": "PARTIAL_ACCEPTANCE__V5_NOT_STARTED"
 }
