@@ -1,0 +1,2 @@
+export function filterRecords(records,query='',status='All'){const q=query.trim().toLowerCase();return records.filter(r=>(status==='All'||r.status===status)&&(r.name.toLowerCase().includes(q)||r.id.toLowerCase().includes(q)))}
+export const money=value=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(value);

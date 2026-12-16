@@ -1,0 +1,52 @@
+name: V2 App Router acceptance
+on:
+  push:
+    branches: [recovery/production-audit]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  next-app:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: apps/next
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - run: npm ls next react react-dom
+      - run: npm test
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v2-next-evidence
+          path: |
+            apps/next/test-results/
+            apps/next/package-lock.json
+            apps/next/.next/server/app-paths-manifest.json
+            apps/next/.next/app-path-routes-manifest.json
+            apps/next/.next/build-manifest.json
+            apps/next/.next/prerender-manifest.json
+          if-no-files-found: warn
+  public-architecture:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[audit-v2]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/discover-v2.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v2-public-architecture
+          path: audit-output/architecture-v2.json

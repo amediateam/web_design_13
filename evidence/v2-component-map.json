@@ -1,0 +1,58 @@
+[
+  {
+    "local": "src/app/layout.jsx",
+    "boundary": "server",
+    "role": "shared shell",
+    "originalModuleId": null,
+    "status": "INDEPENDENT_INFERRED"
+  },
+  {
+    "local": "src/components/Header.jsx",
+    "boundary": "client",
+    "role": "navigation state",
+    "originalModuleId": null,
+    "status": "INDEPENDENT_INFERRED"
+  },
+  {
+    "local": "src/components/Footer.jsx",
+    "boundary": "server",
+    "role": "shared footer",
+    "originalModuleId": null,
+    "status": "INDEPENDENT_INFERRED"
+  },
+  {
+    "local": "src/views/Home.jsx",
+    "boundary": "server",
+    "role": "home composition",
+    "originalModuleId": null,
+    "status": "INDEPENDENT_INFERRED"
+  },
+  {
+    "local": "src/views/Solution.jsx",
+    "boundary": "server",
+    "role": "solution composition",
+    "originalModuleId": null,
+    "status": "INDEPENDENT_INFERRED"
+  },
+  {
+    "local": "src/views/Pricing.jsx",
+    "boundary": "client",
+    "role": "billing period",
+    "originalModuleId": null,
+    "status": "INDEPENDENT_INFERRED"
+  },
+  {
+    "local": "src/components/DemoTabs.jsx",
+    "boundary": "client",
+    "role": "tab state",
+    "originalModuleId": null,
+    "status": "INDEPENDENT_INFERRED"
+  },
+  {
+    "local": "src/components/demos/Demo.jsx",
+    "boundary": "client",
+    "role": "local demos",
+    "originalModuleId": null,
+    "status": "INDEPENDENT_INFERRED"
+  }
+]

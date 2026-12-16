@@ -1,0 +1,25 @@
+{
+  "baseline": "5e9974a0f91e03fa2e9283b0fc253285bf829335",
+  "run": 49716252796,
+  "job": 153148584045,
+  "unit": {
+    "pass": 5,
+    "fail": 0
+  },
+  "browser": {
+    "pass": 20,
+    "fail": 0
+  },
+  "build": "PASS",
+  "localBaseline": "PASS",
+  "originalSource": "HOLD",
+  "visualParity": "HOLD",
+  "artifact": {
+    "id": 16961114130,
+    "zipSha256": "5b1e029a2f9862fb7fd1e863fe74f811668282254830417e3fc7094b9a506d9f",
+    "records": 30,
+    "hashes": 20,
+    "scriptBytes": 624865,
+    "map404": 10
+  }
+}

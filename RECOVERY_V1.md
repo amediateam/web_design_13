@@ -12,3 +12,6 @@ Public route URLs recorded in evidence/routes.json. Pricing page observed monthl
 
 ## Actual first CI results (supersedes initial NOT_RUN)
 Run 49716084959 / artifact 16961114130: 30 requests, 8 HTML 200, robots and sitemap 200, 10 JS 200 totaling 624865 bytes, all 10 adjacent maps 404. Next.js paths on all eight pages and a Turbopack-named runtime. Vite is only the requested local lab architecture. No original module IDs recovered. Five unit tests passed and Vite build passed. Playwright installation failed because ubuntu-latest resolved to unsupported Ubuntu 26.04; pin Ubuntu 24.04 and retest without repeating original-site discovery. Public discovery now manual only. No exact parity claim.
+
+## Final local V1 acceptance
+Run 49716252796, job 153148584045: 5/5 unit, 20/20 browser, Vite build 798 ms. Local baseline PASS; original parity and source HOLD. See evidence/v1-acceptance.json.

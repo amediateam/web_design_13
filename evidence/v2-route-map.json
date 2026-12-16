@@ -1,0 +1,66 @@
+[
+  {
+    "path": "/",
+    "source": "V1 artifact 16961114130",
+    "publicStatus": 200,
+    "localFile": "apps/next/src/app/page.jsx",
+    "originalFileIdentity": "HOLD",
+    "implementation": "INDEPENDENT"
+  },
+  {
+    "path": "/customer-portals",
+    "source": "V1 artifact 16961114130",
+    "publicStatus": 200,
+    "localFile": "apps/next/src/app/customer-portals/page.jsx",
+    "originalFileIdentity": "HOLD",
+    "implementation": "INDEPENDENT"
+  },
+  {
+    "path": "/internal-tools",
+    "source": "V1 artifact 16961114130",
+    "publicStatus": 200,
+    "localFile": "apps/next/src/app/internal-tools/page.jsx",
+    "originalFileIdentity": "HOLD",
+    "implementation": "INDEPENDENT"
+  },
+  {
+    "path": "/partner-apps",
+    "source": "V1 artifact 16961114130",
+    "publicStatus": 200,
+    "localFile": "apps/next/src/app/partner-apps/page.jsx",
+    "originalFileIdentity": "HOLD",
+    "implementation": "INDEPENDENT"
+  },
+  {
+    "path": "/pricing",
+    "source": "V1 artifact 16961114130",
+    "publicStatus": 200,
+    "localFile": "apps/next/src/app/pricing/page.jsx",
+    "originalFileIdentity": "HOLD",
+    "implementation": "INDEPENDENT"
+  },
+  {
+    "path": "/airtable",
+    "source": "V1 artifact 16961114130",
+    "publicStatus": 200,
+    "localFile": "apps/next/src/app/airtable/page.jsx",
+    "originalFileIdentity": "HOLD",
+    "implementation": "INDEPENDENT"
+  },
+  {
+    "path": "/google-sheets",
+    "source": "V1 artifact 16961114130",
+    "publicStatus": 200,
+    "localFile": "apps/next/src/app/google-sheets/page.jsx",
+    "originalFileIdentity": "HOLD",
+    "implementation": "INDEPENDENT"
+  },
+  {
+    "path": "/data-sources",
+    "source": "V1 artifact 16961114130",
+    "publicStatus": 200,
+    "localFile": "apps/next/src/app/data-sources/page.jsx",
+    "originalFileIdentity": "HOLD",
+    "implementation": "INDEPENDENT"
+  }
+]
