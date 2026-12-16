@@ -1,0 +1,79 @@
+{
+  "run": 49717698657,
+  "job": 153153364677,
+  "artifact": 16962572402,
+  "archiveSha256": "fccbee9deec063c4c2314e8fcd4d5e688c43fd1c814a1878537124a2b19cdcf6",
+  "reportSha256": "dc18a40e1107dcfc5237199a733d2a06d5166d6638415978a466190807b9e56c",
+  "scope": "two pages, one desktop context, sampled controls only; no original source retained or form submission",
+  "http": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/pricing",
+      "status": 200
+    }
+  ],
+  "stop": null,
+  "home": {
+    "initial": [
+      true,
+      false,
+      false
+    ],
+    "clicks": [
+      {
+        "ordinal": 0,
+        "selected": [
+          true,
+          false,
+          false
+        ]
+      },
+      {
+        "ordinal": 1,
+        "selected": [
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "ordinal": 2,
+        "selected": [
+          false,
+          false,
+          true
+        ]
+      }
+    ],
+    "urlUnchanged": 3,
+    "ariaControlsObserved": false,
+    "panelHashesObserved": 0,
+    "fullRuntimeParity": "HOLD"
+  },
+  "pricing": {
+    "initial": [
+      "$79",
+      "$179",
+      "$349"
+    ],
+    "yearlySelection": [
+      "$59",
+      "$149",
+      "$290"
+    ],
+    "monthlyReturn": [
+      "$79",
+      "$179",
+      "$349"
+    ],
+    "urlUnchanged": 2,
+    "pressedState": "OBSERVED",
+    "billingUnits": "HOLD",
+    "originalPlanMapping": "HOLD",
+    "localYearlyIntegration": "NOT_INTEGRATED"
+  },
+  "attempts": 5
+}

@@ -1,13 +1,75 @@
 {
-  "baseline": "PASS_HISTORICAL",
-  "lockfile": "PENDING_CI_IMPORT",
-  "historicalEvidence": "PENDING_CI_IMPORT",
-  "localNext": "PENDING_CI",
-  "publicStructure": "PENDING_CI",
+  "baseline": {
+    "status": "PASS",
+    "implementation": "3b4b8c5b62dafeab861bc7a44972141a1a390cb1",
+    "historicalTests": 58,
+    "filesPreserved": 69,
+    "unchangedBlobs": 61,
+    "viteChanges": 0
+  },
+  "lockfile": {
+    "status": "PASS_COMMITTED",
+    "commit": "d94cc1cbf085fb27bcba1964927f0170f8544203",
+    "sha256": "6963a22d253d1cdc8149fbd8387f784ad373743571c393c3957240566a1a5cb7",
+    "bytes": 39785,
+    "npmCi": "PASS"
+  },
+  "historicalEvidence": {
+    "status": "PASS",
+    "hashMatches": 19,
+    "pageChunkEdges": 66,
+    "routeLinks": 56,
+    "moduleCandidates": 172,
+    "sitemapRoutes": 8
+  },
+  "localNext": {
+    "status": "PASS",
+    "run": 49717399859,
+    "testedCommit": "d94cc1cbf085fb27bcba1964927f0170f8544203",
+    "artifact": 16961338339,
+    "unit": 8,
+    "browser": 52,
+    "fail": 0,
+    "flaky": 0,
+    "build": "PASS"
+  },
+  "vite": {
+    "status": "PASS",
+    "run": 49717399705,
+    "unit": 5,
+    "browser": 20
+  },
+  "totalLocalPass": 85,
+  "publicStructure": {
+    "status": "PASS_BOUNDED_MEASUREMENT",
+    "artifact": 16962935612,
+    "http200": 18,
+    "chunkHashesMatched": 10,
+    "htmlHashesMatched": 0,
+    "htmlHashesChanged": 8,
+    "originalSections": 54,
+    "localSections": 31,
+    "sectionCountGap": 23,
+    "localDomProfiles": 16,
+    "headingRecords": 94,
+    "buttons": 29,
+    "anchors": 181,
+    "registrationMarkerChunks": 9
+  },
+  "originalRuntimeSample": {
+    "status": "OBSERVED_SAMPLED",
+    "run": 49717698657,
+    "artifact": 16962572402,
+    "pages": 2,
+    "clicks": 5
+  },
   "originalModuleIdentity": "HOLD",
+  "originalModuleGraph": "HOLD",
   "originalInteractionParity": "HOLD",
   "originalVisualParity": "HOLD",
   "originalAPI": "HOLD",
-  "yearlyPrice": "HOLD",
-  "deployment": "NOT_RUN"
+  "yearlyPrice": "DISPLAY_VALUES_OBSERVED_BILLING_AND_MAPPING_HOLD",
+  "originalSectionMapping": "HOLD",
+  "deployment": "NOT_RUN",
+  "v3Status": "LOCAL_PASS_ORIGINAL_PARITY_HOLD"
 }

@@ -3,16 +3,16 @@
     "id": "I01",
     "area": "Home tabs",
     "behavior": "tab selection and keyboard",
-    "source": "V1 public controls",
-    "localAcceptance": "PENDING_CI",
-    "originalRuntime": "HOLD"
+    "source": "artifact 16962572402; 3 desktop clicks, selected state and URL observed; panel and keyboard parity HOLD",
+    "localAcceptance": "PASS_LOCAL",
+    "originalRuntime": "OBSERVED_SAMPLED_TAB_SELECTION"
   },
   {
     "id": "I02",
     "area": "Search",
     "behavior": "local filtering",
     "source": "synthetic fixture",
-    "localAcceptance": "PENDING_CI",
+    "localAcceptance": "PASS_LOCAL",
     "originalRuntime": "HOLD"
   },
   {
@@ -20,23 +20,23 @@
     "area": "Partner task",
     "behavior": "local completion",
     "source": "synthetic fixture",
-    "localAcceptance": "PENDING_CI",
+    "localAcceptance": "PASS_LOCAL",
     "originalRuntime": "HOLD"
   },
   {
     "id": "I04",
     "area": "Billing",
     "behavior": "monthly/yearly selector",
-    "source": "V1 public controls; annual values HOLD",
-    "localAcceptance": "PENDING_CI",
-    "originalRuntime": "HOLD"
+    "source": "artifact 16962572402; 2 desktop clicks, display values observed; annual billing units and plan mapping HOLD",
+    "localAcceptance": "PASS_LOCAL",
+    "originalRuntime": "OBSERVED_SAMPLED_DISPLAY_TRANSITION"
   },
   {
     "id": "I05",
     "area": "Mobile menu",
     "behavior": "open/close",
     "source": "local implementation",
-    "localAcceptance": "PENDING_CI",
+    "localAcceptance": "PASS_LOCAL",
     "originalRuntime": "HOLD"
   },
   {
@@ -44,7 +44,7 @@
     "area": "FAQ",
     "behavior": "native details toggle",
     "source": "local implementation",
-    "localAcceptance": "PENDING_CI",
+    "localAcceptance": "PASS_LOCAL",
     "originalRuntime": "HOLD"
   },
   {
@@ -52,7 +52,7 @@
     "area": "CTA",
     "behavior": "local navigation",
     "source": "local implementation",
-    "localAcceptance": "PENDING_CI",
+    "localAcceptance": "PASS_LOCAL",
     "originalRuntime": "HOLD"
   },
   {
@@ -60,7 +60,7 @@
     "area": "Skip link",
     "behavior": "keyboard access",
     "source": "local accessibility improvement",
-    "localAcceptance": "PENDING_CI",
+    "localAcceptance": "PASS_LOCAL",
     "originalRuntime": "HOLD"
   },
   {
@@ -68,7 +68,7 @@
     "area": "Status filter",
     "behavior": "local filtering",
     "source": "synthetic fixture",
-    "localAcceptance": "PENDING_CI",
+    "localAcceptance": "PASS_LOCAL",
     "originalRuntime": "HOLD"
   }
 ]
