@@ -1,0 +1,298 @@
+{
+  "started": "2026-12-16T04:10:48.193Z",
+  "records": [
+    {
+      "url": "https://www.stackerhq.com/",
+      "kind": "page",
+      "status": 200,
+      "contentType": "text/html",
+      "location": null,
+      "bytes": 130186,
+      "sha256": "2db070a096f2b00c21869bd5d1900c2894b1e3c63eda3d077bd0b33a331df8ae"
+    },
+    {
+      "url": "https://www.stackerhq.com/customer-portals",
+      "kind": "page",
+      "status": 200,
+      "contentType": "text/html",
+      "location": null,
+      "bytes": 135406,
+      "sha256": "93c4165047f90d16e2b73606fa98c6b79e1dea05a79f334ac2e600291663c27b"
+    },
+    {
+      "url": "https://www.stackerhq.com/internal-tools",
+      "kind": "page",
+      "status": 200,
+      "contentType": "text/html",
+      "location": null,
+      "bytes": 138119,
+      "sha256": "427501f7844240d3165ee40076166280a74d3919659ee020993ac8b139256ff8"
+    },
+    {
+      "url": "https://www.stackerhq.com/partner-apps",
+      "kind": "page",
+      "status": 200,
+      "contentType": "text/html",
+      "location": null,
+      "bytes": 129288,
+      "sha256": "277c570d0bb49c743f1fe1d3c5cbab94544a2515ffe68f1486d32004da69ecaa"
+    },
+    {
+      "url": "https://www.stackerhq.com/pricing",
+      "kind": "page",
+      "status": 200,
+      "contentType": "text/html",
+      "location": null,
+      "bytes": 72485,
+      "sha256": "d59affbea061b8b2b0e61dc108f7e67bb42af57c7a9ab9fc77ce133be76a9f3e"
+    },
+    {
+      "url": "https://www.stackerhq.com/airtable",
+      "kind": "page",
+      "status": 200,
+      "contentType": "text/html",
+      "location": null,
+      "bytes": 161119,
+      "sha256": "83ca799ff6351fb2c99ec4167b8e0f09b8592da5b981dd8964d52cf10b80be9c"
+    },
+    {
+      "url": "https://www.stackerhq.com/google-sheets",
+      "kind": "page",
+      "status": 200,
+      "contentType": "text/html",
+      "location": null,
+      "bytes": 154595,
+      "sha256": "cc2b893ee58f0a572635c98f90a4cfbde54584f6087e989dbf4bb822780fd5bc"
+    },
+    {
+      "url": "https://www.stackerhq.com/data-sources",
+      "kind": "page",
+      "status": 200,
+      "contentType": "text/html",
+      "location": null,
+      "bytes": 156211,
+      "sha256": "c3ee466ecc32726a0647ce8f10dea6558d3455f47f2d0d701f473e4980f03a5c"
+    },
+    {
+      "url": "https://www.stackerhq.com/robots.txt",
+      "kind": "robots",
+      "status": 200,
+      "contentType": "text/plain",
+      "location": null,
+      "bytes": 71,
+      "sha256": "a391b5837b9942d433ebd1336d96e0997a3d374f98b6fe171ca84f7cc6d856a7"
+    },
+    {
+      "url": "https://www.stackerhq.com/sitemap.xml",
+      "kind": "sitemap",
+      "status": 200,
+      "contentType": "application/xml",
+      "location": null,
+      "bytes": 1061,
+      "sha256": "e4929f3daf1fb567f3662d4e8d95a96fed28a7a55f7d825918d34161627bbb52"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/0lr72eghii3x2.js",
+      "kind": "script",
+      "status": 200,
+      "contentType": "text/javascript",
+      "location": null,
+      "bytes": 5600,
+      "sha256": "4972dff9d8f9932f82cdd23fbf5147a5664b4f70c0ac81a7f30c4dd1f7b94fb8"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/2b29-a9qs47jb.js",
+      "kind": "script",
+      "status": 200,
+      "contentType": "text/javascript",
+      "location": null,
+      "bytes": 29236,
+      "sha256": "fcd271126ee38a868f3f0f352a98a4ff5f62dc4a36ee73346c900b00ff262859"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/3nq4zu2upabtu.js",
+      "kind": "script",
+      "status": 200,
+      "contentType": "text/javascript",
+      "location": null,
+      "bytes": 229049,
+      "sha256": "1200bd48b8567fa6d76f6ff4be19f65b65a5f4a5021e1c7c9d288664c2040bb9"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/3cnuwom3i6us1.js",
+      "kind": "script",
+      "status": 200,
+      "contentType": "text/javascript",
+      "location": null,
+      "bytes": 169895,
+      "sha256": "e5b436e413f45a33436dd5ce53e5ddc63808dcbb6cc472f077e406218382ade7"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+      "kind": "script",
+      "status": 200,
+      "contentType": "text/javascript",
+      "location": null,
+      "bytes": 9974,
+      "sha256": "439be7f075d69bbf510ceca09cbc0856956be6f1268f40948a2566148e13de07"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/3rbea9-187so9.js",
+      "kind": "script",
+      "status": 200,
+      "contentType": "text/javascript",
+      "location": null,
+      "bytes": 13995,
+      "sha256": "36f20344980210b82a8e3a5016ca23e92a6d228071c58bbbd972fdaddab5e341"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/17jpd2d-trcaj.js",
+      "kind": "script",
+      "status": 200,
+      "contentType": "text/javascript",
+      "location": null,
+      "bytes": 16380,
+      "sha256": "c85064ba32461d03aff1128b1e0b15a54147675cdd52e219e7c577e9d3fd0ab6"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/2xk2-849l7th8.js",
+      "kind": "script",
+      "status": 200,
+      "contentType": "text/javascript",
+      "location": null,
+      "bytes": 33522,
+      "sha256": "04251cdeb56378e29ccc8210f83df0b40defea843045823eedcc196584b2f439"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "kind": "script",
+      "status": 200,
+      "contentType": "text/javascript",
+      "location": null,
+      "bytes": 112594,
+      "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/34kfukjlfan9a.js",
+      "kind": "script",
+      "status": 200,
+      "contentType": "text/javascript",
+      "location": null,
+      "bytes": 4620,
+      "sha256": "8847d3a931c5495126abc21a8b7be561e801a4d7a849b245050a17b71d2f707a"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/0lr72eghii3x2.js.map",
+      "kind": "map",
+      "status": 404,
+      "contentType": "text/html",
+      "location": null
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/2b29-a9qs47jb.js.map",
+      "kind": "map",
+      "status": 404,
+      "contentType": "text/html",
+      "location": null
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/3nq4zu2upabtu.js.map",
+      "kind": "map",
+      "status": 404,
+      "contentType": "text/html",
+      "location": null
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/3cnuwom3i6us1.js.map",
+      "kind": "map",
+      "status": 404,
+      "contentType": "text/html",
+      "location": null
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/turbopack-2u1d16houkiyo.js.map",
+      "kind": "map",
+      "status": 404,
+      "contentType": "text/html",
+      "location": null
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/3rbea9-187so9.js.map",
+      "kind": "map",
+      "status": 404,
+      "contentType": "text/html",
+      "location": null
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/17jpd2d-trcaj.js.map",
+      "kind": "map",
+      "status": 404,
+      "contentType": "text/html",
+      "location": null
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/2xk2-849l7th8.js.map",
+      "kind": "map",
+      "status": 404,
+      "contentType": "text/html",
+      "location": null
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/0cz1d0mv5g_q7.js.map",
+      "kind": "map",
+      "status": 404,
+      "contentType": "text/html",
+      "location": null
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/34kfukjlfan9a.js.map",
+      "kind": "map",
+      "status": 404,
+      "contentType": "text/html",
+      "location": null
+    }
+  ],
+  "maps": [],
+  "frameworkSignals": [
+    {
+      "url": "https://www.stackerhq.com/",
+      "name": "Next.js"
+    },
+    {
+      "url": "https://www.stackerhq.com/customer-portals",
+      "name": "Next.js"
+    },
+    {
+      "url": "https://www.stackerhq.com/internal-tools",
+      "name": "Next.js"
+    },
+    {
+      "url": "https://www.stackerhq.com/partner-apps",
+      "name": "Next.js"
+    },
+    {
+      "url": "https://www.stackerhq.com/pricing",
+      "name": "Next.js"
+    },
+    {
+      "url": "https://www.stackerhq.com/airtable",
+      "name": "Next.js"
+    },
+    {
+      "url": "https://www.stackerhq.com/google-sheets",
+      "name": "Next.js"
+    },
+    {
+      "url": "https://www.stackerhq.com/data-sources",
+      "name": "Next.js"
+    }
+  ],
+  "limitations": [
+    "same-origin only",
+    "bounded public GETs",
+    "no raw source retention"
+  ],
+  "finished": "2026-12-16T04:10:49.847Z",
+  "requestCount": 30,
+  "truncated": false
+}
