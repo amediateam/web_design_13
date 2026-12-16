@@ -1,0 +1,6274 @@
+[
+  {
+    "path": "/",
+    "viewport": "desktop",
+    "partition": "PROTECTED_CONTROL",
+    "variant": "control",
+    "file": "screens/desktop-home-control.png",
+    "sha256": "71357379713a122ad4e01cdbba46cc4c2fab8a1a5bfe24bf96cbbb8d81a3d7a9",
+    "mae": 0.12288207354958444,
+    "strictThreshold": 0.12288207354958444,
+    "delta": 0,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 41.921875,
+    "geometryError": 41.921875,
+    "h1YDelta": 41.921875,
+    "grid": "none",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.14138808097313,
+        "contribution": 0.01570978677479222,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.11217673384168482,
+        "contribution": 0.01246408153796498,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.2334267792302106,
+        "contribution": 0.0389044632050351,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.1273519728879206,
+        "contribution": 0.021225328814653433,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.07086018518518518,
+        "contribution": 0.01181003086419753,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.08196617647058824,
+        "contribution": 0.022768382352941176,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true,
+    "exact": true
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "desktop",
+    "partition": "ARCHIVED_ROUTE_VALIDATION",
+    "variant": "control",
+    "file": "screens/desktop-customer-portals-control.png",
+    "sha256": "d1e56f1d2665e8f30788c9880aa6bf655aca71b0ce83d5b7fc149fa8d88b7190",
+    "mae": 0.11959746530299363,
+    "strictThreshold": 0.11959746530299363,
+    "delta": 0,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 504.9375,
+    "geometryError": 504.9375,
+    "h1YDelta": 40.9375,
+    "grid": "540px 540px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.14056545025417574,
+        "contribution": 0.015618383361575082,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.08517381082062454,
+        "contribution": 0.009463756757847172,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.2019526204308884,
+        "contribution": 0.03365877007181473,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.13044941902687002,
+        "contribution": 0.02174156983781167,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.0948775538610506,
+        "contribution": 0.015812925643508433,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.08388741466957153,
+        "contribution": 0.023302059630436536,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true,
+    "exact": true
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "desktop",
+    "partition": "ARCHIVED_ROUTE_VALIDATION",
+    "variant": "align-start",
+    "file": "screens/desktop-customer-portals-align-start.png",
+    "sha256": "2b9f019d65ddf92d58fcca93ade30f0d082d2d74ea96d7eeeb2d975600bee979",
+    "mae": 0.11751359739368998,
+    "strictThreshold": 0.11959746530299363,
+    "delta": -0.0020838679093036494,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 504.9375,
+    "geometryError": 473.921875,
+    "h1YDelta": 9.921875,
+    "grid": "540px 540px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.14056545025417574,
+        "contribution": 0.015618383361575082,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.08783627450980393,
+        "contribution": 0.00975958605664488,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.20209156378600823,
+        "contribution": 0.033681927297668036,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.11531031832486081,
+        "contribution": 0.0192183863874768,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.09559952795933188,
+        "contribution": 0.015933254659888648,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.08388741466957153,
+        "contribution": 0.023302059630436536,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "desktop",
+    "partition": "ARCHIVED_ROUTE_VALIDATION",
+    "variant": "align-offset",
+    "file": "screens/desktop-customer-portals-align-offset.png",
+    "sha256": "d4961669718695ab151ec322bfcd02de04c4abba29bfadcec5540ad8f317bae4",
+    "mae": 0.11511273602033406,
+    "strictThreshold": 0.11959746530299363,
+    "delta": -0.004484729282659569,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 504.9375,
+    "geometryError": 464,
+    "h1YDelta": 0,
+    "grid": "540px 540px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.14056545025417574,
+        "contribution": 0.015618383361575082,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.08930548293391431,
+        "contribution": 0.00992283143710159,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.19508720648753328,
+        "contribution": 0.03251453441458888,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.11449290728637133,
+        "contribution": 0.019082151214395222,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.09366570442992012,
+        "contribution": 0.01561095073832002,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.08050998547567174,
+        "contribution": 0.022363884854353262,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "desktop",
+    "partition": "ARCHIVED_ROUTE_VALIDATION",
+    "variant": "align-offset-sync",
+    "file": "screens/desktop-customer-portals-align-offset-sync.png",
+    "sha256": "966bc53550cfce3b22ca60d9b2f40716d9e2ee193f9851ef8fa4d615e4bac59a",
+    "mae": 0.11511274913257484,
+    "strictThreshold": 0.11959746530299363,
+    "delta": -0.00448471617041879,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 504.9375,
+    "geometryError": 464,
+    "h1YDelta": 0,
+    "grid": "540px 540px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.14056545025417574,
+        "contribution": 0.015618383361575082,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.08930548293391431,
+        "contribution": 0.00992283143710159,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.19508720648753328,
+        "contribution": 0.03251453441458888,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.11449290728637133,
+        "contribution": 0.019082151214395222,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.09366570442992012,
+        "contribution": 0.01561095073832002,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.08051003267973857,
+        "contribution": 0.022363897966594045,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "desktop",
+    "partition": "ARCHIVED_ROUTE_VALIDATION",
+    "variant": "center-stack",
+    "file": "screens/desktop-customer-portals-center-stack.png",
+    "sha256": "17ef9440fc3568d37af2713f46903b1e940b33fbebaf8224975edb72c2b21a83",
+    "mae": 0.10338234487210522,
+    "strictThreshold": 0.11959746530299363,
+    "delta": -0.016215120430888408,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 504.9375,
+    "geometryError": 64,
+    "h1YDelta": 0,
+    "grid": "1112px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.14056545025417574,
+        "contribution": 0.015618383361575082,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.08853135439360929,
+        "contribution": 0.009836817154845478,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.16626585572500605,
+        "contribution": 0.027710975954167674,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.09710347373517308,
+        "contribution": 0.016183912289195513,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.06957239167271848,
+        "contribution": 0.011595398612119745,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.08077268700072622,
+        "contribution": 0.02243685750020173,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "desktop",
+    "partition": "ARCHIVED_ROUTE_VALIDATION",
+    "variant": "center-stack-sync",
+    "file": "screens/desktop-customer-portals-center-stack-sync.png",
+    "sha256": "17ef9440fc3568d37af2713f46903b1e940b33fbebaf8224975edb72c2b21a83",
+    "mae": 0.10338234487210522,
+    "strictThreshold": 0.11959746530299363,
+    "delta": -0.016215120430888408,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 504.9375,
+    "geometryError": 64,
+    "h1YDelta": 0,
+    "grid": "1112px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.14056545025417574,
+        "contribution": 0.015618383361575082,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.08853135439360929,
+        "contribution": 0.009836817154845478,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.16626585572500605,
+        "contribution": 0.027710975954167674,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.09710347373517308,
+        "contribution": 0.016183912289195513,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.06957239167271848,
+        "contribution": 0.011595398612119745,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.08077268700072622,
+        "contribution": 0.02243685750020173,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "desktop",
+    "partition": "ARCHIVED_ROUTE_VALIDATION",
+    "variant": "control",
+    "file": "screens/desktop-internal-tools-control.png",
+    "sha256": "7aa3768a7a7c483e680e487787742736cb1f6e3023cfe61cfd809d84b0ad1be7",
+    "mae": 0.12246575385298152,
+    "strictThreshold": 0.12246575385298152,
+    "delta": 0,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 419.734375,
+    "geometryError": 419.734375,
+    "h1YDelta": 19.734375,
+    "grid": "540px 540px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.1402610112563544,
+        "contribution": 0.015584556806261599,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.08352304829339142,
+        "contribution": 0.009280338699265714,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.203081045751634,
+        "contribution": 0.03384684095860566,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.12763053740014524,
+        "contribution": 0.02127175623335754,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.10860979786976518,
+        "contribution": 0.0181016329782942,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.0877702614379085,
+        "contribution": 0.024380628177196804,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true,
+    "exact": true
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "desktop",
+    "partition": "ARCHIVED_ROUTE_VALIDATION",
+    "variant": "align-start",
+    "file": "screens/desktop-internal-tools-align-start.png",
+    "sha256": "1cdf1615d89f13e1da7ebf2f09ee6066952f5f3b89a8a448717812cac33bfac6",
+    "mae": 0.12158941640442185,
+    "strictThreshold": 0.12246575385298152,
+    "delta": -0.0008763374485596664,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 419.734375,
+    "geometryError": 409.921875,
+    "h1YDelta": 9.921875,
+    "grid": "540px 540px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.1402610112563544,
+        "contribution": 0.015584556806261599,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.08571215504720407,
+        "contribution": 0.009523572783022674,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.19802142338416848,
+        "contribution": 0.03300357056402808,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.1261738198983297,
+        "contribution": 0.02102896998305495,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.10840870854514645,
+        "contribution": 0.018068118090857743,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.0877702614379085,
+        "contribution": 0.024380628177196804,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "desktop",
+    "partition": "ARCHIVED_ROUTE_VALIDATION",
+    "variant": "align-offset",
+    "file": "screens/desktop-internal-tools-align-offset.png",
+    "sha256": "422394bfb3f98518c535f95fe0ffa8e6a81709d17ef538a08b9cc1b296097191",
+    "mae": 0.11978991971274107,
+    "strictThreshold": 0.12246575385298152,
+    "delta": -0.002675834140240446,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 419.734375,
+    "geometryError": 400,
+    "h1YDelta": 0,
+    "grid": "540px 540px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.1402610112563544,
+        "contribution": 0.015584556806261599,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.08679934640522875,
+        "contribution": 0.009644371822803196,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.19088689179375454,
+        "contribution": 0.03181448196562576,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.1248268094892278,
+        "contribution": 0.02080446824820463,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.10611023965141612,
+        "contribution": 0.017685039941902687,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.0873252033405955,
+        "contribution": 0.024257000927943195,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "desktop",
+    "partition": "ARCHIVED_ROUTE_VALIDATION",
+    "variant": "align-offset-sync",
+    "file": "screens/desktop-internal-tools-align-offset-sync.png",
+    "sha256": "422394bfb3f98518c535f95fe0ffa8e6a81709d17ef538a08b9cc1b296097191",
+    "mae": 0.11978991971274107,
+    "strictThreshold": 0.12246575385298152,
+    "delta": -0.002675834140240446,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 419.734375,
+    "geometryError": 400,
+    "h1YDelta": 0,
+    "grid": "540px 540px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.1402610112563544,
+        "contribution": 0.015584556806261599,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.08679934640522875,
+        "contribution": 0.009644371822803196,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.19088689179375454,
+        "contribution": 0.03181448196562576,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.1248268094892278,
+        "contribution": 0.02080446824820463,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.10611023965141612,
+        "contribution": 0.017685039941902687,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.0873252033405955,
+        "contribution": 0.024257000927943195,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "desktop",
+    "partition": "ARCHIVED_ROUTE_VALIDATION",
+    "variant": "center-stack",
+    "file": "screens/desktop-internal-tools-center-stack.png",
+    "sha256": "b3378d0cf92eb077411be15a5eebbd1518ef993cb1a58a81a6f0098871ef61ec",
+    "mae": 0.10635051036875656,
+    "strictThreshold": 0.12246575385298152,
+    "delta": -0.016115243484224953,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 419.734375,
+    "geometryError": 64,
+    "h1YDelta": 0,
+    "grid": "1112px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.1402610112563544,
+        "contribution": 0.015584556806261599,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.08628697349310094,
+        "contribution": 0.009587441499233438,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.1768181917211329,
+        "contribution": 0.029469698620188816,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.10414217501815541,
+        "contribution": 0.01735702916969257,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.08937009198741225,
+        "contribution": 0.014895015331235375,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.07004436819172113,
+        "contribution": 0.01945676894214476,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "desktop",
+    "partition": "ARCHIVED_ROUTE_VALIDATION",
+    "variant": "center-stack-sync",
+    "file": "screens/desktop-internal-tools-center-stack-sync.png",
+    "sha256": "b3378d0cf92eb077411be15a5eebbd1518ef993cb1a58a81a6f0098871ef61ec",
+    "mae": 0.10635051036875656,
+    "strictThreshold": 0.12246575385298152,
+    "delta": -0.016115243484224953,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 419.734375,
+    "geometryError": 64,
+    "h1YDelta": 0,
+    "grid": "1112px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.1402610112563544,
+        "contribution": 0.015584556806261599,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.08628697349310094,
+        "contribution": 0.009587441499233438,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.1768181917211329,
+        "contribution": 0.029469698620188816,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.10414217501815541,
+        "contribution": 0.01735702916969257,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.08937009198741225,
+        "contribution": 0.014895015331235375,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.07004436819172113,
+        "contribution": 0.01945676894214476,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "desktop",
+    "partition": "ARCHIVED_ROUTE_VALIDATION",
+    "variant": "control",
+    "file": "screens/desktop-partner-apps-control.png",
+    "sha256": "d203586cc0b6288d7a40ca6f4f08ec874297a525b683f26f043f8b43fc4483ae",
+    "mae": 0.12205228556443154,
+    "strictThreshold": 0.12205228556443154,
+    "delta": 0,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 473.921875,
+    "geometryError": 473.921875,
+    "h1YDelta": 9.921875,
+    "grid": "540px 540px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.14052054284676835,
+        "contribution": 0.015613393649640926,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.0873340867828613,
+        "contribution": 0.009703787420317921,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.1914567417090293,
+        "contribution": 0.031909456951504885,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.1366850883563302,
+        "contribution": 0.022780848059388365,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.11045450254175744,
+        "contribution": 0.018409083756959575,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.08508857661583152,
+        "contribution": 0.023635715726619867,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true,
+    "exact": true
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "desktop",
+    "partition": "ARCHIVED_ROUTE_VALIDATION",
+    "variant": "align-start",
+    "file": "screens/desktop-partner-apps-align-start.png",
+    "sha256": "aa4a91666fa7742b2accf6a9330a992545ddd81484d912b7f00b8a1ce3fccf4e",
+    "mae": 0.12296323932865327,
+    "strictThreshold": 0.12205228556443154,
+    "delta": 0.0009109537642217336,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 473.921875,
+    "geometryError": 473.921875,
+    "h1YDelta": 9.921875,
+    "grid": "540px 540px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.14052054284676835,
+        "contribution": 0.015613393649640926,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.08695133442265796,
+        "contribution": 0.009661259380295328,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.19992880658436213,
+        "contribution": 0.03332146776406036,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.13622311183732752,
+        "contribution": 0.02270385197288792,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.10816530501089325,
+        "contribution": 0.018027550835148873,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.08508857661583152,
+        "contribution": 0.023635715726619867,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": false
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "desktop",
+    "partition": "ARCHIVED_ROUTE_VALIDATION",
+    "variant": "align-offset",
+    "file": "screens/desktop-partner-apps-align-offset.png",
+    "sha256": "05fb30ec739f8f9db6dc93c881e73912a2e1872625e6ad89034248dc43c0f65c",
+    "mae": 0.1222662198418462,
+    "strictThreshold": 0.12205228556443154,
+    "delta": 0.00021393427741465965,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 473.921875,
+    "geometryError": 464,
+    "h1YDelta": 0,
+    "grid": "540px 540px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.14052054284676835,
+        "contribution": 0.015613393649640926,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.08856653957879448,
+        "contribution": 0.009840726619866054,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.19501776809489227,
+        "contribution": 0.032502961349148714,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.13935104696199468,
+        "contribution": 0.02322517449366578,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.10454187847978698,
+        "contribution": 0.01742364641329783,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.08517714233841685,
+        "contribution": 0.023660317316226902,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": false
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "desktop",
+    "partition": "ARCHIVED_ROUTE_VALIDATION",
+    "variant": "align-offset-sync",
+    "file": "screens/desktop-partner-apps-align-offset-sync.png",
+    "sha256": "05fb30ec739f8f9db6dc93c881e73912a2e1872625e6ad89034248dc43c0f65c",
+    "mae": 0.1222662198418462,
+    "strictThreshold": 0.12205228556443154,
+    "delta": 0.00021393427741465965,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 473.921875,
+    "geometryError": 464,
+    "h1YDelta": 0,
+    "grid": "540px 540px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.14052054284676835,
+        "contribution": 0.015613393649640926,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.08856653957879448,
+        "contribution": 0.009840726619866054,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.19501776809489227,
+        "contribution": 0.032502961349148714,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.13935104696199468,
+        "contribution": 0.02322517449366578,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.10454187847978698,
+        "contribution": 0.01742364641329783,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.08517714233841685,
+        "contribution": 0.023660317316226902,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": false
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "desktop",
+    "partition": "ARCHIVED_ROUTE_VALIDATION",
+    "variant": "center-stack",
+    "file": "screens/desktop-partner-apps-center-stack.png",
+    "sha256": "ce7330e28236afeea73c0114b2b29a4979a0dddc68f8a0ee69342dbf87d74efa",
+    "mae": 0.10746581840555153,
+    "strictThreshold": 0.12205228556443154,
+    "delta": -0.014586467158880012,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 473.921875,
+    "geometryError": 64,
+    "h1YDelta": 0,
+    "grid": "1112px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.14052054284676835,
+        "contribution": 0.015613393649640926,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.0875882443718228,
+        "contribution": 0.009732027152424756,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.17155820624546114,
+        "contribution": 0.028593034374243525,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.111760348583878,
+        "contribution": 0.018626724763979665,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.08818027112079399,
+        "contribution": 0.014696711853465666,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.07273413580246914,
+        "contribution": 0.02020392661179698,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "desktop",
+    "partition": "ARCHIVED_ROUTE_VALIDATION",
+    "variant": "center-stack-sync",
+    "file": "screens/desktop-partner-apps-center-stack-sync.png",
+    "sha256": "ce7330e28236afeea73c0114b2b29a4979a0dddc68f8a0ee69342dbf87d74efa",
+    "mae": 0.10746581840555153,
+    "strictThreshold": 0.12205228556443154,
+    "delta": -0.014586467158880012,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 473.921875,
+    "geometryError": 64,
+    "h1YDelta": 0,
+    "grid": "1112px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.14052054284676835,
+        "contribution": 0.015613393649640926,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.0875882443718228,
+        "contribution": 0.009732027152424756,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.17155820624546114,
+        "contribution": 0.028593034374243525,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.111760348583878,
+        "contribution": 0.018626724763979665,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.08818027112079399,
+        "contribution": 0.014696711853465666,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.07273413580246914,
+        "contribution": 0.02020392661179698,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true
+  },
+  {
+    "path": "/pricing",
+    "viewport": "desktop",
+    "partition": "PROTECTED_CONTROL",
+    "variant": "control",
+    "file": "screens/desktop-pricing-control.png",
+    "sha256": "a577a14fcaf0491ff75796851c7e57a3fc21d8200567005dc4035b8d70522027",
+    "mae": 0.05550109638505608,
+    "strictThreshold": 0.05550109638505608,
+    "delta": 0,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 401.921875,
+    "geometryError": 401.921875,
+    "h1YDelta": 57.921875,
+    "grid": "none",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.09728771786492375,
+        "contribution": 0.010809746429435971,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.06063665577342048,
+        "contribution": 0.00673740619704672,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.06659790607601065,
+        "contribution": 0.011099651012668441,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.051277505446623094,
+        "contribution": 0.008546250907770515,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.05069053497942387,
+        "contribution": 0.008448422496570645,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.03549462962962963,
+        "contribution": 0.009859619341563786,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true,
+    "exact": true
+  },
+  {
+    "path": "/airtable",
+    "viewport": "desktop",
+    "partition": "CALIBRATION",
+    "variant": "control",
+    "file": "screens/desktop-airtable-control.png",
+    "sha256": "dbfec7bb2e957a74f37d409aaef4e90e9a3fd0e65be73d219fdeeda722c070fb",
+    "mae": 0.11742207697893972,
+    "strictThreshold": 0.11742207697893972,
+    "delta": 0,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 669.4375,
+    "geometryError": 669.4375,
+    "h1YDelta": 269.4375,
+    "grid": "540px 540px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.1415697440087146,
+        "contribution": 0.015729971556523843,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.08899394517066085,
+        "contribution": 0.009888216130073428,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.13916528685548293,
+        "contribution": 0.023194214475913823,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.10701194625998547,
+        "contribution": 0.017835324376664245,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.1567441297506657,
+        "contribution": 0.02612402162511095,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.08874118373275236,
+        "contribution": 0.024650328814653434,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true,
+    "exact": true
+  },
+  {
+    "path": "/airtable",
+    "viewport": "desktop",
+    "partition": "CALIBRATION",
+    "variant": "align-start",
+    "file": "screens/desktop-airtable-align-start.png",
+    "sha256": "3c48d2519bd6810912e23916a1046fd8d6f487093cd6115a3c18de70d129c944",
+    "mae": 0.11729835592673284,
+    "strictThreshold": 0.11742207697893972,
+    "delta": -0.0001237210522068849,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 669.4375,
+    "geometryError": 409.921875,
+    "h1YDelta": 9.921875,
+    "grid": "540px 540px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.1415697440087146,
+        "contribution": 0.015729971556523843,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.09027962055192447,
+        "contribution": 0.01003106895021383,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.19417298474945532,
+        "contribution": 0.03236216412490922,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.13637327523602033,
+        "contribution": 0.02272887920600339,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.0980038973614137,
+        "contribution": 0.016333982893568952,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.07240424110384895,
+        "contribution": 0.020112289195513597,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true
+  },
+  {
+    "path": "/airtable",
+    "viewport": "desktop",
+    "partition": "CALIBRATION",
+    "variant": "align-offset",
+    "file": "screens/desktop-airtable-align-offset.png",
+    "sha256": "fc83e621f64d73d850080a541ffa6964f284a32d79782c1df7bae5d4eeb81409",
+    "mae": 0.11593117183087227,
+    "strictThreshold": 0.11742207697893972,
+    "delta": -0.001490905148067448,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 669.4375,
+    "geometryError": 400,
+    "h1YDelta": 0,
+    "grid": "540px 540px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.1415697440087146,
+        "contribution": 0.015729971556523843,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.09128407770515613,
+        "contribution": 0.010142675300572904,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.18932541152263374,
+        "contribution": 0.03155423525377229,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.13876901476640038,
+        "contribution": 0.023128169127733397,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.09270007867344468,
+        "contribution": 0.015450013112240781,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.07173398692810458,
+        "contribution": 0.01992610748002905,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true
+  },
+  {
+    "path": "/airtable",
+    "viewport": "desktop",
+    "partition": "CALIBRATION",
+    "variant": "align-offset-sync",
+    "file": "screens/desktop-airtable-align-offset-sync.png",
+    "sha256": "41e1440958e7750f9dd7140ad724513c4e340be7db4c3710a5edadf172e3a4d2",
+    "mae": 0.1173410745985637,
+    "strictThreshold": 0.11742207697893972,
+    "delta": -0.00008100238037601903,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 669.4375,
+    "geometryError": 400,
+    "h1YDelta": 0,
+    "grid": "540px 540px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.1415697440087146,
+        "contribution": 0.015729971556523843,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.09290327705156136,
+        "contribution": 0.010322586339062374,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.19653184458968773,
+        "contribution": 0.03275530743161462,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.1401129206003389,
+        "contribution": 0.023352153433389818,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.09466511740498669,
+        "contribution": 0.01577751956749778,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.06985273057371097,
+        "contribution": 0.01940353627047527,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true
+  },
+  {
+    "path": "/airtable",
+    "viewport": "desktop",
+    "partition": "CALIBRATION",
+    "variant": "center-stack",
+    "file": "screens/desktop-airtable-center-stack.png",
+    "sha256": "1b5898cf0a4b90d1ad6055dbcca1c72dc249a901f2f3dd07f398452fa00c0ffd",
+    "mae": 0.10607010308238522,
+    "strictThreshold": 0.11742207697893972,
+    "delta": -0.011351973896554499,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 669.4375,
+    "geometryError": 64,
+    "h1YDelta": 0,
+    "grid": "1112px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.1415697440087146,
+        "contribution": 0.015729971556523843,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.0909163489469862,
+        "contribution": 0.010101816549665134,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.16657518760590656,
+        "contribution": 0.027762531267651092,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.11477588356330186,
+        "contribution": 0.01912931392721698,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.08395754054708303,
+        "contribution": 0.013992923424513838,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.06967276688453158,
+        "contribution": 0.01935354635681433,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true
+  },
+  {
+    "path": "/airtable",
+    "viewport": "desktop",
+    "partition": "CALIBRATION",
+    "variant": "center-stack-sync",
+    "file": "screens/desktop-airtable-center-stack-sync.png",
+    "sha256": "b2d2ff3402ed53a73f17c1f8c3815607ccf8824aa612fdbba2658b709dd78aa8",
+    "mae": 0.11040829500524489,
+    "strictThreshold": 0.11742207697893972,
+    "delta": -0.00701378197369483,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 669.4375,
+    "geometryError": 64,
+    "h1YDelta": 0,
+    "grid": "1112px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.1415697440087146,
+        "contribution": 0.015729971556523843,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.0909163489469862,
+        "contribution": 0.010101816549665134,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.16657518760590656,
+        "contribution": 0.027762531267651092,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.11474717985959816,
+        "contribution": 0.019124529976599695,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.10204785160977971,
+        "contribution": 0.01700797526829662,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.07445329339143064,
+        "contribution": 0.020681470386508513,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "desktop",
+    "partition": "CALIBRATION",
+    "variant": "control",
+    "file": "screens/desktop-google-sheets-control.png",
+    "sha256": "279a83a9292f4642145ea7cd047767cd0c6045ac45b309b1c9f68f931bc59cee",
+    "mae": 0.11629955720971516,
+    "strictThreshold": 0.11629955720971516,
+    "delta": 0,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 733.4375,
+    "geometryError": 733.4375,
+    "h1YDelta": 269.4375,
+    "grid": "540px 540px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.1406799655047204,
+        "contribution": 0.01563110727830227,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.08756822803195352,
+        "contribution": 0.009729803114661503,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.1595721193415638,
+        "contribution": 0.026595353223593965,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.09418661946259986,
+        "contribution": 0.01569776991043331,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.13663438634713146,
+        "contribution": 0.022772397724521908,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.09314325344952797,
+        "contribution": 0.025873125958202212,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true,
+    "exact": true
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "desktop",
+    "partition": "CALIBRATION",
+    "variant": "align-start",
+    "file": "screens/desktop-google-sheets-align-start.png",
+    "sha256": "7be199c05707b1b1b83e5f907c9bdf05167483e4fbacc6e490e781337d245e8c",
+    "mae": 0.11662615286855484,
+    "strictThreshold": 0.11629955720971516,
+    "delta": 0.00032659565883967623,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 733.4375,
+    "geometryError": 473.921875,
+    "h1YDelta": 9.921875,
+    "grid": "540px 540px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.1406799655047204,
+        "contribution": 0.01563110727830227,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.08968080065359477,
+        "contribution": 0.009964533405954974,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.2031039457758412,
+        "contribution": 0.03385065762930687,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.13851411280561607,
+        "contribution": 0.02308568546760268,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.08648021060275962,
+        "contribution": 0.01441336843379327,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.07085088235294118,
+        "contribution": 0.01968080065359477,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": false
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "desktop",
+    "partition": "CALIBRATION",
+    "variant": "align-offset",
+    "file": "screens/desktop-google-sheets-align-offset.png",
+    "sha256": "db39a2d70a746830e4c691d9d3f8c71eed8f2948b0c2a7a19eed334124f010f1",
+    "mae": 0.11770565238441055,
+    "strictThreshold": 0.11629955720971516,
+    "delta": 0.0014060951746953931,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 733.4375,
+    "geometryError": 464,
+    "h1YDelta": 0,
+    "grid": "540px 540px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.1406799655047204,
+        "contribution": 0.01563110727830227,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.09072926652142338,
+        "contribution": 0.010081029613491487,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.19827582909707092,
+        "contribution": 0.03304597151617849,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.14413785403050108,
+        "contribution": 0.024022975671750182,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.08150452069716775,
+        "contribution": 0.013584086782861292,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.07682573347857662,
+        "contribution": 0.021340481521826837,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": false
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "desktop",
+    "partition": "CALIBRATION",
+    "variant": "align-offset-sync",
+    "file": "screens/desktop-google-sheets-align-offset-sync.png",
+    "sha256": "2e96e203eacd594e4f371b467bfbfe379b94dc9f83cdbd71cddbe558e38db8ee",
+    "mae": 0.11888592955700798,
+    "strictThreshold": 0.11629955720971516,
+    "delta": 0.002586372347292823,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 733.4375,
+    "geometryError": 464,
+    "h1YDelta": 0,
+    "grid": "540px 540px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.1406799655047204,
+        "contribution": 0.01563110727830227,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.09238080065359477,
+        "contribution": 0.010264533405954974,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.20430226942628904,
+        "contribution": 0.03405037823771484,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.14536397966594045,
+        "contribution": 0.02422732994432341,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.08273741224885016,
+        "contribution": 0.013789568708141693,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.0753228431372549,
+        "contribution": 0.020923011982570808,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": false
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "desktop",
+    "partition": "CALIBRATION",
+    "variant": "center-stack",
+    "file": "screens/desktop-google-sheets-center-stack.png",
+    "sha256": "30b8e8f810a630806a63df1b6674f465ecc5d26e0cff147e5b3a974132ed5ae8",
+    "mae": 0.10416911159525538,
+    "strictThreshold": 0.11629955720971516,
+    "delta": -0.012130445614459778,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 733.4375,
+    "geometryError": 0,
+    "h1YDelta": 0,
+    "grid": "1112px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.1406799655047204,
+        "contribution": 0.01563110727830227,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.0903203431372549,
+        "contribution": 0.01003559368191721,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.17960867223432583,
+        "contribution": 0.02993477870572097,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.0983569535221496,
+        "contribution": 0.016392825587024932,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.06915076252723311,
+        "contribution": 0.011525127087872187,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.07433884531590414,
+        "contribution": 0.020649679254417817,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "desktop",
+    "partition": "CALIBRATION",
+    "variant": "center-stack-sync",
+    "file": "screens/desktop-google-sheets-center-stack-sync.png",
+    "sha256": "775f48ad9d94dc6100da6f757acd78338264a2b6918d9620e8e574d97201b713",
+    "mae": 0.10821129569111596,
+    "strictThreshold": 0.11629955720971516,
+    "delta": -0.008088261518599205,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 733.4375,
+    "geometryError": 0,
+    "h1YDelta": 0,
+    "grid": "1112px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.1406799655047204,
+        "contribution": 0.01563110727830227,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.0903203431372549,
+        "contribution": 0.01003559368191721,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.17960867223432583,
+        "contribution": 0.02993477870572097,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.098340038731542,
+        "contribution": 0.016390006455257,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.08677871580731057,
+        "contribution": 0.01446311930121843,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.07832408496732027,
+        "contribution": 0.02175669026870007,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "desktop",
+    "partition": "ARCHIVED_ROUTE_VALIDATION",
+    "variant": "control",
+    "file": "screens/desktop-data-sources-control.png",
+    "sha256": "fe18b4b51b64ad392c98047c84045a19345c4b8cfff5587222e891c012d3144c",
+    "mae": 0.12037247841523441,
+    "strictThreshold": 0.12037247841523441,
+    "delta": 0,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 446.40625,
+    "geometryError": 446.40625,
+    "h1YDelta": 46.40625,
+    "grid": "540px 540px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.14090124364560638,
+        "contribution": 0.01565569373840071,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.08693356935366739,
+        "contribution": 0.009659285483740822,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.1954526204308884,
+        "contribution": 0.0325754367384814,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.13367251876059066,
+        "contribution": 0.02227875312676511,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.10796560154926169,
+        "contribution": 0.017994266924876948,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.0799525526506899,
+        "contribution": 0.022209042402969417,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true,
+    "exact": true
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "desktop",
+    "partition": "ARCHIVED_ROUTE_VALIDATION",
+    "variant": "align-start",
+    "file": "screens/desktop-data-sources-align-start.png",
+    "sha256": "a64dc2c4e51f3c4c48fed18ea856dbdfc939ed5d6725095812da3c10979f2cc8",
+    "mae": 0.11894475712095538,
+    "strictThreshold": 0.12037247841523441,
+    "delta": -0.0014277212942790246,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 446.40625,
+    "geometryError": 409.921875,
+    "h1YDelta": 9.921875,
+    "grid": "540px 540px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.14090124364560638,
+        "contribution": 0.01565569373840071,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.08888055555555556,
+        "contribution": 0.009875617283950618,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.20509550956184944,
+        "contribution": 0.03418258492697491,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.12684922536916002,
+        "contribution": 0.021141537561526667,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.09528168724279835,
+        "contribution": 0.01588028120713306,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.0799525526506899,
+        "contribution": 0.022209042402969417,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "desktop",
+    "partition": "ARCHIVED_ROUTE_VALIDATION",
+    "variant": "align-offset",
+    "file": "screens/desktop-data-sources-align-offset.png",
+    "sha256": "bac163dba2cbc65623755eef42adac37ee1245a584ede069ca48a235f7dafb2c",
+    "mae": 0.11674039780521261,
+    "strictThreshold": 0.12037247841523441,
+    "delta": -0.003632080610021793,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 446.40625,
+    "geometryError": 400,
+    "h1YDelta": 0,
+    "grid": "540px 540px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.14090124364560638,
+        "contribution": 0.01565569373840071,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.0905964415395788,
+        "contribution": 0.010066271282175422,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.19294716775599127,
+        "contribution": 0.032157861292665214,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.13121969256838537,
+        "contribution": 0.021869948761397563,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.08830524691358024,
+        "contribution": 0.014717541152263374,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.08018309368191721,
+        "contribution": 0.022273081578310337,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "desktop",
+    "partition": "ARCHIVED_ROUTE_VALIDATION",
+    "variant": "align-offset-sync",
+    "file": "screens/desktop-data-sources-align-offset-sync.png",
+    "sha256": "bac163dba2cbc65623755eef42adac37ee1245a584ede069ca48a235f7dafb2c",
+    "mae": 0.11674039780521261,
+    "strictThreshold": 0.12037247841523441,
+    "delta": -0.003632080610021793,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 446.40625,
+    "geometryError": 400,
+    "h1YDelta": 0,
+    "grid": "540px 540px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.14090124364560638,
+        "contribution": 0.01565569373840071,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.0905964415395788,
+        "contribution": 0.010066271282175422,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.19294716775599127,
+        "contribution": 0.032157861292665214,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.13121969256838537,
+        "contribution": 0.021869948761397563,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.08830524691358024,
+        "contribution": 0.014717541152263374,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.08018309368191721,
+        "contribution": 0.022273081578310337,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "desktop",
+    "partition": "ARCHIVED_ROUTE_VALIDATION",
+    "variant": "center-stack",
+    "file": "screens/desktop-data-sources-center-stack.png",
+    "sha256": "8c6af39302e83b170bd797f05ae4e5fa0bcdcfad53d304882c0e42c91c0a32c2",
+    "mae": 0.10662460461550875,
+    "strictThreshold": 0.12037247841523441,
+    "delta": -0.013747873799725654,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 446.40625,
+    "geometryError": 64,
+    "h1YDelta": 0,
+    "grid": "1112px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.14090124364560638,
+        "contribution": 0.01565569373840071,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.08951615831517792,
+        "contribution": 0.009946239812797547,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.17715265674170902,
+        "contribution": 0.029525442790284837,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.10362420116194626,
+        "contribution": 0.01727070019365771,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.0848598946986202,
+        "contribution": 0.014143315783103365,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.07229956427015251,
+        "contribution": 0.020083212297264584,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "desktop",
+    "partition": "ARCHIVED_ROUTE_VALIDATION",
+    "variant": "center-stack-sync",
+    "file": "screens/desktop-data-sources-center-stack-sync.png",
+    "sha256": "8c6af39302e83b170bd797f05ae4e5fa0bcdcfad53d304882c0e42c91c0a32c2",
+    "mae": 0.10662460461550875,
+    "strictThreshold": 0.12037247841523441,
+    "delta": -0.013747873799725654,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 446.40625,
+    "geometryError": 64,
+    "h1YDelta": 0,
+    "grid": "1112px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.14090124364560638,
+        "contribution": 0.01565569373840071,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 1440,
+          "h": 100
+        },
+        "pixels": 144000,
+        "mae": 0.08951615831517792,
+        "contribution": 0.009946239812797547,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.17715265674170902,
+        "contribution": 0.029525442790284837,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.10362420116194626,
+        "contribution": 0.01727070019365771,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 1440,
+          "h": 150
+        },
+        "pixels": 216000,
+        "mae": 0.0848598946986202,
+        "contribution": 0.014143315783103365,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 1440,
+          "h": 250
+        },
+        "pixels": 360000,
+        "mae": 0.07229956427015251,
+        "contribution": 0.020083212297264584,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true
+  },
+  {
+    "path": "/",
+    "viewport": "mobile",
+    "partition": "PROTECTED_CONTROL",
+    "variant": "control",
+    "file": "screens/mobile-home-control.png",
+    "sha256": "3507b82d1a956fa1f67f805643e07a462c62544c2f7a4fb83f21f5b39a05e833",
+    "mae": 0.1589099605492134,
+    "strictThreshold": 0.1589099605492134,
+    "delta": 0,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 44.40625,
+    "geometryError": 44.40625,
+    "h1YDelta": 44.40625,
+    "grid": "none",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 100
+        },
+        "pixels": 39000,
+        "mae": 0.13282647896765543,
+        "contribution": 0.01573773447484069,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 390,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 390,
+          "h": 100
+        },
+        "pixels": 39000,
+        "mae": 0.12793246187363835,
+        "contribution": 0.015157874629578003,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 390,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 390,
+          "h": 150
+        },
+        "pixels": 58500,
+        "mae": 0.2353430981509413,
+        "contribution": 0.041826380003129375,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 390,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 390,
+          "h": 150
+        },
+        "pixels": 58500,
+        "mae": 0.1975637562147366,
+        "contribution": 0.03511204198129205,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 390,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 390,
+          "h": 150
+        },
+        "pixels": 58500,
+        "mae": 0.1921395452768002,
+        "contribution": 0.03414802344966828,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 390,
+          "h": 194
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 390,
+          "h": 194
+        },
+        "pixels": 75660,
+        "mae": 0.07364511687131457,
+        "contribution": 0.016927906010705006,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true,
+    "exact": true
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "mobile",
+    "partition": "PROTECTED_CONTROL",
+    "variant": "control",
+    "file": "screens/mobile-customer-portals-control.png",
+    "sha256": "cbb742f978e38c265ce89d54588b8434eadb54388bf88ebe456176cfe56e07d9",
+    "mae": 0.13616448523752678,
+    "strictThreshold": 0.13616448523752678,
+    "delta": 0,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 0,
+    "geometryError": 0,
+    "h1YDelta": 0,
+    "grid": "342px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 100
+        },
+        "pixels": 39000,
+        "mae": 0.1278669012904307,
+        "contribution": 0.015150106787965722,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 390,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 390,
+          "h": 100
+        },
+        "pixels": 39000,
+        "mae": 0.0943460700519524,
+        "contribution": 0.011178444318951706,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 390,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 390,
+          "h": 150
+        },
+        "pixels": 58500,
+        "mae": 0.22931266409697781,
+        "contribution": 0.040754620396382314,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 390,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 390,
+          "h": 150
+        },
+        "pixels": 58500,
+        "mae": 0.16596212502094854,
+        "contribution": 0.02949563833310697,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 390,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 390,
+          "h": 150
+        },
+        "pixels": 58500,
+        "mae": 0.10561769733534439,
+        "contribution": 0.018770917772869263,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 390,
+          "h": 194
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 390,
+          "h": 194
+        },
+        "pixels": 75660,
+        "mae": 0.09055492493940039,
+        "contribution": 0.0208147576282508,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true,
+    "exact": true
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "mobile",
+    "partition": "PROTECTED_CONTROL",
+    "variant": "control",
+    "file": "screens/mobile-internal-tools-control.png",
+    "sha256": "4a8b8b0a5fb9a6cb1b631f6424fdf1bd9e537d8ec05772f2b6ffc93d8adedc79",
+    "mae": 0.15322750641958893,
+    "strictThreshold": 0.15322750641958893,
+    "delta": 0,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 41.59375,
+    "geometryError": 41.59375,
+    "h1YDelta": 0,
+    "grid": "342px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 100
+        },
+        "pixels": 39000,
+        "mae": 0.12634157868275514,
+        "contribution": 0.014969381360516013,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 390,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 390,
+          "h": 100
+        },
+        "pixels": 39000,
+        "mae": 0.08718066029830736,
+        "contribution": 0.01032946212065253,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 390,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 390,
+          "h": 150
+        },
+        "pixels": 58500,
+        "mae": 0.25648336964415397,
+        "contribution": 0.0455835372590321,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 390,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 390,
+          "h": 150
+        },
+        "pixels": 58500,
+        "mae": 0.18213713200379866,
+        "contribution": 0.03237034336560403,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 390,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 390,
+          "h": 150
+        },
+        "pixels": 58500,
+        "mae": 0.18388720183229987,
+        "contribution": 0.03268137473322865,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 390,
+          "h": 194
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 390,
+          "h": 194
+        },
+        "pixels": 75660,
+        "mae": 0.07523523710303577,
+        "contribution": 0.017293407580555614,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true,
+    "exact": true
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "mobile",
+    "partition": "PROTECTED_CONTROL",
+    "variant": "control",
+    "file": "screens/mobile-partner-apps-control.png",
+    "sha256": "22fb2b12b5bd45e7330b86e9c59e0a973930ea82eef108a39ff44b8a4dcdfdb4",
+    "mae": 0.14195172977442283,
+    "strictThreshold": 0.14195172977442283,
+    "delta": 0,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 0,
+    "geometryError": 0,
+    "h1YDelta": 0,
+    "grid": "342px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 100
+        },
+        "pixels": 39000,
+        "mae": 0.12837549857549857,
+        "contribution": 0.015210367129798409,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 390,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 390,
+          "h": 100
+        },
+        "pixels": 39000,
+        "mae": 0.09474516507457684,
+        "contribution": 0.011225730459073085,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 390,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 390,
+          "h": 150
+        },
+        "pixels": 58500,
+        "mae": 0.26744186358304006,
+        "contribution": 0.047531136892720385,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 390,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 390,
+          "h": 150
+        },
+        "pixels": 58500,
+        "mae": 0.10361186525892409,
+        "contribution": 0.018414431029429634,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 390,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 390,
+          "h": 150
+        },
+        "pixels": 58500,
+        "mae": 0.17711560248030836,
+        "contribution": 0.03147789143607376,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 390,
+          "h": 194
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 390,
+          "h": 194
+        },
+        "pixels": 75660,
+        "mae": 0.07871027766115699,
+        "contribution": 0.018092172827327554,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true,
+    "exact": true
+  },
+  {
+    "path": "/pricing",
+    "viewport": "mobile",
+    "partition": "PROTECTED_CONTROL",
+    "variant": "control",
+    "file": "screens/mobile-pricing-control.png",
+    "sha256": "9908093ee1710d9faa6debe3096a28d023c0b0e895173593834027902e36a712",
+    "mae": 0.08121881644463189,
+    "strictThreshold": 0.08121881644463189,
+    "delta": 0,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 60.40625,
+    "geometryError": 60.40625,
+    "h1YDelta": 60.40625,
+    "grid": "none",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 100
+        },
+        "pixels": 39000,
+        "mae": 0.1111777442600972,
+        "contribution": 0.013172718514229527,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 390,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 390,
+          "h": 100
+        },
+        "pixels": 39000,
+        "mae": 0.10069026311379252,
+        "contribution": 0.011930125961349826,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 390,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 390,
+          "h": 150
+        },
+        "pixels": 58500,
+        "mae": 0.12272545667839785,
+        "contribution": 0.021811396329099144,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 390,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 390,
+          "h": 150
+        },
+        "pixels": 58500,
+        "mae": 0.09588898944193062,
+        "contribution": 0.017041882009821794,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 390,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 390,
+          "h": 150
+        },
+        "pixels": 58500,
+        "mae": 0.04633801463605385,
+        "contribution": 0.008235429141478765,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 390,
+          "h": 194
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 390,
+          "h": 194
+        },
+        "pixels": 75660,
+        "mae": 0.039273253754757695,
+        "contribution": 0.009027264488652835,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true,
+    "exact": true
+  },
+  {
+    "path": "/airtable",
+    "viewport": "mobile",
+    "partition": "PROTECTED_CONTROL",
+    "variant": "control",
+    "file": "screens/mobile-airtable-control.png",
+    "sha256": "57e42f9971762328142643e90e3daefa66d49bab25b28b7eb02822ee74b71d42",
+    "mae": 0.1373614834194706,
+    "strictThreshold": 0.1373614834194706,
+    "delta": 0,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 0,
+    "geometryError": 0,
+    "h1YDelta": 0,
+    "grid": "342px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 100
+        },
+        "pixels": 39000,
+        "mae": 0.13146167253226076,
+        "contribution": 0.01557602755121573,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 390,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 390,
+          "h": 100
+        },
+        "pixels": 39000,
+        "mae": 0.09717241494888554,
+        "contribution": 0.011513319306739992,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 390,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 390,
+          "h": 150
+        },
+        "pixels": 58500,
+        "mae": 0.24743947265515892,
+        "contribution": 0.043976209595111185,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 390,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 390,
+          "h": 150
+        },
+        "pixels": 58500,
+        "mae": 0.16897252667448745,
+        "contribution": 0.030030662323664834,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 390,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 390,
+          "h": 150
+        },
+        "pixels": 58500,
+        "mae": 0.1077803251215016,
+        "contribution": 0.019155271052399572,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 390,
+          "h": 194
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 390,
+          "h": 194
+        },
+        "pixels": 75660,
+        "mae": 0.0744372917023008,
+        "contribution": 0.017109993590339285,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true,
+    "exact": true
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "mobile",
+    "partition": "PROTECTED_CONTROL",
+    "variant": "control",
+    "file": "screens/mobile-google-sheets-control.png",
+    "sha256": "325ae56bab6cde8b225963e5eb3e48cf4d0a381d6c0dfa169ebc70ca9872dfcf",
+    "mae": 0.1424870357265116,
+    "strictThreshold": 0.1424870357265116,
+    "delta": 0,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 0,
+    "geometryError": 0,
+    "h1YDelta": 0,
+    "grid": "342px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 100
+        },
+        "pixels": 39000,
+        "mae": 0.1318397854868443,
+        "contribution": 0.015620827664318047,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 390,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 390,
+          "h": 100
+        },
+        "pixels": 39000,
+        "mae": 0.10418092843975196,
+        "contribution": 0.012343711900444546,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 390,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 390,
+          "h": 150
+        },
+        "pixels": 58500,
+        "mae": 0.27289007318026925,
+        "contribution": 0.048499420588910415,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 390,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 390,
+          "h": 150
+        },
+        "pixels": 58500,
+        "mae": 0.10540872576951009,
+        "contribution": 0.018733778276571696,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 390,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 390,
+          "h": 150
+        },
+        "pixels": 58500,
+        "mae": 0.17444553935534327,
+        "contribution": 0.03100335415083115,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 390,
+          "h": 194
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 390,
+          "h": 194
+        },
+        "pixels": 75660,
+        "mae": 0.0708522474986999,
+        "contribution": 0.016285943145435758,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true,
+    "exact": true
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "mobile",
+    "partition": "PROTECTED_CONTROL",
+    "variant": "control",
+    "file": "screens/mobile-data-sources-control.png",
+    "sha256": "3a7665daf11154b61e0316a965b48e0c0f00001b104abd7571f4ee08b792e90d",
+    "mae": 0.15627890602103037,
+    "strictThreshold": 0.15627890602103037,
+    "delta": 0,
+    "h1Match": true,
+    "rootOverflow": false,
+    "notice": true,
+    "contentCountsPreserved": true,
+    "baselineGeometryError": 41.59375,
+    "geometryError": 41.59375,
+    "h1YDelta": 0,
+    "grid": "342px",
+    "regional": [
+      {
+        "id": "band-0",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 100
+        },
+        "pixels": 39000,
+        "mae": 0.13169787162728339,
+        "contribution": 0.015604013225981445,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-1",
+        "box": {
+          "x": 0,
+          "y": 100,
+          "w": 390,
+          "h": 100
+        },
+        "clip": {
+          "x": 0,
+          "y": 100,
+          "w": 390,
+          "h": 100
+        },
+        "pixels": 39000,
+        "mae": 0.10420117311882018,
+        "contribution": 0.012346110559101916,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-2",
+        "box": {
+          "x": 0,
+          "y": 200,
+          "w": 390,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 200,
+          "w": 390,
+          "h": 150
+        },
+        "pixels": 58500,
+        "mae": 0.2495058376627004,
+        "contribution": 0.04434345456090647,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-3",
+        "box": {
+          "x": 0,
+          "y": 350,
+          "w": 390,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 350,
+          "w": 390,
+          "h": 150
+        },
+        "pixels": 58500,
+        "mae": 0.1781687503491425,
+        "contribution": 0.03166506226584286,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-4",
+        "box": {
+          "x": 0,
+          "y": 500,
+          "w": 390,
+          "h": 150
+        },
+        "clip": {
+          "x": 0,
+          "y": 500,
+          "w": 390,
+          "h": 150
+        },
+        "pixels": 58500,
+        "mae": 0.19489677671638456,
+        "contribution": 0.0346380527339546,
+        "status": "MEASURED_FIXED_ROI"
+      },
+      {
+        "id": "band-5",
+        "box": {
+          "x": 0,
+          "y": 650,
+          "w": 390,
+          "h": 194
+        },
+        "clip": {
+          "x": 0,
+          "y": 650,
+          "w": 390,
+          "h": 194
+        },
+        "pixels": 75660,
+        "mae": 0.07692673967992343,
+        "contribution": 0.017682212675243062,
+        "status": "MEASURED_FIXED_ROI"
+      }
+    ],
+    "passMAE": true,
+    "exact": true
+  }
+]

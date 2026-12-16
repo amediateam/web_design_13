@@ -1,0 +1,94 @@
+{
+  "baselineCommit": "a9cc5ed01e1960fc6895e2dabdbe467f98a63203",
+  "sourceArtifacts": [
+    16961194744,
+    16964851210,
+    16968725541,
+    16967947505
+  ],
+  "originalRequests": 0,
+  "blockedExternal": 0,
+  "protectedControls": 16,
+  "protectedHashes": 16,
+  "h1Matches": 48,
+  "meanMAE": 0.12526204442820832,
+  "bandRecords": 96,
+  "tileRecords": 384,
+  "componentROIRecords": 1034,
+  "geometryRecords": 46,
+  "sectionProfiles": 16,
+  "experiments": 46,
+  "candidateComparisons": 30,
+  "calibrationSelected": "center-stack",
+  "validationPassForSelected": 4,
+  "variants": [
+    {
+      "id": "align-start",
+      "css": "[data-section=solution-hero]{align-items:start}",
+      "calibrationPass": 1,
+      "validationPass": 3,
+      "allPass": 4,
+      "maePass": 4,
+      "meanMAE": 0.11915591984050138,
+      "meanGeometryError": 441.921875,
+      "eligible": false
+    },
+    {
+      "id": "align-offset",
+      "css": "[data-section=solution-hero]{align-items:start;padding-top:calc(var(--ds-section-y) - 9.921875px)}",
+      "calibrationPass": 1,
+      "validationPass": 3,
+      "allPass": 4,
+      "maePass": 4,
+      "meanMAE": 0.11792434959923613,
+      "meanGeometryError": 432,
+      "eligible": false
+    },
+    {
+      "id": "align-offset-sync",
+      "css": "[data-section=solution-hero]{align-items:start;padding-top:calc(var(--ds-section-y) - 9.921875px)}[data-section=solution-hero] >.sync{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}[data-section=solution-hero] .sync-label{grid-column:1/-1;grid-row:2;text-align:center}",
+      "calibrationPass": 1,
+      "validationPass": 3,
+      "allPass": 4,
+      "maePass": 4,
+      "meanMAE": 0.1183560484413244,
+      "meanGeometryError": 432,
+      "eligible": false
+    },
+    {
+      "id": "center-stack",
+      "css": "[data-section=solution-hero]{grid-template-columns:minmax(0,1fr);align-items:start;justify-items:center;padding-top:calc(var(--ds-section-y) - 9.921875px);text-align:center}[data-section=solution-hero]>div:first-child{width:min(768px,100%)}[data-section=solution-hero] h1,[data-section=solution-hero] .lead{margin-inline:auto}[data-section=solution-hero]>.demo,[data-section=solution-hero]>.sync{width:100%;max-width:920px}",
+      "calibrationPass": 2,
+      "validationPass": 4,
+      "allPass": 6,
+      "maePass": 6,
+      "meanMAE": 0.10567708215659377,
+      "meanGeometryError": 53.333333333333336,
+      "eligible": true
+    },
+    {
+      "id": "center-stack-sync",
+      "css": "[data-section=solution-hero]{grid-template-columns:minmax(0,1fr);align-items:start;justify-items:center;padding-top:calc(var(--ds-section-y) - 9.921875px);text-align:center}[data-section=solution-hero]>div:first-child{width:min(768px,100%)}[data-section=solution-hero] h1,[data-section=solution-hero] .lead{margin-inline:auto}[data-section=solution-hero]>.demo,[data-section=solution-hero]>.sync{width:100%;max-width:920px}[data-section=solution-hero] >.sync{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}[data-section=solution-hero] .sync-label{grid-column:1/-1;grid-row:2;text-align:center}",
+      "calibrationPass": 2,
+      "validationPass": 4,
+      "allPass": 6,
+      "maePass": 6,
+      "meanMAE": 0.10707381149304714,
+      "meanGeometryError": 53.333333333333336,
+      "eligible": true
+    }
+  ],
+  "eligibleVariants": [
+    "center-stack",
+    "center-stack-sync"
+  ],
+  "defaultIntegration": "NOT_CHANGED_PROTECTED_EXACT_PNG_AND_V6_GRID_CONTRACT",
+  "originalHoldout": "HOLD_NO_INDEPENDENT_ORIGINAL_FRAMES",
+  "limitations": [
+    "All references historical and previously available; validation is route partition not independent holdout",
+    "Fixed component ROIs overlap; only bands or tiles additive",
+    "Footer outside screenshot remains geometry only",
+    "Original text/font/assets and semantic identity HOLD",
+    "No default source changes; any candidate requires separate full V6 matrix and explicit acceptance"
+  ]
+}
