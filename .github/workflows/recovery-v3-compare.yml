@@ -1,0 +1,51 @@
+name: V3 measured comparison and read-only controls
+on:
+  push:
+    branches: [recovery/production-audit]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    if: contains(github.event.head_commit.message, '[v3-compare]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          name: v3-local-evidence
+          run-id: 49717399859
+          github-token: ${{ github.token }}
+          path: historical/v3-local
+      - uses: actions/download-artifact@v4
+        with:
+          name: v3-public-structure
+          run-id: 49717399859
+          github-token: ${{ github.token }}
+          path: historical/v3-public
+      - run: node scripts/v3-compare.mjs
+      - name: Preserve measured comparison
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add evidence/v3-measured
+          git commit -m "V3 preserve 54 original sections and 16 local DOM profiles"
+          git push origin HEAD:recovery/production-audit
+      - run: npm ci --no-audit --no-fund
+        working-directory: apps/next
+      - run: npx playwright install --with-deps chromium
+        working-directory: apps/next
+      - run: node scripts/observe-public.mjs
+        working-directory: apps/next
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v3-readonly-runtime
+          path: audit-output/v3-public-runtime.json
