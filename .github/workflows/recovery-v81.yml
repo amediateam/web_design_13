@@ -1,0 +1,84 @@
+name: V8.1 scoped remediation and controlled performance laboratory
+on:
+  push:
+    branches: [recovery/production-audit]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    if: contains(github.event.head_commit.message, '[v81-run]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [deep, lighthouse]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 8197f2d250cb728054d1dbdc99987ac3d03d52f9
+          path: historical/v8-source
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          name: v8-hardening-evidence
+          run-id: 49746330740
+          github-token: ${{ github.token }}
+          path: historical/v8-first
+      - name: Restore isolated tools
+        run: |
+          mkdir -p historical/audit-tools
+          cp historical/v8-first/historical/audit-tools/package-lock.json historical/audit-tools/
+          node -e 'const fs=require("node:fs"),p="historical/audit-tools/",l=JSON.parse(fs.readFileSync(p+"package-lock.json"));fs.writeFileSync(p+"package.json",JSON.stringify({...l.packages[""],private:true}))'
+          npm ci --prefix historical/audit-tools --no-audit --no-fund
+      - name: Build three controlled variants
+        run: |
+          mkdir -p historical/prefetch-off historical/fault
+          cp -a apps/next/. historical/prefetch-off/
+          cp -a apps/next/. historical/fault/
+          (cd historical/v8-source/apps/next && npm ci --no-audit --no-fund && npm run build)
+          (cd apps/next && npm ci --no-audit --no-fund && npm run build)
+          (cd historical/prefetch-off && npm ci --no-audit --no-fund && NEXT_PUBLIC_LAB_PREFETCH=off npm run build)
+      - name: Isolated fault fixture and registry audit
+        if: matrix.mode == 'deep'
+        run: |
+          mkdir -p historical/fault/src/app/fault-v81 audit-output/v81
+          cat > historical/fault/src/app/fault-v81/page.jsx <<'EOF'
+          'use client';
+          import {useState} from 'react';
+          export default function Fault(){const [bad,setBad]=useState(false);if(bad)throw Error('Isolated synthetic failure');return <button onClick={()=>setBad(true)}>Trigger isolated failure</button>}
+          EOF
+          (cd historical/fault && npm ci --no-audit --no-fund && npm run build)
+          set +e
+          (cd apps/next && npm audit --omit=dev --json) > audit-output/v81/npm-audit-production.json
+          echo $? > audit-output/v81/npm-audit-production.exit
+          (cd apps/next && npm audit --json) > audit-output/v81/npm-audit-all.json
+          echo $? > audit-output/v81/npm-audit-all.exit
+          exit 0
+      - run: npx playwright install --with-deps chromium
+        working-directory: apps/next
+      - name: Run measured laboratory
+        env:
+          MODE: ${{ matrix.mode }}
+        run: |
+          (cd historical/v8-source/apps/next && exec npm run start -- --hostname 127.0.0.1 --port 4174) >/tmp/v81-old.log 2>&1 &
+          old=$!
+          (cd apps/next && exec npm run start -- --hostname 127.0.0.1 --port 4173) >/tmp/v81-new.log 2>&1 &
+          new=$!
+          (cd historical/prefetch-off && exec npm run start -- --hostname 127.0.0.1 --port 4175) >/tmp/v81-off.log 2>&1 &
+          off=$!
+          if [ "$MODE" = deep ]; then (cd historical/fault && exec npm run start -- --hostname 127.0.0.1 --port 4176) >/tmp/v81-fault.log 2>&1 & fault=$!; fi
+          trap 'kill "$old" "$new" "$off" ${fault:-} 2>/dev/null || true' EXIT
+          ports="4173 4174 4175"; if [ "$MODE" = deep ]; then ports="$ports 4176"; fi
+          for port in $ports; do for i in $(seq 1 30); do if curl -fsS http://127.0.0.1:$port/ >/dev/null; then break; fi; sleep 1; done; done
+          cd apps/next
+          if [ "$MODE" = deep ]; then node scripts/v81-deep-audit.mjs; else node scripts/v81-lighthouse.mjs; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v81-${{ matrix.mode }}-evidence
+          path: audit-output/v81/

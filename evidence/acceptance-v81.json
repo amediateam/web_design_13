@@ -1,0 +1,23 @@
+{
+  "baseline": "8197f2d250cb728054d1dbdc99987ac3d03d52f9",
+  "status": "PENDING_CI",
+  "historical": {
+    "tests": 147,
+    "protectedPNG": 32,
+    "h1": 96,
+    "geometry": 1680,
+    "adaptive": 45,
+    "clean": 24,
+    "defaultMAE": 0.12526204442820832,
+    "candidateMAE": 0.12000284883896437
+  },
+  "sourceArtifacts": [
+    16975390349,
+    16974898544
+  ],
+  "performance": "HOLD",
+  "contrast": "HOLD",
+  "originalRequests": 0,
+  "deployment": "NOT_RUN",
+  "v9": "NOT_STARTED"
+}
