@@ -1,0 +1,37 @@
+{
+  "baseline": "96c4d34dbc6a1b52dbbcd2fe3cdae259fd0ce1ab",
+  "protectedHead": "a16889de8fabcd1d1c770c2bc953f3f4b8da4e87",
+  "status": "PENDING_MEASUREMENTS",
+  "historical": {
+    "functional": 302,
+    "png": 288,
+    "h1": 192,
+    "geometry": 6384,
+    "adaptive": 178,
+    "lighthouse": 48,
+    "errorRecovery": 12,
+    "defaultMAE": 0.12526204442820832,
+    "candidateMAE": 0.12000284883896437
+  },
+  "sourceArtifacts": [
+    16979706482,
+    16979473480,
+    16980506809,
+    16979729381,
+    16979261859
+  ],
+  "experiment": {
+    "pairsPerRoute": 5,
+    "routes": [
+      "/lab/center-stack",
+      "/lab/center-stack/airtable"
+    ],
+    "sameHost": true,
+    "promotion": "CONDITIONAL_NO_NONREGRESSION_WAIVER"
+  },
+  "viteAdvisories": "HOLD",
+  "mainPromotion": "NOT_RUN",
+  "originalRequests": 0,
+  "deployment": "NOT_RUN",
+  "v9": "NOT_STARTED"
+}
