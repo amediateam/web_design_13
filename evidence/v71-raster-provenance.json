@@ -1,0 +1,187 @@
+{
+  "status": "PASS_RENDER_HISTORY_DEPENDENCE_AND_INDEPENDENT_CLEAN_RENDER",
+  "run": 49744778083,
+  "conclusion": "success",
+  "testedCommit": "bd488dbae678931253bc4fbfb26fdaa82953b677",
+  "historicalSource": "1682f443ce81576612cbeffbdb24f0b7817d6abe",
+  "currentAppSource": "9494e0a5fcea1c23df5932cad09e7595e3055eae",
+  "artifact": 16974565793,
+  "artifactSha256": "9d05c634be46d8cd541d86d5a6a160ef0a34fed11f71acc462dca725ba8cebb3",
+  "captureRegistry": {
+    "file": "captures.json",
+    "sha256": "4bab09f80b74d47397dc57987787a40cb1720375879c9d8857dbc3dde9f737ff",
+    "bytes": 451544,
+    "records": 60
+  },
+  "browser": "140.0.7339.16",
+  "pngHashMatches": 60,
+  "pngDimensionMatches": 60,
+  "independentRGBComparisons": 180,
+  "maxIndependentMAEError": 1.3877787807814457e-17,
+  "priorIndependentMAEChecks": 68,
+  "priorIndependentMAEMaxError": 2.7755575615628914e-17,
+  "groups": [
+    {
+      "mode": "incremental",
+      "captures": 6,
+      "archivedExact": 4,
+      "productionExact": 0,
+      "strictMAE": 6,
+      "identicalGeometryPerRoute": true,
+      "pairedResize": false
+    },
+    {
+      "mode": "incremental-repaint",
+      "captures": 6,
+      "archivedExact": 4,
+      "productionExact": 0,
+      "strictMAE": 6,
+      "identicalGeometryPerRoute": true,
+      "pairedResize": true
+    },
+    {
+      "mode": "fresh-injection",
+      "captures": 6,
+      "archivedExact": 0,
+      "productionExact": 6,
+      "strictMAE": 6,
+      "identicalGeometryPerRoute": true,
+      "pairedResize": false
+    },
+    {
+      "mode": "fresh-injection-repaint",
+      "captures": 6,
+      "archivedExact": 0,
+      "productionExact": 6,
+      "strictMAE": 6,
+      "identicalGeometryPerRoute": true,
+      "pairedResize": true
+    },
+    {
+      "mode": "clean-production",
+      "captures": 6,
+      "archivedExact": 0,
+      "productionExact": 6,
+      "strictMAE": 6,
+      "identicalGeometryPerRoute": true,
+      "pairedResize": false
+    },
+    {
+      "mode": "clean-production-repaint",
+      "captures": 6,
+      "archivedExact": 0,
+      "productionExact": 6,
+      "strictMAE": 6,
+      "identicalGeometryPerRoute": true,
+      "pairedResize": true
+    }
+  ],
+  "finalCandidateCaptures": 36,
+  "finalStrictMAEPass": 36,
+  "identicalGeometryByRoute": 36,
+  "cleanCaptureMatches": 24,
+  "freshContexts": 12,
+  "pairedResizeCaptures": 12,
+  "precursorVariantMatches": {
+    "control": 6,
+    "align-start": 6,
+    "align-offset": 1,
+    "align-offset-sync": 1
+  },
+  "paths": [
+    {
+      "path": "/customer-portals",
+      "archiveSHA": "17ef9440fc3568d37af2713f46903b1e940b33fbebaf8224975edb72c2b21a83",
+      "cleanSHA": "b43f66c516c458e2b23b0c74cbb2aa949a0034a9c03f79ed6db4cc249ee537d7",
+      "historicalSequenceTrialHashes": [
+        "17ef9440fc3568d37af2713f46903b1e940b33fbebaf8224975edb72c2b21a83",
+        "17ef9440fc3568d37af2713f46903b1e940b33fbebaf8224975edb72c2b21a83",
+        "17ef9440fc3568d37af2713f46903b1e940b33fbebaf8224975edb72c2b21a83"
+      ],
+      "archiveExact": 3,
+      "cleanMatches": 12,
+      "h1": {
+        "x": 336,
+        "y": 208,
+        "w": 768,
+        "h": 192
+      },
+      "strictThreshold": 0.11959746530299363,
+      "cleanMAE": 0.10338235092390866,
+      "archiveMAE": 0.10338234487210522,
+      "archiveDifference": {
+        "pixels": 1,
+        "absoluteRGB": 6,
+        "coords": [
+          [
+            163,
+            195
+          ]
+        ]
+      }
+    },
+    {
+      "path": "/google-sheets",
+      "archiveSHA": "30b8e8f810a630806a63df1b6674f465ecc5d26e0cff147e5b3a974132ed5ae8",
+      "cleanSHA": "1649d85bf7f2b140354d17bc891bdfeb9af2ac21152e1788625e8f5e32edfead",
+      "historicalSequenceTrialHashes": [
+        "30b8e8f810a630806a63df1b6674f465ecc5d26e0cff147e5b3a974132ed5ae8",
+        "2d744ca6eefab35370ab06a162fc47ec766b9beeff2a80cc5ed2e93e1649e0da",
+        "2d744ca6eefab35370ab06a162fc47ec766b9beeff2a80cc5ed2e93e1649e0da"
+      ],
+      "archiveExact": 1,
+      "cleanMatches": 12,
+      "h1": {
+        "x": 336,
+        "y": 208,
+        "w": 768,
+        "h": 128
+      },
+      "strictThreshold": 0.11629955720971516,
+      "cleanMAE": 0.10416910050028241,
+      "archiveMAE": 0.10416911159525538,
+      "archiveDifference": {
+        "pixels": 2,
+        "absoluteRGB": 31,
+        "coords": [
+          [
+            163,
+            454
+          ],
+          [
+            163,
+            708
+          ]
+        ]
+      },
+      "alternateIncremental": {
+        "vsArchivePixels": 4,
+        "vsCleanPixels": 2,
+        "vsCleanCoordinates": [
+          [
+            163,
+            195
+          ],
+          [
+            163,
+            449
+          ]
+        ],
+        "mae": 0.1041690974743807
+      }
+    }
+  ],
+  "conclusionDetails": {
+    "historicalSequenceDependence": "OBSERVED: 4/6 historical incremental captures reproduce archive exactly; other two Google Sheets trials differ by four pixels versus archive and two versus clean. All clean historical captures match the integrated renderer exactly.",
+    "geometry": "All 18 final captures per route have identical measured geometry/controls/typography.",
+    "resize": "Viewport 1441 then 1440 with two RAFs did not change any paired capture. Not proof of complete browser paint invalidation.",
+    "rootCause": "Capture-history-dependent raster discrepancy demonstrated; internal Chromium invalidation/cache mechanism remains HOLD.",
+    "exactArchivedCandidateReplay": "HOLD_14_OF_16; original archive preserved, no reference replacement, no relaxed tolerance.",
+    "cleanAcceptance": "PASS_EXACT_HISTORICAL_FRESH_INJECTION_VS_INTEGRATED_RENDER_ON_TWO_BLOCKED_ROUTES",
+    "scope": "Clean local rendering on sampled Chromium, no claim of original pixel parity or broad browser certification."
+  },
+  "originalRequests": 0,
+  "applicationChanges": 0,
+  "thresholdRelaxed": false,
+  "referenceReplacement": false
+}

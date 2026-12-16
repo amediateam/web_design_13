@@ -88,5 +88,8 @@
   "paintProtocol": "viewport +1 CSS px then restore, two RAFs per resize; diagnostic only",
   "acceptance": "Exact archived candidate gate remains unchanged; a separate clean-render gate can pass against independent historical source, but does not turn 14/16 into 16/16. Provenance requires observed mode-dependent reproduction; browser internal cause remains HOLD unless directly established.",
   "originalRequests": 0,
-  "status": "PENDING_CI"
+  "status": "PASS_RENDER_HISTORY_DEPENDENCE_AND_INDEPENDENT_CLEAN_RENDER",
+  "resultRegistry": "evidence/v71-raster-provenance.json",
+  "run": 49744778083,
+  "artifact": 16974565793
 }

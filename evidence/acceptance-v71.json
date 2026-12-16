@@ -14,7 +14,7 @@
     "prefix": "/lab/center-stack",
     "default": "canonical",
     "scope": "solution hero >=851px",
-    "status": "IMPLEMENTED_OPT_IN__PASS_FUNCTIONAL_RESPONSIVE_AND_STRICT_MAE__EXACT_ARCHIVE_REPLAY_HOLD"
+    "status": "PASS_SCOPED_OPT_IN_FUNCTIONAL_RESPONSIVE_STRICT_MAE_AND_INDEPENDENT_CLEAN_RENDER"
   },
   "originalRequests": 0,
   "originalParity": "HOLD",
@@ -63,7 +63,7 @@
     ],
     "rootCause": "HOLD_NO_CONFIRMED_APPLICATION_DEFECT"
   },
-  "stageStatus": "PASS_OPT_IN_FUNCTIONAL_RESPONSIVE_STRICT_MAE__EXACT_ARCHIVE_REPLAY_AND_ORIGINAL_PARITY_HOLD",
+  "stageStatus": "PASS_SCOPED_CLEAN_RENDER_PROVENANCE__EXACT_ARCHIVED_REPLAY_AND_ORIGINAL_PARITY_HOLD",
   "functional": {
     "status": "PASS",
     "testedCommit": "b1f2d379604d9fbba1a3802bec91e9356006ddba",
@@ -134,14 +134,50 @@
     "unchangedCandidateMatrixPNG": 38
   },
   "exactCandidateReplay": {
-    "status": "HOLD_TWO_ARCHIVED_REFERENCE_DIFFERENCES",
+    "status": "HOLD_14_OF_16_ARCHIVED_REFERENCE_EXACTNESS_PRESERVED",
     "exactPairs": 14,
     "total": 16,
     "repeatedProductionMatches": 6,
     "repeatedArchiveMatches": 0,
     "discrepancyPixels": 3,
     "thresholdRelaxed": false,
-    "rootCause": "HOLD; archived stray pixels coincide with prior layout raster in other variant captures; stale incremental paint is a plausible hypothesis, not independently established",
-    "productionHashStable": true
+    "rootCause": "Render-history dependence demonstrated in historical source; internal paint invalidation mechanism not established",
+    "productionHashStable": true,
+    "archivePreserved": true,
+    "referenceReplacement": false,
+    "cleanHistoricalVsIntegratedExact": 6,
+    "cleanHistoricalTrials": 6
+  },
+  "rasterProvenance": {
+    "status": "PASS_RENDER_HISTORY_DEPENDENCE_AND_INDEPENDENT_CLEAN_RENDER",
+    "run": 49744778083,
+    "artifact": 16974565793,
+    "artifactSha256": "9d05c634be46d8cd541d86d5a6a160ef0a34fed11f71acc462dca725ba8cebb3",
+    "registry": "evidence/v71-raster-provenance.json",
+    "captures": 60,
+    "independentComparisons": 180,
+    "cleanExact": 24,
+    "freshContexts": 12,
+    "pairedResizeCaptures": 12,
+    "historicalIncrementalArchiveExact": 4,
+    "historicalIncrementalTrials": 6,
+    "strictMAE": 36,
+    "originalRequests": 0,
+    "internalBrowserCause": "HOLD"
+  },
+  "finalCandidateAcceptance": {
+    "status": "PASS_SCOPED_CLEAN_RENDER__ARCHIVED_EXACT_GATE_HOLD",
+    "defaultRendererUnchanged": true,
+    "defaultPNG": 16,
+    "originalArchiveExact": 14,
+    "originalArchiveTotal": 16,
+    "cleanBlockedRoutes": 2,
+    "cleanExactCaptures": 24,
+    "strictDesktopMAE": 6,
+    "meanMAE": 0.12000284883896437,
+    "geometryChecks": 1680,
+    "adaptiveChecks": 45,
+    "functionalTests": 141,
+    "scope": "No reference replacement. Clean-render equivalence proven on two discrepant routes against historical source; archive exact replay remains HOLD."
   }
 }
