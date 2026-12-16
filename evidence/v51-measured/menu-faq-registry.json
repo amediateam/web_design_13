@@ -1,0 +1,173 @@
+[
+  {
+    "side": "local",
+    "path": "/customer-portals",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "faq-open",
+    "status": "OBSERVED_SAMPLED",
+    "error": null,
+    "visibleNavBefore": 2,
+    "visibleNavAfter": 2,
+    "headerBefore": {
+      "x": 110,
+      "y": 34.203125,
+      "w": 1220,
+      "h": 65.9375
+    },
+    "headerAfter": {
+      "x": 110,
+      "y": -1516.796875,
+      "w": 1220,
+      "h": 65.9375
+    },
+    "detailsBefore": [
+      false,
+      false,
+      false
+    ],
+    "detailsAfter": [
+      true,
+      false,
+      false
+    ]
+  },
+  {
+    "side": "local",
+    "path": "/customer-portals",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "faq-close",
+    "status": "OBSERVED_SAMPLED",
+    "error": null,
+    "visibleNavBefore": 2,
+    "visibleNavAfter": 2,
+    "headerBefore": {
+      "x": 110,
+      "y": -1516.796875,
+      "w": 1220,
+      "h": 65.9375
+    },
+    "headerAfter": {
+      "x": 110,
+      "y": -1516.796875,
+      "w": 1220,
+      "h": 65.9375
+    },
+    "detailsBefore": [
+      true,
+      false,
+      false
+    ],
+    "detailsAfter": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "mobile",
+    "motion": "no-preference",
+    "action": "menu-open",
+    "status": "OBSERVED_SAMPLED",
+    "error": null,
+    "visibleNavBefore": 1,
+    "visibleNavAfter": 2,
+    "headerBefore": {
+      "x": 0,
+      "y": -1405.96875,
+      "w": 390,
+      "h": 78.984375
+    },
+    "headerAfter": {
+      "x": 0,
+      "y": 54.03125,
+      "w": 390,
+      "h": 348.84375
+    },
+    "detailsBefore": [],
+    "detailsAfter": []
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "mobile",
+    "motion": "no-preference",
+    "action": "menu-close",
+    "status": "OBSERVED_SAMPLED",
+    "error": null,
+    "visibleNavBefore": 2,
+    "visibleNavAfter": 1,
+    "headerBefore": {
+      "x": 0,
+      "y": 54.03125,
+      "w": 390,
+      "h": 348.84375
+    },
+    "headerAfter": {
+      "x": 0,
+      "y": 54.03125,
+      "w": 390,
+      "h": 78.984375
+    },
+    "detailsBefore": [],
+    "detailsAfter": []
+  },
+  {
+    "side": "original",
+    "path": "/customer-portals",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "faq",
+    "status": "HOLD_NATIVE_CONTROL_NOT_FOUND",
+    "error": null,
+    "visibleNavBefore": null,
+    "visibleNavAfter": null,
+    "headerBefore": null,
+    "headerAfter": null,
+    "detailsBefore": null,
+    "detailsAfter": null
+  },
+  {
+    "side": "original",
+    "path": "/",
+    "viewport": "mobile",
+    "motion": "no-preference",
+    "action": "menu-open",
+    "status": "OBSERVED_SAMPLED",
+    "error": null,
+    "visibleNavBefore": 0,
+    "visibleNavAfter": 1,
+    "headerBefore": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 76
+    },
+    "headerAfter": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 76
+    },
+    "detailsBefore": [],
+    "detailsAfter": []
+  },
+  {
+    "side": "original",
+    "path": "/",
+    "viewport": "mobile",
+    "motion": "no-preference",
+    "action": "menu-close",
+    "status": "HOLD",
+    "error": "Error: locator.click: Error: strict mode violation: getByRole('button', { name: /^(menu|open menu|close menu|toggle menu)$/i }) resolved to 2 elements:\n    1) <button type=\"button\" aria-label=\"Close menu\" class=\"ml-auto md:hidden flex items-center ju",
+    "visibleNavBefore": null,
+    "visibleNavAfter": null,
+    "headerBefore": null,
+    "headerAfter": null,
+    "detailsBefore": null,
+    "detailsAfter": null
+  }
+]

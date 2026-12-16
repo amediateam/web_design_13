@@ -1,0 +1,812 @@
+[
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "scroll-mid",
+    "cssScrollBehavior": "auto",
+    "start": 0,
+    "points": [
+      {
+        "targetMs": 0,
+        "actualMs": 0,
+        "y": 2258,
+        "header": {
+          "x": 110,
+          "y": -2223.796875,
+          "w": 1220,
+          "h": 65.9375
+        }
+      },
+      {
+        "targetMs": 50,
+        "actualMs": 50,
+        "y": 2258,
+        "header": {
+          "x": 110,
+          "y": -2223.796875,
+          "w": 1220,
+          "h": 65.9375
+        }
+      },
+      {
+        "targetMs": 100,
+        "actualMs": 100,
+        "y": 2258,
+        "header": {
+          "x": 110,
+          "y": -2223.796875,
+          "w": 1220,
+          "h": 65.9375
+        }
+      },
+      {
+        "targetMs": 200,
+        "actualMs": 199,
+        "y": 2258,
+        "header": {
+          "x": 110,
+          "y": -2223.796875,
+          "w": 1220,
+          "h": 65.9375
+        }
+      },
+      {
+        "targetMs": 400,
+        "actualMs": 401,
+        "y": 2258,
+        "header": {
+          "x": 110,
+          "y": -2223.796875,
+          "w": 1220,
+          "h": 65.9375
+        }
+      },
+      {
+        "targetMs": 800,
+        "actualMs": 800,
+        "y": 2258,
+        "header": {
+          "x": 110,
+          "y": -2223.796875,
+          "w": 1220,
+          "h": 65.9375
+        }
+      }
+    ],
+    "finalSample": 2258,
+    "controller": "HOLD",
+    "targetCoordinate": "NOT_ARCHIVED",
+    "completion": "NOT_INFERRED_FROM_LAST_SAMPLE"
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "scroll-top",
+    "cssScrollBehavior": "auto",
+    "start": 2258,
+    "points": [
+      {
+        "targetMs": 0,
+        "actualMs": 0,
+        "y": 0,
+        "header": {
+          "x": 110,
+          "y": 34.203125,
+          "w": 1220,
+          "h": 65.9375
+        }
+      },
+      {
+        "targetMs": 50,
+        "actualMs": 51,
+        "y": 0,
+        "header": {
+          "x": 110,
+          "y": 34.203125,
+          "w": 1220,
+          "h": 65.9375
+        }
+      },
+      {
+        "targetMs": 100,
+        "actualMs": 101,
+        "y": 0,
+        "header": {
+          "x": 110,
+          "y": 34.203125,
+          "w": 1220,
+          "h": 65.9375
+        }
+      },
+      {
+        "targetMs": 200,
+        "actualMs": 200,
+        "y": 0,
+        "header": {
+          "x": 110,
+          "y": 34.203125,
+          "w": 1220,
+          "h": 65.9375
+        }
+      },
+      {
+        "targetMs": 400,
+        "actualMs": 400,
+        "y": 0,
+        "header": {
+          "x": 110,
+          "y": 34.203125,
+          "w": 1220,
+          "h": 65.9375
+        }
+      },
+      {
+        "targetMs": 800,
+        "actualMs": 800,
+        "y": 0,
+        "header": {
+          "x": 110,
+          "y": 34.203125,
+          "w": 1220,
+          "h": 65.9375
+        }
+      }
+    ],
+    "finalSample": 0,
+    "controller": "HOLD",
+    "targetCoordinate": "NOT_ARCHIVED",
+    "completion": "NOT_INFERRED_FROM_LAST_SAMPLE"
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "mobile",
+    "motion": "no-preference",
+    "action": "scroll-mid",
+    "cssScrollBehavior": "auto",
+    "start": 0,
+    "points": [
+      {
+        "targetMs": 0,
+        "actualMs": 0,
+        "y": 3264,
+        "header": {
+          "x": 0,
+          "y": -3209.96875,
+          "w": 390,
+          "h": 78.984375
+        }
+      },
+      {
+        "targetMs": 50,
+        "actualMs": 50,
+        "y": 3264,
+        "header": {
+          "x": 0,
+          "y": -3209.96875,
+          "w": 390,
+          "h": 78.984375
+        }
+      },
+      {
+        "targetMs": 100,
+        "actualMs": 100,
+        "y": 3264,
+        "header": {
+          "x": 0,
+          "y": -3209.96875,
+          "w": 390,
+          "h": 78.984375
+        }
+      },
+      {
+        "targetMs": 200,
+        "actualMs": 201,
+        "y": 3264,
+        "header": {
+          "x": 0,
+          "y": -3209.96875,
+          "w": 390,
+          "h": 78.984375
+        }
+      },
+      {
+        "targetMs": 400,
+        "actualMs": 401,
+        "y": 3264,
+        "header": {
+          "x": 0,
+          "y": -3209.96875,
+          "w": 390,
+          "h": 78.984375
+        }
+      },
+      {
+        "targetMs": 800,
+        "actualMs": 800,
+        "y": 3264,
+        "header": {
+          "x": 0,
+          "y": -3209.96875,
+          "w": 390,
+          "h": 78.984375
+        }
+      }
+    ],
+    "finalSample": 3264,
+    "controller": "HOLD",
+    "targetCoordinate": "NOT_ARCHIVED",
+    "completion": "NOT_INFERRED_FROM_LAST_SAMPLE"
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "mobile",
+    "motion": "no-preference",
+    "action": "scroll-top",
+    "cssScrollBehavior": "auto",
+    "start": 3264,
+    "points": [
+      {
+        "targetMs": 0,
+        "actualMs": 0,
+        "y": 0,
+        "header": {
+          "x": 0,
+          "y": 54.03125,
+          "w": 390,
+          "h": 78.984375
+        }
+      },
+      {
+        "targetMs": 50,
+        "actualMs": 50,
+        "y": 0,
+        "header": {
+          "x": 0,
+          "y": 54.03125,
+          "w": 390,
+          "h": 78.984375
+        }
+      },
+      {
+        "targetMs": 100,
+        "actualMs": 100,
+        "y": 0,
+        "header": {
+          "x": 0,
+          "y": 54.03125,
+          "w": 390,
+          "h": 78.984375
+        }
+      },
+      {
+        "targetMs": 200,
+        "actualMs": 200,
+        "y": 0,
+        "header": {
+          "x": 0,
+          "y": 54.03125,
+          "w": 390,
+          "h": 78.984375
+        }
+      },
+      {
+        "targetMs": 400,
+        "actualMs": 400,
+        "y": 0,
+        "header": {
+          "x": 0,
+          "y": 54.03125,
+          "w": 390,
+          "h": 78.984375
+        }
+      },
+      {
+        "targetMs": 800,
+        "actualMs": 800,
+        "y": 0,
+        "header": {
+          "x": 0,
+          "y": 54.03125,
+          "w": 390,
+          "h": 78.984375
+        }
+      }
+    ],
+    "finalSample": 0,
+    "controller": "HOLD",
+    "targetCoordinate": "NOT_ARCHIVED",
+    "completion": "NOT_INFERRED_FROM_LAST_SAMPLE"
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "reduce",
+    "action": "scroll-mid",
+    "cssScrollBehavior": "auto",
+    "start": 0,
+    "points": [
+      {
+        "targetMs": 0,
+        "actualMs": 0,
+        "y": 2258,
+        "header": {
+          "x": 110,
+          "y": -2223.796875,
+          "w": 1220,
+          "h": 65.9375
+        }
+      },
+      {
+        "targetMs": 50,
+        "actualMs": 50,
+        "y": 2258,
+        "header": {
+          "x": 110,
+          "y": -2223.796875,
+          "w": 1220,
+          "h": 65.9375
+        }
+      },
+      {
+        "targetMs": 100,
+        "actualMs": 101,
+        "y": 2258,
+        "header": {
+          "x": 110,
+          "y": -2223.796875,
+          "w": 1220,
+          "h": 65.9375
+        }
+      },
+      {
+        "targetMs": 200,
+        "actualMs": 200,
+        "y": 2258,
+        "header": {
+          "x": 110,
+          "y": -2223.796875,
+          "w": 1220,
+          "h": 65.9375
+        }
+      },
+      {
+        "targetMs": 400,
+        "actualMs": 400,
+        "y": 2258,
+        "header": {
+          "x": 110,
+          "y": -2223.796875,
+          "w": 1220,
+          "h": 65.9375
+        }
+      },
+      {
+        "targetMs": 800,
+        "actualMs": 801,
+        "y": 2258,
+        "header": {
+          "x": 110,
+          "y": -2223.796875,
+          "w": 1220,
+          "h": 65.9375
+        }
+      }
+    ],
+    "finalSample": 2258,
+    "controller": "HOLD",
+    "targetCoordinate": "NOT_ARCHIVED",
+    "completion": "NOT_INFERRED_FROM_LAST_SAMPLE"
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "reduce",
+    "action": "scroll-top",
+    "cssScrollBehavior": "auto",
+    "start": 2258,
+    "points": [
+      {
+        "targetMs": 0,
+        "actualMs": 0,
+        "y": 0,
+        "header": {
+          "x": 110,
+          "y": 34.203125,
+          "w": 1220,
+          "h": 65.9375
+        }
+      },
+      {
+        "targetMs": 50,
+        "actualMs": 51,
+        "y": 0,
+        "header": {
+          "x": 110,
+          "y": 34.203125,
+          "w": 1220,
+          "h": 65.9375
+        }
+      },
+      {
+        "targetMs": 100,
+        "actualMs": 101,
+        "y": 0,
+        "header": {
+          "x": 110,
+          "y": 34.203125,
+          "w": 1220,
+          "h": 65.9375
+        }
+      },
+      {
+        "targetMs": 200,
+        "actualMs": 200,
+        "y": 0,
+        "header": {
+          "x": 110,
+          "y": 34.203125,
+          "w": 1220,
+          "h": 65.9375
+        }
+      },
+      {
+        "targetMs": 400,
+        "actualMs": 400,
+        "y": 0,
+        "header": {
+          "x": 110,
+          "y": 34.203125,
+          "w": 1220,
+          "h": 65.9375
+        }
+      },
+      {
+        "targetMs": 800,
+        "actualMs": 800,
+        "y": 0,
+        "header": {
+          "x": 110,
+          "y": 34.203125,
+          "w": 1220,
+          "h": 65.9375
+        }
+      }
+    ],
+    "finalSample": 0,
+    "controller": "HOLD",
+    "targetCoordinate": "NOT_ARCHIVED",
+    "completion": "NOT_INFERRED_FROM_LAST_SAMPLE"
+  },
+  {
+    "side": "original",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "scroll-mid",
+    "cssScrollBehavior": "smooth",
+    "start": 0,
+    "points": [
+      {
+        "targetMs": 0,
+        "actualMs": 0,
+        "y": 0,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 72
+        }
+      },
+      {
+        "targetMs": 50,
+        "actualMs": 49,
+        "y": 0,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 72
+        }
+      },
+      {
+        "targetMs": 100,
+        "actualMs": 100,
+        "y": 0,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 72
+        }
+      },
+      {
+        "targetMs": 200,
+        "actualMs": 201,
+        "y": 3,
+        "header": {
+          "x": 0,
+          "y": -3,
+          "w": 1440,
+          "h": 72
+        }
+      },
+      {
+        "targetMs": 400,
+        "actualMs": 400,
+        "y": 670,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 72
+        }
+      },
+      {
+        "targetMs": 800,
+        "actualMs": 800,
+        "y": 2911,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 71.984375
+        }
+      }
+    ],
+    "finalSample": 2911,
+    "controller": "HOLD",
+    "targetCoordinate": "NOT_ARCHIVED",
+    "completion": "NOT_INFERRED_FROM_LAST_SAMPLE"
+  },
+  {
+    "side": "original",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "scroll-top",
+    "cssScrollBehavior": "smooth",
+    "start": 2941,
+    "points": [
+      {
+        "targetMs": 0,
+        "actualMs": 0,
+        "y": 2941,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 71.984375
+        }
+      },
+      {
+        "targetMs": 50,
+        "actualMs": 51,
+        "y": 2965,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 71.96875
+        }
+      },
+      {
+        "targetMs": 100,
+        "actualMs": 101,
+        "y": 2936,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 71.984375
+        }
+      },
+      {
+        "targetMs": 200,
+        "actualMs": 201,
+        "y": 2686,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 72
+        }
+      },
+      {
+        "targetMs": 400,
+        "actualMs": 400,
+        "y": 1483,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 72
+        }
+      },
+      {
+        "targetMs": 800,
+        "actualMs": 801,
+        "y": 0,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 72
+        }
+      }
+    ],
+    "finalSample": 0,
+    "controller": "HOLD",
+    "targetCoordinate": "NOT_ARCHIVED",
+    "completion": "NOT_INFERRED_FROM_LAST_SAMPLE"
+  },
+  {
+    "side": "original",
+    "path": "/",
+    "viewport": "mobile",
+    "motion": "no-preference",
+    "action": "scroll-mid",
+    "cssScrollBehavior": "smooth",
+    "start": 0,
+    "points": [
+      {
+        "targetMs": 0,
+        "actualMs": 0,
+        "y": 0,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 76
+        }
+      },
+      {
+        "targetMs": 50,
+        "actualMs": 51,
+        "y": 5,
+        "header": {
+          "x": 0,
+          "y": -5,
+          "w": 390,
+          "h": 76
+        }
+      },
+      {
+        "targetMs": 100,
+        "actualMs": 101,
+        "y": 85,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 76
+        }
+      },
+      {
+        "targetMs": 200,
+        "actualMs": 201,
+        "y": 446,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 75.984375
+        }
+      },
+      {
+        "targetMs": 400,
+        "actualMs": 400,
+        "y": 2566,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 75.96875
+        }
+      },
+      {
+        "targetMs": 800,
+        "actualMs": 801,
+        "y": 4743,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 76
+        }
+      }
+    ],
+    "finalSample": 4743,
+    "controller": "HOLD",
+    "targetCoordinate": "NOT_ARCHIVED",
+    "completion": "NOT_INFERRED_FROM_LAST_SAMPLE"
+  },
+  {
+    "side": "original",
+    "path": "/",
+    "viewport": "mobile",
+    "motion": "no-preference",
+    "action": "scroll-top",
+    "cssScrollBehavior": "smooth",
+    "start": 4743,
+    "points": [
+      {
+        "targetMs": 0,
+        "actualMs": 0,
+        "y": 4743,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 76
+        }
+      },
+      {
+        "targetMs": 50,
+        "actualMs": 50,
+        "y": 4738,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 76
+        }
+      },
+      {
+        "targetMs": 100,
+        "actualMs": 100,
+        "y": 4658,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 76
+        }
+      },
+      {
+        "targetMs": 200,
+        "actualMs": 200,
+        "y": 4189,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 76
+        }
+      },
+      {
+        "targetMs": 400,
+        "actualMs": 401,
+        "y": 2177,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 76
+        }
+      },
+      {
+        "targetMs": 800,
+        "actualMs": 800,
+        "y": 0,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 75.984375
+        }
+      }
+    ],
+    "finalSample": 0,
+    "controller": "HOLD",
+    "targetCoordinate": "NOT_ARCHIVED",
+    "completion": "NOT_INFERRED_FROM_LAST_SAMPLE"
+  }
+]

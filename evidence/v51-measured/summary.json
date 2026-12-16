@@ -1,0 +1,22 @@
+{
+  "sourceSha256": "6e01c9a7a7bfc76a8f013ffa3c6bd5b0b3a60a6b0e7b76a916a1a06135b8f520",
+  "contexts": 10,
+  "frames": 240,
+  "originalFrames": 90,
+  "targetRecords": 94,
+  "animationObservations": 1402,
+  "timingGroups": 10,
+  "oracleSamples": 6,
+  "maxOpacityError": 4.4807185506368086e-7,
+  "maxYError": 3.96224653420596e-7,
+  "scrollResponses": 10,
+  "headerSamples": 109,
+  "menuFaqRecords": 7,
+  "originalRequests": 0,
+  "limitations": [
+    "Six late-phase samples only; model selection and clock matching on same archive; no independent original holdout",
+    "Computed H1 identity is direct; document.getAnimations lacks effect.target and stable IDs",
+    "Null endTime is serialized non-finite or null; iteration count not archived",
+    "No exact original scroll controller or header trajectory inferred"
+  ]
+}

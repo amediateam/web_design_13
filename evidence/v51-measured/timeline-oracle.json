@@ -1,0 +1,246 @@
+{
+  "model": {
+    "duration": 900,
+    "amplitude": 12,
+    "curve": [
+      0.22,
+      1,
+      0.36,
+      1
+    ]
+  },
+  "samples": [
+    {
+      "side": "original",
+      "path": "/",
+      "viewport": "desktop",
+      "motion": "no-preference",
+      "label": "initial",
+      "delay": 0,
+      "opacity": 0.979324,
+      "y": 0.248115,
+      "amplitudeEstimate": 12.000145095763187,
+      "candidates": [
+        {
+          "time": 516.6259999999892,
+          "predicted": {
+            "opacity": 0.979323725865669,
+            "y": 0.2481152896119725
+          },
+          "opacityError": 2.7413433101308726e-7,
+          "yError": 2.896119724871138e-7
+        }
+      ],
+      "matches": [
+        {
+          "time": 516.6259999999892,
+          "predicted": {
+            "opacity": 0.979323725865669,
+            "y": 0.2481152896119725
+          },
+          "opacityError": 2.7413433101308726e-7,
+          "yError": 2.896119724871138e-7
+        }
+      ],
+      "status": "PASS_UNIQUE_CLOCK_VALUE_NOT_INSTANCE"
+    },
+    {
+      "side": "original",
+      "path": "/customer-portals",
+      "viewport": "desktop",
+      "motion": "no-preference",
+      "label": "initial",
+      "delay": 100,
+      "opacity": 0.940428,
+      "y": 0.714865,
+      "amplitudeEstimate": 12.00001678640973,
+      "candidates": [
+        {
+          "time": 499.94499999998965,
+          "predicted": {
+            "opacity": 0.9404279496853878,
+            "y": 0.7148646037753466
+          },
+          "opacityError": 5.0314612254354074e-8,
+          "yError": 3.96224653420596e-7
+        }
+      ],
+      "matches": [
+        {
+          "time": 499.94499999998965,
+          "predicted": {
+            "opacity": 0.9404279496853878,
+            "y": 0.7148646037753466
+          },
+          "opacityError": 5.0314612254354074e-8,
+          "yError": 3.96224653420596e-7
+        }
+      ],
+      "status": "PASS_UNIQUE_CLOCK_VALUE_NOT_INSTANCE"
+    },
+    {
+      "side": "original",
+      "path": "/",
+      "viewport": "mobile",
+      "motion": "no-preference",
+      "label": "initial",
+      "delay": 0,
+      "opacity": 0.991577,
+      "y": 0.101074,
+      "amplitudeEstimate": 11.999762554909235,
+      "candidates": [
+        {
+          "time": 599.9049999999958,
+          "predicted": {
+            "opacity": 0.9915771585359502,
+            "y": 0.10107409756859775
+          },
+          "opacityError": 1.585359501454775e-7,
+          "yError": 9.756859775666982e-8
+        }
+      ],
+      "matches": [
+        {
+          "time": 599.9049999999958,
+          "predicted": {
+            "opacity": 0.9915771585359502,
+            "y": 0.10107409756859775
+          },
+          "opacityError": 1.585359501454775e-7,
+          "yError": 9.756859775666982e-8
+        }
+      ],
+      "status": "PASS_UNIQUE_CLOCK_VALUE_NOT_INSTANCE"
+    },
+    {
+      "side": "original",
+      "path": "/",
+      "viewport": "mobile",
+      "motion": "no-preference",
+      "label": "tab-1:0",
+      "delay": 0,
+      "opacity": 0.998433,
+      "y": 0.0188091,
+      "amplitudeEstimate": 12.00325462667529,
+      "candidates": [
+        {
+          "time": 716.6709999999958,
+          "predicted": {
+            "opacity": 0.9984325769136351,
+            "y": 0.01880907703637913
+          },
+          "opacityError": 4.2308636494237106e-7,
+          "yError": 2.296362086942616e-8
+        },
+        {
+          "time": 0,
+          "predicted": {
+            "opacity": 0,
+            "y": 12
+          },
+          "opacityError": 0.998433,
+          "yError": 11.9811909
+        }
+      ],
+      "matches": [
+        {
+          "time": 716.6709999999958,
+          "predicted": {
+            "opacity": 0.9984325769136351,
+            "y": 0.01880907703637913
+          },
+          "opacityError": 4.2308636494237106e-7,
+          "yError": 2.296362086942616e-8
+        }
+      ],
+      "status": "PASS_UNIQUE_CLOCK_VALUE_NOT_INSTANCE"
+    },
+    {
+      "side": "original",
+      "path": "/",
+      "viewport": "mobile",
+      "motion": "no-preference",
+      "label": "tab-1:50",
+      "delay": 0,
+      "opacity": 0.999443,
+      "y": 0.00667862,
+      "amplitudeEstimate": 11.990341113105284,
+      "candidates": [
+        {
+          "time": 766.7049999999958,
+          "predicted": {
+            "opacity": 0.999443448071855,
+            "y": 0.006678623137739592
+          },
+          "opacityError": 4.4807185506368086e-7,
+          "yError": 3.1377395924570006e-9
+        },
+        {
+          "time": 16.734999999991174,
+          "predicted": {
+            "opacity": 0.08293758536377394,
+            "y": 11.004748975634712
+          },
+          "opacityError": 0.916505414636226,
+          "yError": 10.998070355634711
+        }
+      ],
+      "matches": [
+        {
+          "time": 766.7049999999958,
+          "predicted": {
+            "opacity": 0.999443448071855,
+            "y": 0.006678623137739592
+          },
+          "opacityError": 4.4807185506368086e-7,
+          "yError": 3.1377395924570006e-9
+        }
+      ],
+      "status": "PASS_UNIQUE_CLOCK_VALUE_NOT_INSTANCE"
+    },
+    {
+      "side": "original",
+      "path": "/",
+      "viewport": "mobile",
+      "motion": "no-preference",
+      "label": "tab-1:100",
+      "delay": 0,
+      "opacity": 0.999874,
+      "y": 0.00151168,
+      "amplitudeEstimate": 11.997460317464176,
+      "candidates": [
+        {
+          "time": 816.7029999999959,
+          "predicted": {
+            "opacity": 0.9998740263700135,
+            "y": 0.00151168355983744
+          },
+          "opacityError": 2.6370013506138434e-8,
+          "yError": 3.5598374400168387e-9
+        },
+        {
+          "time": 66.73299999999116,
+          "predicted": {
+            "opacity": 0.30886381633897275,
+            "y": 8.293634203932328
+          },
+          "opacityError": 0.6910101836610273,
+          "yError": 8.292122523932328
+        }
+      ],
+      "matches": [
+        {
+          "time": 816.7029999999959,
+          "predicted": {
+            "opacity": 0.9998740263700135,
+            "y": 0.00151168355983744
+          },
+          "opacityError": 2.6370013506138434e-8,
+          "yError": 3.5598374400168387e-9
+        }
+      ],
+      "status": "PASS_UNIQUE_CLOCK_VALUE_NOT_INSTANCE"
+    }
+  ],
+  "scope": "Fitted late-phase CSS model, not original keyframe source"
+}
