@@ -13,9 +13,20 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        mode: [regression, lighthouse, security]
+        include:
+          - mode: regression
+            browser: supported
+          - mode: regression
+            browser: historical
+          - mode: lighthouse
+            browser: supported
+          - mode: lighthouse
+            browser: historical
+          - mode: security
+            browser: supported
     env:
       PLAYWRIGHT_BROWSERS_PATH: ${{ github.workspace }}/historical/v84-browser
+      V84_BROWSER: ${{ matrix.browser }}
       NODE_TLS_REJECT_UNAUTHORIZED: '1'
       PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
     steps:
@@ -36,6 +47,10 @@ jobs:
           node -e 'const fs=require("fs"),c=require("crypto"),p="historical/v84-old/",l=JSON.parse(fs.readFileSync(p+"lock.json")),b=fs.readFileSync(p+"playwright-core-1.55.0.tgz");if("sha512-"+c.createHash("sha512").update(b).digest("base64")!==l.packages["node_modules/playwright-core"].integrity)process.exit(1)'
           tar -xOf historical/v84-old/playwright-core-1.55.0.tgz package/browsers.json > historical/v84-old/browsers.json
           (cd apps/next && npm ci --ignore-scripts --no-audit --no-fund)
+          cp apps/next/node_modules/playwright-core/browsers.json historical/v84-old/supported.json
+          if [ "$V84_BROWSER" = historical ]; then
+            cp historical/v84-old/browsers.json apps/next/node_modules/playwright-core/browsers.json
+          fi
           set -o pipefail
           (cd apps/next && npx --no-install playwright install --with-deps chromium) 2>&1 | tee audit-output/v84/install.log
           (cd apps/next && node scripts/v84-browser-integrity.mjs)
@@ -55,6 +70,9 @@ jobs:
         if: matrix.mode == 'regression'
         run: |
           npm install --ignore-scripts --no-audit --no-fund
+          if [ "$V84_BROWSER" = historical ]; then
+            cp historical/v84-old/browsers.json node_modules/playwright-core/browsers.json
+          fi
           npm test
           npm run build
           npm run test:browser
@@ -129,12 +147,15 @@ jobs:
           npm run start -- --hostname 127.0.0.1 --port 4173 >/tmp/v84.log 2>&1 &
           trap 'kill $! 2>/dev/null || true' EXIT
           for i in $(seq 1 30); do if curl -fsS http://127.0.0.1:4173/ >/dev/null; then break; fi; sleep 1; done
-          node scripts/v5-replay.mjs
-          node scripts/v8-candidate-replay.mjs
-          node scripts/v84-default-matrix.mjs
-          node scripts/v71-matrix.mjs
+          set +e
+          node scripts/v5-replay.mjs; first=$?
+          node scripts/v8-candidate-replay.mjs; second=$?
+          node scripts/v84-default-matrix.mjs; third=$?
+          node scripts/v71-matrix.mjs; fourth=$?
           cd ../..
-          node scripts/v84-accept.mjs
+          node scripts/v84-accept.mjs; fifth=$?
+          printf '%s\n' "$first $second $third $fourth $fifth" > audit-output/v84/replay-exits.txt
+          test "$first $second $third $fourth $fifth" = '0 0 0 0 0'
       - name: Three independent Lighthouse trials for each route and renderer
         if: matrix.mode == 'lighthouse'
         working-directory: apps/next
@@ -146,7 +167,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v84-${{ matrix.mode }}-evidence
+          name: v84-${{ matrix.browser }}-${{ matrix.mode }}-evidence
           path: |
             audit-output/v84/
             audit-output/v5/
