@@ -1,0 +1,1882 @@
+{
+  "records": [
+    {
+      "url": "https://www.stackerhq.com/",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 130553,
+      "sha256": "d3edde5f5647cef0d87c62f8b809d9ee173f3af9d965935e5b93bac5f57f9253",
+      "matchesV2": false
+    },
+    {
+      "url": "https://www.stackerhq.com/customer-portals",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 135773,
+      "sha256": "d31d10b0ba47b6c4a384b9a01a098349bbbdb90ee37b5b5b30387338d31dc635",
+      "matchesV2": false
+    },
+    {
+      "url": "https://www.stackerhq.com/internal-tools",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 138486,
+      "sha256": "80c543633fe7b1deb1891593ca88c547491dbdc364f676c8f1a5eb0e1dd2edbd",
+      "matchesV2": false
+    },
+    {
+      "url": "https://www.stackerhq.com/partner-apps",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 129655,
+      "sha256": "dc7556298c780f843f66909bb05644cfe2694718ea18b28b3a02d0ef2d06d539",
+      "matchesV2": false
+    },
+    {
+      "url": "https://www.stackerhq.com/pricing",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 72852,
+      "sha256": "0809ad2bdd46ce5865f6378c34a154ec7510d2694881b5e43f805a46d7d5266b",
+      "matchesV2": false
+    },
+    {
+      "url": "https://www.stackerhq.com/airtable",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 161486,
+      "sha256": "b9edcfe9590611cc3eda6ed90d418a190045b4ebc52a6f7adfd9f737f083295c",
+      "matchesV2": false
+    },
+    {
+      "url": "https://www.stackerhq.com/google-sheets",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 154962,
+      "sha256": "86fc9daa2ba8f77fa4623216decc2c63e27a3a5e03acd76802a052485af1e0bf",
+      "matchesV2": false
+    },
+    {
+      "url": "https://www.stackerhq.com/data-sources",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 156578,
+      "sha256": "e972ad9a288e80669d2d987a04b283cf00deb96883f3d1931d6efbb7e90d24eb",
+      "matchesV2": false
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/0lr72eghii3x2.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 5600,
+      "sha256": "4972dff9d8f9932f82cdd23fbf5147a5664b4f70c0ac81a7f30c4dd1f7b94fb8",
+      "matchesV2": true
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/2b29-a9qs47jb.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 29236,
+      "sha256": "fcd271126ee38a868f3f0f352a98a4ff5f62dc4a36ee73346c900b00ff262859",
+      "matchesV2": true
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/3nq4zu2upabtu.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 229049,
+      "sha256": "1200bd48b8567fa6d76f6ff4be19f65b65a5f4a5021e1c7c9d288664c2040bb9",
+      "matchesV2": true
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/3cnuwom3i6us1.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 169895,
+      "sha256": "e5b436e413f45a33436dd5ce53e5ddc63808dcbb6cc472f077e406218382ade7",
+      "matchesV2": true
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 9974,
+      "sha256": "439be7f075d69bbf510ceca09cbc0856956be6f1268f40948a2566148e13de07",
+      "matchesV2": true
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/3rbea9-187so9.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 13995,
+      "sha256": "36f20344980210b82a8e3a5016ca23e92a6d228071c58bbbd972fdaddab5e341",
+      "matchesV2": true
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/17jpd2d-trcaj.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 16380,
+      "sha256": "c85064ba32461d03aff1128b1e0b15a54147675cdd52e219e7c577e9d3fd0ab6",
+      "matchesV2": true
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/2xk2-849l7th8.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 33522,
+      "sha256": "04251cdeb56378e29ccc8210f83df0b40defea843045823eedcc196584b2f439",
+      "matchesV2": true
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 112594,
+      "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683",
+      "matchesV2": true
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/34kfukjlfan9a.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 4620,
+      "sha256": "8847d3a931c5495126abc21a8b7be561e801a4d7a849b245050a17b71d2f707a",
+      "matchesV2": true
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.stackerhq.com/",
+      "landmarks": {
+        "header": 1,
+        "a": 24,
+        "nav": 1,
+        "button": 6,
+        "section": 8,
+        "h1": 1,
+        "h2": 6,
+        "h3": 10,
+        "footer": 1
+      },
+      "sections": [
+        {
+          "ordinal": 1,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 1,
+              "textSha256": "d6fb78131f6646fefa2ab616e9f9919b0ce6ee6c5d5403ab8bfeb135fb596dac",
+              "characters": 60
+            }
+          ],
+          "buttons": 0,
+          "links": 2,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 2,
+          "depth": 0,
+          "headings": [],
+          "buttons": 0,
+          "links": 0,
+          "images": 24,
+          "details": 0
+        },
+        {
+          "ordinal": 3,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "63052c82013bec61bf8ed4910bfef6064f0e97cfbb8992e20ab975673306f991",
+              "characters": 65
+            },
+            {
+              "level": 3,
+              "textSha256": "0a9ac35e389199bafaa4f2d10019e3ab18ac465588e098cef9d7271f607c2ade",
+              "characters": 71
+            }
+          ],
+          "buttons": 3,
+          "links": 1,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 4,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "f6b42c2d284deea245b6f2789591a8102d5f3bc973858c56d4646878c76f9dd5",
+              "characters": 53
+            },
+            {
+              "level": 3,
+              "textSha256": "098ecbe0061cfa20220d5c1ef7456fea3cf7ff5ebb0e5c276b278d815c81e51a",
+              "characters": 17
+            },
+            {
+              "level": 3,
+              "textSha256": "6f7e632ba26772cea4d8b2090cc819ffff3a572a7cc4ee44667731d3cdc5c21d",
+              "characters": 15
+            },
+            {
+              "level": 3,
+              "textSha256": "dce6d87bf5f209184618778b577a344fa305a2e2a0b37c3409bd5485c532893a",
+              "characters": 21
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 5,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "d7f222aa5f694e62be2bd3bba0d772a30a004e6d33e4080a472450c0b353b42d",
+              "characters": 54
+            },
+            {
+              "level": 3,
+              "textSha256": "461ab3b3402b4b78e2485845ac9b01cfa6a630f9cb43f745276cc88711f8639f",
+              "characters": 20
+            },
+            {
+              "level": 3,
+              "textSha256": "97b253d3c8bd74015a2cc48443c57216221ee0323817ecf39211960f3aabec44",
+              "characters": 15
+            },
+            {
+              "level": 3,
+              "textSha256": "435885eb9ee143da863fa5301bfb2d7e2d3d0cfdda4d813f5b38362d2c9eb709",
+              "characters": 20
+            },
+            {
+              "level": 3,
+              "textSha256": "092995663f98cfe65cb9414132db47356a59fddbbaafc76ac432a381db03d4c0",
+              "characters": 23
+            },
+            {
+              "level": 3,
+              "textSha256": "fc056dcaa69d29d7d863acfc54634aec88c93fa6a5ccef35fd1689c7dd09cddd",
+              "characters": 19
+            },
+            {
+              "level": 3,
+              "textSha256": "6049c5db7fc82693b4df7ff0701c635be576d8de350d6ebd58ccbe952362c25a",
+              "characters": 24
+            }
+          ],
+          "buttons": 0,
+          "links": 1,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 6,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "5b077ed61aa2b62edca0c7849e03e4016a1f66b859d0a95480bedc61c45f70d4",
+              "characters": 20
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 7,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "b8a76cdd9aa7c7826972ea9ac4713d4cd6513af60c3c365278819be1622a22bb",
+              "characters": 15
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 4,
+          "details": 0
+        },
+        {
+          "ordinal": 8,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "cb7656cd4d9958bb8997a56b05314cdc9455004880868344b55ddba6177e23d3",
+              "characters": 35
+            }
+          ],
+          "buttons": 0,
+          "links": 2,
+          "images": 0,
+          "details": 0
+        }
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "textSha256": "d6fb78131f6646fefa2ab616e9f9919b0ce6ee6c5d5403ab8bfeb135fb596dac",
+          "characters": 60
+        },
+        {
+          "level": 2,
+          "textSha256": "63052c82013bec61bf8ed4910bfef6064f0e97cfbb8992e20ab975673306f991",
+          "characters": 65
+        },
+        {
+          "level": 3,
+          "textSha256": "0a9ac35e389199bafaa4f2d10019e3ab18ac465588e098cef9d7271f607c2ade",
+          "characters": 71
+        },
+        {
+          "level": 2,
+          "textSha256": "f6b42c2d284deea245b6f2789591a8102d5f3bc973858c56d4646878c76f9dd5",
+          "characters": 53
+        },
+        {
+          "level": 3,
+          "textSha256": "098ecbe0061cfa20220d5c1ef7456fea3cf7ff5ebb0e5c276b278d815c81e51a",
+          "characters": 17
+        },
+        {
+          "level": 3,
+          "textSha256": "6f7e632ba26772cea4d8b2090cc819ffff3a572a7cc4ee44667731d3cdc5c21d",
+          "characters": 15
+        },
+        {
+          "level": 3,
+          "textSha256": "dce6d87bf5f209184618778b577a344fa305a2e2a0b37c3409bd5485c532893a",
+          "characters": 21
+        },
+        {
+          "level": 2,
+          "textSha256": "d7f222aa5f694e62be2bd3bba0d772a30a004e6d33e4080a472450c0b353b42d",
+          "characters": 54
+        },
+        {
+          "level": 3,
+          "textSha256": "461ab3b3402b4b78e2485845ac9b01cfa6a630f9cb43f745276cc88711f8639f",
+          "characters": 20
+        },
+        {
+          "level": 3,
+          "textSha256": "97b253d3c8bd74015a2cc48443c57216221ee0323817ecf39211960f3aabec44",
+          "characters": 15
+        },
+        {
+          "level": 3,
+          "textSha256": "435885eb9ee143da863fa5301bfb2d7e2d3d0cfdda4d813f5b38362d2c9eb709",
+          "characters": 20
+        },
+        {
+          "level": 3,
+          "textSha256": "092995663f98cfe65cb9414132db47356a59fddbbaafc76ac432a381db03d4c0",
+          "characters": 23
+        },
+        {
+          "level": 3,
+          "textSha256": "fc056dcaa69d29d7d863acfc54634aec88c93fa6a5ccef35fd1689c7dd09cddd",
+          "characters": 19
+        },
+        {
+          "level": 3,
+          "textSha256": "6049c5db7fc82693b4df7ff0701c635be576d8de350d6ebd58ccbe952362c25a",
+          "characters": 24
+        },
+        {
+          "level": 2,
+          "textSha256": "5b077ed61aa2b62edca0c7849e03e4016a1f66b859d0a95480bedc61c45f70d4",
+          "characters": 20
+        },
+        {
+          "level": 2,
+          "textSha256": "b8a76cdd9aa7c7826972ea9ac4713d4cd6513af60c3c365278819be1622a22bb",
+          "characters": 15
+        },
+        {
+          "level": 2,
+          "textSha256": "cb7656cd4d9958bb8997a56b05314cdc9455004880868344b55ddba6177e23d3",
+          "characters": 35
+        }
+      ],
+      "controls": {
+        "button:native": 3,
+        "button:tab": 3
+      },
+      "linkKinds": [
+        "external",
+        "same-origin"
+      ]
+    },
+    {
+      "url": "https://www.stackerhq.com/customer-portals",
+      "landmarks": {
+        "header": 1,
+        "a": 22,
+        "nav": 1,
+        "button": 3,
+        "section": 7,
+        "h1": 1,
+        "h2": 4,
+        "h3": 6,
+        "footer": 1
+      },
+      "sections": [
+        {
+          "ordinal": 1,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 1,
+              "textSha256": "0beeb9f5914434f9675af273901f2ee668364e3210b8dbedc76d338d79481d1c",
+              "characters": 48
+            }
+          ],
+          "buttons": 0,
+          "links": 2,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 2,
+          "depth": 0,
+          "headings": [],
+          "buttons": 0,
+          "links": 0,
+          "images": 24,
+          "details": 0
+        },
+        {
+          "ordinal": 3,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "83a4ce0f0b0f3443c0e656b0b2e15d40f27627f9ab97b5af5590f591de122fda",
+              "characters": 48
+            },
+            {
+              "level": 3,
+              "textSha256": "7bd12e1511711ed87ce172d65467032b786fd0a6f60e5cbf1ed9e1293901f379",
+              "characters": 16
+            },
+            {
+              "level": 3,
+              "textSha256": "f98e687ba5442ce3ce58c24bf58882999a232b09060cd2b8cd0c36823ed2b0bf",
+              "characters": 18
+            },
+            {
+              "level": 3,
+              "textSha256": "3bc53d340dbd8f86f150ed5f62748fed08130c7beeab3d303ab7a5269e89bc6b",
+              "characters": 23
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 4,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 3,
+              "textSha256": "8ad3bd6e1c7b36d0e1331b9d9bd6f585d02bca895b45793c275a8d86478c34d0",
+              "characters": 37
+            },
+            {
+              "level": 3,
+              "textSha256": "b64b071aeccc303052ca84aafd1e2a8b71a96d5f6c9f92a2b4489fa65092f570",
+              "characters": 47
+            },
+            {
+              "level": 3,
+              "textSha256": "50adf23365e32f5f384a5d5f8d97f353629fddf7e0692e93bd1848babb693f9d",
+              "characters": 46
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 5,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "919445f14b8205660e1869705bfd1d7038b152712a3319475d6207cdada6439f",
+              "characters": 32
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 6,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "b8a76cdd9aa7c7826972ea9ac4713d4cd6513af60c3c365278819be1622a22bb",
+              "characters": 15
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 4,
+          "details": 0
+        },
+        {
+          "ordinal": 7,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "aacf4605b6b9bfcc4df5739ad84b7ab58c99a5cddb953a5f5f542f1c14dde0c9",
+              "characters": 38
+            }
+          ],
+          "buttons": 0,
+          "links": 2,
+          "images": 0,
+          "details": 0
+        }
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "textSha256": "0beeb9f5914434f9675af273901f2ee668364e3210b8dbedc76d338d79481d1c",
+          "characters": 48
+        },
+        {
+          "level": 2,
+          "textSha256": "83a4ce0f0b0f3443c0e656b0b2e15d40f27627f9ab97b5af5590f591de122fda",
+          "characters": 48
+        },
+        {
+          "level": 3,
+          "textSha256": "7bd12e1511711ed87ce172d65467032b786fd0a6f60e5cbf1ed9e1293901f379",
+          "characters": 16
+        },
+        {
+          "level": 3,
+          "textSha256": "f98e687ba5442ce3ce58c24bf58882999a232b09060cd2b8cd0c36823ed2b0bf",
+          "characters": 18
+        },
+        {
+          "level": 3,
+          "textSha256": "3bc53d340dbd8f86f150ed5f62748fed08130c7beeab3d303ab7a5269e89bc6b",
+          "characters": 23
+        },
+        {
+          "level": 3,
+          "textSha256": "8ad3bd6e1c7b36d0e1331b9d9bd6f585d02bca895b45793c275a8d86478c34d0",
+          "characters": 37
+        },
+        {
+          "level": 3,
+          "textSha256": "b64b071aeccc303052ca84aafd1e2a8b71a96d5f6c9f92a2b4489fa65092f570",
+          "characters": 47
+        },
+        {
+          "level": 3,
+          "textSha256": "50adf23365e32f5f384a5d5f8d97f353629fddf7e0692e93bd1848babb693f9d",
+          "characters": 46
+        },
+        {
+          "level": 2,
+          "textSha256": "919445f14b8205660e1869705bfd1d7038b152712a3319475d6207cdada6439f",
+          "characters": 32
+        },
+        {
+          "level": 2,
+          "textSha256": "b8a76cdd9aa7c7826972ea9ac4713d4cd6513af60c3c365278819be1622a22bb",
+          "characters": 15
+        },
+        {
+          "level": 2,
+          "textSha256": "aacf4605b6b9bfcc4df5739ad84b7ab58c99a5cddb953a5f5f542f1c14dde0c9",
+          "characters": 38
+        }
+      ],
+      "controls": {
+        "button:native": 3
+      },
+      "linkKinds": [
+        "external",
+        "same-origin"
+      ]
+    },
+    {
+      "url": "https://www.stackerhq.com/internal-tools",
+      "landmarks": {
+        "header": 1,
+        "a": 22,
+        "nav": 1,
+        "button": 3,
+        "section": 7,
+        "h1": 1,
+        "h2": 4,
+        "h3": 6,
+        "footer": 1
+      },
+      "sections": [
+        {
+          "ordinal": 1,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 1,
+              "textSha256": "127d957009dae418579b361718a1f1ea84b695f2581b26c96c74d7fca9f6aa7b",
+              "characters": 63
+            }
+          ],
+          "buttons": 0,
+          "links": 2,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 2,
+          "depth": 0,
+          "headings": [],
+          "buttons": 0,
+          "links": 0,
+          "images": 24,
+          "details": 0
+        },
+        {
+          "ordinal": 3,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "84f68bc3c5673814d56171981c267961b42b11277c2aa6b72009167c58198048",
+              "characters": 44
+            },
+            {
+              "level": 3,
+              "textSha256": "d23b41c613ac5be2f60a0d0589206173654179efd2db45b9eaef61912dc4630d",
+              "characters": 19
+            },
+            {
+              "level": 3,
+              "textSha256": "24948541f94c2387958ea4c1f19ec7b5800da5c21cd419524e6af12eccf01b93",
+              "characters": 21
+            },
+            {
+              "level": 3,
+              "textSha256": "01d119597d173e8e3a961e68fdc357867e2dabba3fb1964a88d7d102168800e9",
+              "characters": 25
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 4,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 3,
+              "textSha256": "5a0a34b1c45b556510750da31ebb9aade87950a915fb02940652674daaffd1dd",
+              "characters": 41
+            },
+            {
+              "level": 3,
+              "textSha256": "e04ed5cf9eff847b21817ff4198f1c4eb81840e9e1928d7d5a1b85caf9d73551",
+              "characters": 48
+            },
+            {
+              "level": 3,
+              "textSha256": "3f215d513729b05ec9bd3c4e26ef82033d94898cd8146559aa105492f5750cd8",
+              "characters": 39
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 5,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "919445f14b8205660e1869705bfd1d7038b152712a3319475d6207cdada6439f",
+              "characters": 32
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 6,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "b8a76cdd9aa7c7826972ea9ac4713d4cd6513af60c3c365278819be1622a22bb",
+              "characters": 15
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 4,
+          "details": 0
+        },
+        {
+          "ordinal": 7,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "21f76177213171b6d2a4330097b972d402243a885990884cf369a2f408d08d52",
+              "characters": 36
+            }
+          ],
+          "buttons": 0,
+          "links": 2,
+          "images": 0,
+          "details": 0
+        }
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "textSha256": "127d957009dae418579b361718a1f1ea84b695f2581b26c96c74d7fca9f6aa7b",
+          "characters": 63
+        },
+        {
+          "level": 2,
+          "textSha256": "84f68bc3c5673814d56171981c267961b42b11277c2aa6b72009167c58198048",
+          "characters": 44
+        },
+        {
+          "level": 3,
+          "textSha256": "d23b41c613ac5be2f60a0d0589206173654179efd2db45b9eaef61912dc4630d",
+          "characters": 19
+        },
+        {
+          "level": 3,
+          "textSha256": "24948541f94c2387958ea4c1f19ec7b5800da5c21cd419524e6af12eccf01b93",
+          "characters": 21
+        },
+        {
+          "level": 3,
+          "textSha256": "01d119597d173e8e3a961e68fdc357867e2dabba3fb1964a88d7d102168800e9",
+          "characters": 25
+        },
+        {
+          "level": 3,
+          "textSha256": "5a0a34b1c45b556510750da31ebb9aade87950a915fb02940652674daaffd1dd",
+          "characters": 41
+        },
+        {
+          "level": 3,
+          "textSha256": "e04ed5cf9eff847b21817ff4198f1c4eb81840e9e1928d7d5a1b85caf9d73551",
+          "characters": 48
+        },
+        {
+          "level": 3,
+          "textSha256": "3f215d513729b05ec9bd3c4e26ef82033d94898cd8146559aa105492f5750cd8",
+          "characters": 39
+        },
+        {
+          "level": 2,
+          "textSha256": "919445f14b8205660e1869705bfd1d7038b152712a3319475d6207cdada6439f",
+          "characters": 32
+        },
+        {
+          "level": 2,
+          "textSha256": "b8a76cdd9aa7c7826972ea9ac4713d4cd6513af60c3c365278819be1622a22bb",
+          "characters": 15
+        },
+        {
+          "level": 2,
+          "textSha256": "21f76177213171b6d2a4330097b972d402243a885990884cf369a2f408d08d52",
+          "characters": 36
+        }
+      ],
+      "controls": {
+        "button:native": 3
+      },
+      "linkKinds": [
+        "external",
+        "same-origin"
+      ]
+    },
+    {
+      "url": "https://www.stackerhq.com/partner-apps",
+      "landmarks": {
+        "header": 1,
+        "a": 22,
+        "nav": 1,
+        "button": 3,
+        "section": 7,
+        "h1": 1,
+        "h2": 4,
+        "h3": 6,
+        "footer": 1
+      },
+      "sections": [
+        {
+          "ordinal": 1,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 1,
+              "textSha256": "f2c464c83693fd61ba6dd279aa4c30e0464624f97fdba258e956221a58270ab6",
+              "characters": 65
+            }
+          ],
+          "buttons": 0,
+          "links": 2,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 2,
+          "depth": 0,
+          "headings": [],
+          "buttons": 0,
+          "links": 0,
+          "images": 24,
+          "details": 0
+        },
+        {
+          "ordinal": 3,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "9eb05d7afde09b82abcf6068f85f5ea735f8e2cb89e9144a540f5658007b54f7",
+              "characters": 50
+            },
+            {
+              "level": 3,
+              "textSha256": "46aea360f97a686ca6f2f58e71ec5cbe9ed3c4c3fea6666372be502b0a788ed4",
+              "characters": 30
+            },
+            {
+              "level": 3,
+              "textSha256": "a3aeb406ddd9380b572152d36cfbf93ac9588c587c0eaa2bce7f7f8273f737a4",
+              "characters": 23
+            },
+            {
+              "level": 3,
+              "textSha256": "5859058c69171cd5b8e795d6f874d91b7a97c52bbb295d3bdfa0c68a98bb481b",
+              "characters": 20
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 4,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 3,
+              "textSha256": "142d9342395650a195f744b818377471c680344750366e649e59de06364aa4a5",
+              "characters": 42
+            },
+            {
+              "level": 3,
+              "textSha256": "36aeee8a24cf9dd5ab1ce5ccce24e4ea7b88f7ea99069467f8dbbae016df6c28",
+              "characters": 47
+            },
+            {
+              "level": 3,
+              "textSha256": "c37ac7ff5de5700121c08b6f832c515d9a64d28c31c234c8e3cafe32cf0b66af",
+              "characters": 37
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 5,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "919445f14b8205660e1869705bfd1d7038b152712a3319475d6207cdada6439f",
+              "characters": 32
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 6,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "b8a76cdd9aa7c7826972ea9ac4713d4cd6513af60c3c365278819be1622a22bb",
+              "characters": 15
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 4,
+          "details": 0
+        },
+        {
+          "ordinal": 7,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "f5c34353e84018f5247b0ce5c03b753ddf7114e139e314a0acb4395cfab3ea5f",
+              "characters": 41
+            }
+          ],
+          "buttons": 0,
+          "links": 2,
+          "images": 0,
+          "details": 0
+        }
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "textSha256": "f2c464c83693fd61ba6dd279aa4c30e0464624f97fdba258e956221a58270ab6",
+          "characters": 65
+        },
+        {
+          "level": 2,
+          "textSha256": "9eb05d7afde09b82abcf6068f85f5ea735f8e2cb89e9144a540f5658007b54f7",
+          "characters": 50
+        },
+        {
+          "level": 3,
+          "textSha256": "46aea360f97a686ca6f2f58e71ec5cbe9ed3c4c3fea6666372be502b0a788ed4",
+          "characters": 30
+        },
+        {
+          "level": 3,
+          "textSha256": "a3aeb406ddd9380b572152d36cfbf93ac9588c587c0eaa2bce7f7f8273f737a4",
+          "characters": 23
+        },
+        {
+          "level": 3,
+          "textSha256": "5859058c69171cd5b8e795d6f874d91b7a97c52bbb295d3bdfa0c68a98bb481b",
+          "characters": 20
+        },
+        {
+          "level": 3,
+          "textSha256": "142d9342395650a195f744b818377471c680344750366e649e59de06364aa4a5",
+          "characters": 42
+        },
+        {
+          "level": 3,
+          "textSha256": "36aeee8a24cf9dd5ab1ce5ccce24e4ea7b88f7ea99069467f8dbbae016df6c28",
+          "characters": 47
+        },
+        {
+          "level": 3,
+          "textSha256": "c37ac7ff5de5700121c08b6f832c515d9a64d28c31c234c8e3cafe32cf0b66af",
+          "characters": 37
+        },
+        {
+          "level": 2,
+          "textSha256": "919445f14b8205660e1869705bfd1d7038b152712a3319475d6207cdada6439f",
+          "characters": 32
+        },
+        {
+          "level": 2,
+          "textSha256": "b8a76cdd9aa7c7826972ea9ac4713d4cd6513af60c3c365278819be1622a22bb",
+          "characters": 15
+        },
+        {
+          "level": 2,
+          "textSha256": "f5c34353e84018f5247b0ce5c03b753ddf7114e139e314a0acb4395cfab3ea5f",
+          "characters": 41
+        }
+      ],
+      "controls": {
+        "button:native": 3
+      },
+      "linkKinds": [
+        "external",
+        "same-origin"
+      ]
+    },
+    {
+      "url": "https://www.stackerhq.com/pricing",
+      "landmarks": {
+        "header": 1,
+        "a": 23,
+        "nav": 1,
+        "button": 5,
+        "main": 1,
+        "h1": 1,
+        "h2": 6,
+        "section": 4,
+        "h3": 3,
+        "footer": 1
+      },
+      "sections": [
+        {
+          "ordinal": 1,
+          "depth": 0,
+          "headings": [],
+          "buttons": 0,
+          "links": 0,
+          "images": 24,
+          "details": 0
+        },
+        {
+          "ordinal": 2,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "1c61be4e7384576c6d05982744e3c9684bbf8cb1771d523dd8ee95acd012e465",
+              "characters": 43
+            },
+            {
+              "level": 3,
+              "textSha256": "c09c088a8deb6cfc0bb7929dc818f33b8166383a12278cd6ca831e5a75c27ad7",
+              "characters": 30
+            },
+            {
+              "level": 3,
+              "textSha256": "d30d632ff5f1c5ddac0c1d58f2fe35e74eb338d784f7893adbf31a757b5624cf",
+              "characters": 34
+            },
+            {
+              "level": 3,
+              "textSha256": "0167c8429a79157097ffd953f2f5ac462a84e4766971297a8692ffaa3c2ac2f9",
+              "characters": 18
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 3,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "919445f14b8205660e1869705bfd1d7038b152712a3319475d6207cdada6439f",
+              "characters": 32
+            }
+          ],
+          "buttons": 0,
+          "links": 1,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 4,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "b8a76cdd9aa7c7826972ea9ac4713d4cd6513af60c3c365278819be1622a22bb",
+              "characters": 15
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 4,
+          "details": 0
+        }
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "textSha256": "25b4d8cc5ef887f96848da17d575ec7edd6013a41f864c4c9c7ad057228878fa",
+          "characters": 16
+        },
+        {
+          "level": 2,
+          "textSha256": "262b4ff6afdd7baafc6dbf8690c1d7fbb0e95cff4700306c9b76077b4cf6c000",
+          "characters": 7
+        },
+        {
+          "level": 2,
+          "textSha256": "8a7843789f8d740a31d34a22d8bd67368041e0b12698db0d8bb0b7d3e365bc71",
+          "characters": 4
+        },
+        {
+          "level": 2,
+          "textSha256": "957b0b874524d09a5d035007f821a094a22b678fb157991e28bba1fe21d4e6b9",
+          "characters": 3
+        },
+        {
+          "level": 2,
+          "textSha256": "1c61be4e7384576c6d05982744e3c9684bbf8cb1771d523dd8ee95acd012e465",
+          "characters": 43
+        },
+        {
+          "level": 3,
+          "textSha256": "c09c088a8deb6cfc0bb7929dc818f33b8166383a12278cd6ca831e5a75c27ad7",
+          "characters": 30
+        },
+        {
+          "level": 3,
+          "textSha256": "d30d632ff5f1c5ddac0c1d58f2fe35e74eb338d784f7893adbf31a757b5624cf",
+          "characters": 34
+        },
+        {
+          "level": 3,
+          "textSha256": "0167c8429a79157097ffd953f2f5ac462a84e4766971297a8692ffaa3c2ac2f9",
+          "characters": 18
+        },
+        {
+          "level": 2,
+          "textSha256": "919445f14b8205660e1869705bfd1d7038b152712a3319475d6207cdada6439f",
+          "characters": 32
+        },
+        {
+          "level": 2,
+          "textSha256": "b8a76cdd9aa7c7826972ea9ac4713d4cd6513af60c3c365278819be1622a22bb",
+          "characters": 15
+        }
+      ],
+      "controls": {
+        "button:native": 5
+      },
+      "linkKinds": [
+        "external",
+        "same-origin"
+      ]
+    },
+    {
+      "url": "https://www.stackerhq.com/airtable",
+      "landmarks": {
+        "header": 1,
+        "a": 23,
+        "nav": 1,
+        "button": 3,
+        "section": 7,
+        "h1": 1,
+        "h2": 4,
+        "h3": 7,
+        "footer": 1
+      },
+      "sections": [
+        {
+          "ordinal": 1,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 1,
+              "textSha256": "74e3b640cd6154d05f28912aa48458b961a186c7d095dee873be5e245407ae39",
+              "characters": 53
+            }
+          ],
+          "buttons": 0,
+          "links": 3,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 2,
+          "depth": 0,
+          "headings": [],
+          "buttons": 0,
+          "links": 0,
+          "images": 24,
+          "details": 0
+        },
+        {
+          "ordinal": 3,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "203e67dc9799415f731719d193ba1f45bb95a5e67c95ac8a8c33606b2fb44212",
+              "characters": 45
+            },
+            {
+              "level": 3,
+              "textSha256": "ec4a32c3ac2aa49cd0663536314ef83df7632da810cfd4e856783b2d549d714e",
+              "characters": 17
+            },
+            {
+              "level": 3,
+              "textSha256": "4a1f9a48b9355fff99968d4864213b8546fad882fa1b257ee2c1c886bd690378",
+              "characters": 29
+            },
+            {
+              "level": 3,
+              "textSha256": "3836dfe928ebccedcd86bf2e58db6474934ea54ef21d1272ba23fa4cbe7ef1d5",
+              "characters": 24
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 4,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 3,
+              "textSha256": "cbdc330f3bcc2c758ddd8cb6aa6474e4876064ad9d43f3c3481b020551067a7d",
+              "characters": 59
+            },
+            {
+              "level": 3,
+              "textSha256": "b11b41ea20c7109800fbe83aa9b2f121bea0fdca7c687f9458dd497f057a7245",
+              "characters": 51
+            },
+            {
+              "level": 3,
+              "textSha256": "e0da679c7c2b5cfbbd3b3b57d45708d38f353297fc58ab6ecfc7adce705d84e9",
+              "characters": 42
+            },
+            {
+              "level": 3,
+              "textSha256": "2f5b76b8b5e1900f1f00a47b805ebe865a8fee71443dc15c59714734e0b9d86f",
+              "characters": 38
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 5,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "919445f14b8205660e1869705bfd1d7038b152712a3319475d6207cdada6439f",
+              "characters": 32
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 6,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "b8a76cdd9aa7c7826972ea9ac4713d4cd6513af60c3c365278819be1622a22bb",
+              "characters": 15
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 4,
+          "details": 0
+        },
+        {
+          "ordinal": 7,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "7db5d897d4498bba350b35fa87086d3759b78448d9523855593d7870630490af",
+              "characters": 36
+            }
+          ],
+          "buttons": 0,
+          "links": 2,
+          "images": 0,
+          "details": 0
+        }
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "textSha256": "74e3b640cd6154d05f28912aa48458b961a186c7d095dee873be5e245407ae39",
+          "characters": 53
+        },
+        {
+          "level": 2,
+          "textSha256": "203e67dc9799415f731719d193ba1f45bb95a5e67c95ac8a8c33606b2fb44212",
+          "characters": 45
+        },
+        {
+          "level": 3,
+          "textSha256": "ec4a32c3ac2aa49cd0663536314ef83df7632da810cfd4e856783b2d549d714e",
+          "characters": 17
+        },
+        {
+          "level": 3,
+          "textSha256": "4a1f9a48b9355fff99968d4864213b8546fad882fa1b257ee2c1c886bd690378",
+          "characters": 29
+        },
+        {
+          "level": 3,
+          "textSha256": "3836dfe928ebccedcd86bf2e58db6474934ea54ef21d1272ba23fa4cbe7ef1d5",
+          "characters": 24
+        },
+        {
+          "level": 3,
+          "textSha256": "cbdc330f3bcc2c758ddd8cb6aa6474e4876064ad9d43f3c3481b020551067a7d",
+          "characters": 59
+        },
+        {
+          "level": 3,
+          "textSha256": "b11b41ea20c7109800fbe83aa9b2f121bea0fdca7c687f9458dd497f057a7245",
+          "characters": 51
+        },
+        {
+          "level": 3,
+          "textSha256": "e0da679c7c2b5cfbbd3b3b57d45708d38f353297fc58ab6ecfc7adce705d84e9",
+          "characters": 42
+        },
+        {
+          "level": 3,
+          "textSha256": "2f5b76b8b5e1900f1f00a47b805ebe865a8fee71443dc15c59714734e0b9d86f",
+          "characters": 38
+        },
+        {
+          "level": 2,
+          "textSha256": "919445f14b8205660e1869705bfd1d7038b152712a3319475d6207cdada6439f",
+          "characters": 32
+        },
+        {
+          "level": 2,
+          "textSha256": "b8a76cdd9aa7c7826972ea9ac4713d4cd6513af60c3c365278819be1622a22bb",
+          "characters": 15
+        },
+        {
+          "level": 2,
+          "textSha256": "7db5d897d4498bba350b35fa87086d3759b78448d9523855593d7870630490af",
+          "characters": 36
+        }
+      ],
+      "controls": {
+        "button:native": 3
+      },
+      "linkKinds": [
+        "external",
+        "same-origin"
+      ]
+    },
+    {
+      "url": "https://www.stackerhq.com/google-sheets",
+      "landmarks": {
+        "header": 1,
+        "a": 23,
+        "nav": 1,
+        "button": 3,
+        "section": 7,
+        "h1": 1,
+        "h2": 4,
+        "h3": 6,
+        "footer": 1
+      },
+      "sections": [
+        {
+          "ordinal": 1,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 1,
+              "textSha256": "e0d79549e67ede2d1e0cdad4f8a7e1e06cc1c58255ca04d621ae9c7972f37d2e",
+              "characters": 56
+            }
+          ],
+          "buttons": 0,
+          "links": 3,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 2,
+          "depth": 0,
+          "headings": [],
+          "buttons": 0,
+          "links": 0,
+          "images": 24,
+          "details": 0
+        },
+        {
+          "ordinal": 3,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "203a5ed0a6321808d264689a62174d93c01257e13a774ea5abd9968477c53935",
+              "characters": 38
+            },
+            {
+              "level": 3,
+              "textSha256": "b35f26377d7d214d1e11bf7cfea35f4fb31ad737479e40ef95c865f572a8dce1",
+              "characters": 26
+            },
+            {
+              "level": 3,
+              "textSha256": "88dba6880f53a37390824b6b3ef66d626b87bf8fc928b5982bcbc81063b0f09d",
+              "characters": 17
+            },
+            {
+              "level": 3,
+              "textSha256": "ace74cd44bbcacd27310a04bf8474fdcdd7dfa12129e3aa3feefd138e1dcf6b7",
+              "characters": 29
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 4,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 3,
+              "textSha256": "4523107387d78f04d5a03b0dbdb341d76f8588a3cf3cb29c2c7012cfaaae143b",
+              "characters": 49
+            },
+            {
+              "level": 3,
+              "textSha256": "1a8895f3127c6fd5e43a7046b2bafbf640ef5cea1e22f6ce740874060aa88dd9",
+              "characters": 46
+            },
+            {
+              "level": 3,
+              "textSha256": "1cfbe1f885c69f16d595148bc8a4b61354d609a361438b8f14861109dc8f5bcd",
+              "characters": 42
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 5,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "919445f14b8205660e1869705bfd1d7038b152712a3319475d6207cdada6439f",
+              "characters": 32
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 6,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "b8a76cdd9aa7c7826972ea9ac4713d4cd6513af60c3c365278819be1622a22bb",
+              "characters": 15
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 4,
+          "details": 0
+        },
+        {
+          "ordinal": 7,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "c909087aea087a098ac0d53075f2b0e1230bc37bdde0316439a43445c9e7d623",
+              "characters": 37
+            }
+          ],
+          "buttons": 0,
+          "links": 2,
+          "images": 0,
+          "details": 0
+        }
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "textSha256": "e0d79549e67ede2d1e0cdad4f8a7e1e06cc1c58255ca04d621ae9c7972f37d2e",
+          "characters": 56
+        },
+        {
+          "level": 2,
+          "textSha256": "203a5ed0a6321808d264689a62174d93c01257e13a774ea5abd9968477c53935",
+          "characters": 38
+        },
+        {
+          "level": 3,
+          "textSha256": "b35f26377d7d214d1e11bf7cfea35f4fb31ad737479e40ef95c865f572a8dce1",
+          "characters": 26
+        },
+        {
+          "level": 3,
+          "textSha256": "88dba6880f53a37390824b6b3ef66d626b87bf8fc928b5982bcbc81063b0f09d",
+          "characters": 17
+        },
+        {
+          "level": 3,
+          "textSha256": "ace74cd44bbcacd27310a04bf8474fdcdd7dfa12129e3aa3feefd138e1dcf6b7",
+          "characters": 29
+        },
+        {
+          "level": 3,
+          "textSha256": "4523107387d78f04d5a03b0dbdb341d76f8588a3cf3cb29c2c7012cfaaae143b",
+          "characters": 49
+        },
+        {
+          "level": 3,
+          "textSha256": "1a8895f3127c6fd5e43a7046b2bafbf640ef5cea1e22f6ce740874060aa88dd9",
+          "characters": 46
+        },
+        {
+          "level": 3,
+          "textSha256": "1cfbe1f885c69f16d595148bc8a4b61354d609a361438b8f14861109dc8f5bcd",
+          "characters": 42
+        },
+        {
+          "level": 2,
+          "textSha256": "919445f14b8205660e1869705bfd1d7038b152712a3319475d6207cdada6439f",
+          "characters": 32
+        },
+        {
+          "level": 2,
+          "textSha256": "b8a76cdd9aa7c7826972ea9ac4713d4cd6513af60c3c365278819be1622a22bb",
+          "characters": 15
+        },
+        {
+          "level": 2,
+          "textSha256": "c909087aea087a098ac0d53075f2b0e1230bc37bdde0316439a43445c9e7d623",
+          "characters": 37
+        }
+      ],
+      "controls": {
+        "button:native": 3
+      },
+      "linkKinds": [
+        "external",
+        "same-origin"
+      ]
+    },
+    {
+      "url": "https://www.stackerhq.com/data-sources",
+      "landmarks": {
+        "header": 1,
+        "a": 22,
+        "nav": 1,
+        "button": 3,
+        "section": 7,
+        "h1": 1,
+        "h2": 4,
+        "h3": 6,
+        "footer": 1
+      },
+      "sections": [
+        {
+          "ordinal": 1,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 1,
+              "textSha256": "9b457767ac1e3db3f2fc9c8c4956735536b7ce4b075a2d9669519b89f2428b40",
+              "characters": 55
+            }
+          ],
+          "buttons": 0,
+          "links": 2,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 2,
+          "depth": 0,
+          "headings": [],
+          "buttons": 0,
+          "links": 0,
+          "images": 24,
+          "details": 0
+        },
+        {
+          "ordinal": 3,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "91b6576fee9638d929a46c42cce5e3f86f1d6e8537d507cb6ac57f91d99aa42d",
+              "characters": 21
+            },
+            {
+              "level": 3,
+              "textSha256": "131209663d47c045b9c43f54244916b8afe2ab74043953d251a61b61bd36a664",
+              "characters": 26
+            },
+            {
+              "level": 3,
+              "textSha256": "c89a50137010c399c541ceabee67aa278dd8ff1f2169132430060388384bca56",
+              "characters": 13
+            },
+            {
+              "level": 3,
+              "textSha256": "c50f1d92d5ff706a65629f284f1a8f0b30865a802b68bd59b1291b0775b9e9be",
+              "characters": 21
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 4,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 3,
+              "textSha256": "d34333ad640ea23f0c987cebf3fcedb2e571ae169e50aecfa0f255dcdca87b11",
+              "characters": 15
+            },
+            {
+              "level": 3,
+              "textSha256": "31945071a83fe779302562cae1ad6a953e358c7f397e6e6f623feffdf5c23f7e",
+              "characters": 60
+            },
+            {
+              "level": 3,
+              "textSha256": "fd19b119e1c78a236ba212744ac4e083e24fd70417c00085b032f47945289075",
+              "characters": 25
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 5,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "919445f14b8205660e1869705bfd1d7038b152712a3319475d6207cdada6439f",
+              "characters": 32
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 0,
+          "details": 0
+        },
+        {
+          "ordinal": 6,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "b8a76cdd9aa7c7826972ea9ac4713d4cd6513af60c3c365278819be1622a22bb",
+              "characters": 15
+            }
+          ],
+          "buttons": 0,
+          "links": 0,
+          "images": 4,
+          "details": 0
+        },
+        {
+          "ordinal": 7,
+          "depth": 0,
+          "headings": [
+            {
+              "level": 2,
+              "textSha256": "7d92b18afc6b76e9de0c4eaa7f058585e1b0d80d80bfd4ea083beea1321c520b",
+              "characters": 31
+            }
+          ],
+          "buttons": 0,
+          "links": 2,
+          "images": 0,
+          "details": 0
+        }
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "textSha256": "9b457767ac1e3db3f2fc9c8c4956735536b7ce4b075a2d9669519b89f2428b40",
+          "characters": 55
+        },
+        {
+          "level": 2,
+          "textSha256": "91b6576fee9638d929a46c42cce5e3f86f1d6e8537d507cb6ac57f91d99aa42d",
+          "characters": 21
+        },
+        {
+          "level": 3,
+          "textSha256": "131209663d47c045b9c43f54244916b8afe2ab74043953d251a61b61bd36a664",
+          "characters": 26
+        },
+        {
+          "level": 3,
+          "textSha256": "c89a50137010c399c541ceabee67aa278dd8ff1f2169132430060388384bca56",
+          "characters": 13
+        },
+        {
+          "level": 3,
+          "textSha256": "c50f1d92d5ff706a65629f284f1a8f0b30865a802b68bd59b1291b0775b9e9be",
+          "characters": 21
+        },
+        {
+          "level": 3,
+          "textSha256": "d34333ad640ea23f0c987cebf3fcedb2e571ae169e50aecfa0f255dcdca87b11",
+          "characters": 15
+        },
+        {
+          "level": 3,
+          "textSha256": "31945071a83fe779302562cae1ad6a953e358c7f397e6e6f623feffdf5c23f7e",
+          "characters": 60
+        },
+        {
+          "level": 3,
+          "textSha256": "fd19b119e1c78a236ba212744ac4e083e24fd70417c00085b032f47945289075",
+          "characters": 25
+        },
+        {
+          "level": 2,
+          "textSha256": "919445f14b8205660e1869705bfd1d7038b152712a3319475d6207cdada6439f",
+          "characters": 32
+        },
+        {
+          "level": 2,
+          "textSha256": "b8a76cdd9aa7c7826972ea9ac4713d4cd6513af60c3c365278819be1622a22bb",
+          "characters": 15
+        },
+        {
+          "level": 2,
+          "textSha256": "7d92b18afc6b76e9de0c4eaa7f058585e1b0d80d80bfd4ea083beea1321c520b",
+          "characters": 31
+        }
+      ],
+      "controls": {
+        "button:native": 3
+      },
+      "linkKinds": [
+        "external",
+        "same-origin"
+      ]
+    }
+  ],
+  "registrationSignals": [
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/0lr72eghii3x2.js",
+      "turbopackTokenCount": 2,
+      "pushMarkerCount": 1,
+      "heuristicHistoricalCandidates": 3,
+      "originalModuleIdentity": "HOLD"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/2b29-a9qs47jb.js",
+      "turbopackTokenCount": 2,
+      "pushMarkerCount": 1,
+      "heuristicHistoricalCandidates": 31,
+      "originalModuleIdentity": "HOLD"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/3nq4zu2upabtu.js",
+      "turbopackTokenCount": 2,
+      "pushMarkerCount": 1,
+      "heuristicHistoricalCandidates": 22,
+      "originalModuleIdentity": "HOLD"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/3cnuwom3i6us1.js",
+      "turbopackTokenCount": 2,
+      "pushMarkerCount": 1,
+      "heuristicHistoricalCandidates": 85,
+      "originalModuleIdentity": "HOLD"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+      "turbopackTokenCount": 2,
+      "pushMarkerCount": 1,
+      "heuristicHistoricalCandidates": 0,
+      "originalModuleIdentity": "HOLD"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/3rbea9-187so9.js",
+      "turbopackTokenCount": 2,
+      "pushMarkerCount": 1,
+      "heuristicHistoricalCandidates": 15,
+      "originalModuleIdentity": "HOLD"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/17jpd2d-trcaj.js",
+      "turbopackTokenCount": 2,
+      "pushMarkerCount": 1,
+      "heuristicHistoricalCandidates": 0,
+      "originalModuleIdentity": "HOLD"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/2xk2-849l7th8.js",
+      "turbopackTokenCount": 2,
+      "pushMarkerCount": 1,
+      "heuristicHistoricalCandidates": 16,
+      "originalModuleIdentity": "HOLD"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "turbopackTokenCount": 0,
+      "pushMarkerCount": 0,
+      "heuristicHistoricalCandidates": 0,
+      "originalModuleIdentity": "HOLD"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/34kfukjlfan9a.js",
+      "turbopackTokenCount": 2,
+      "pushMarkerCount": 1,
+      "heuristicHistoricalCandidates": 0,
+      "originalModuleIdentity": "HOLD"
+    }
+  ],
+  "limitations": [
+    "HTMLParser token counts, not rendered DOM",
+    "registration regex is heuristic, no module identity inference",
+    "no original source or labels stored",
+    "no runtime interaction sampled"
+  ]
+}

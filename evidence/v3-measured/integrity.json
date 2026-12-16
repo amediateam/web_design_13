@@ -1,0 +1,10 @@
+{
+  "publicArtifact": 16962935612,
+  "localArtifact": 16961338339,
+  "publicSha": "4c776d97680bf4960420f35ada2271167087d276e999e30d89792f7e927e532b",
+  "localResultSha": "2c95d898329dece1b919e3da71e9d13d17ec2bfb3bd46eb565da29ff424798a0",
+  "publicSections": 54,
+  "localSections": 31,
+  "profiles": 16,
+  "sectionCountGap": 23
+}
