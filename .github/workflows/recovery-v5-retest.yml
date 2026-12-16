@@ -1,0 +1,42 @@
+name: V5 bounded public sampler retest
+on:
+  push:
+    branches: [recovery/production-audit]
+permissions:
+  contents: read
+jobs:
+  public-retest:
+    if: contains(github.event.head_commit.message, '[v5-retest]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+        working-directory: apps/next
+      - run: npx playwright install --with-deps chromium
+        working-directory: apps/next
+      - run: node scripts/v5-observe-retest.mjs
+        working-directory: apps/next
+      - run: node scripts/v5-registries.mjs
+      - name: Preserve retest metadata and original failed attempt
+        run: |
+          mkdir -p evidence/v5-retest
+          cp -r evidence/v5-measured/. evidence/v5-retest/
+          git restore evidence/v5-measured
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add evidence/v5-retest
+          git commit -m "V5 preserve bounded public sampler retest"
+          git push origin HEAD:recovery/production-audit
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v5-public-retest-evidence
+          path: |
+            audit-output/v5/runtime-observations.json
+            evidence/v5-retest/
