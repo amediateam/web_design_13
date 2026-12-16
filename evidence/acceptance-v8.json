@@ -13,8 +13,41 @@
     "defaultMAE": 0.12526204442820832,
     "candidateMAE": 0.12000284883896437
   },
-  "status": "PENDING_CI",
+  "status": "PASS_FUNCTIONAL_VISUAL_BROWSER_AUDIT__LIGHTHOUSE_RETEST_PENDING",
   "scope": "Local hardening; historical archive exact 14/16 remains HOLD; no original requests",
   "deployment": "NOT_RUN",
-  "v9": "NOT_STARTED"
+  "v9": "NOT_STARTED",
+  "functional": {
+    "status": "PASS",
+    "total": 147,
+    "nextUnit": 20,
+    "nextBrowser": 102,
+    "viteUnit": 5,
+    "viteBrowser": 20,
+    "runs": [
+      49746330642,
+      49746330609
+    ]
+  },
+  "firstAudit": {
+    "run": 49746330740,
+    "artifact": 16975390349,
+    "sha256": "4ffe6820886922a81c0cdd9336f9f920ae1240c168fc4ab0acd1c117255d6e8f",
+    "status": "FAIL_LIGHTHOUSE_IMPORT_ONLY",
+    "defaultPNG": 16,
+    "candidatePNG": 16,
+    "h1MatchesEach": 48,
+    "defaultMAE": 0.12526204442820832,
+    "candidateMAE": 0.12000284883896437,
+    "performanceTrials": 24,
+    "accessibilityProfiles": 32,
+    "securityResponses": 36,
+    "memoryTrials": 6,
+    "originalRequests": 0,
+    "blockedExternal": 0
+  },
+  "lighthouse": {
+    "status": "PENDING_TARGETED_RETEST",
+    "reason": "ERR_MODULE_NOT_FOUND incorrect module-relative path, no Lighthouse results from first run"
+  }
 }
