@@ -1,0 +1,53 @@
+name: V6 local cross-viewport geometry acceptance
+on:
+  push:
+    branches: [recovery/production-audit]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  matrix:
+    if: contains(github.event.head_commit.message, '[v6-run]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          name: v41-final-evidence
+          run-id: 49721648963
+          github-token: ${{ github.token }}
+          path: historical/v41
+      - run: npm ci --no-audit --no-fund
+        working-directory: apps/next
+      - run: npm test
+        working-directory: apps/next
+      - run: npm run build
+        working-directory: apps/next
+      - run: npx playwright install --with-deps chromium
+        working-directory: apps/next
+      - run: npm run test:browser
+        working-directory: apps/next
+      - name: Measure local matrix and replay protected images
+        working-directory: apps/next
+        run: |
+          npm run start -- --hostname 127.0.0.1 --port 4173 >/tmp/v6-next.log 2>&1 &
+          trap 'kill $! 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do if curl -fsS http://127.0.0.1:4173/ >/dev/null; then break; fi; sleep 1; done
+          node scripts/v6-responsive.mjs
+          node scripts/v5-replay.mjs
+      - run: node scripts/v6-accept.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v6-responsive-evidence
+          path: |
+            audit-output/v6/
+            audit-output/v5/
+            apps/next/test-results/

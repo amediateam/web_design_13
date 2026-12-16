@@ -1,0 +1,34 @@
+{
+  "source": "local CSS baseline V5.1; original breakpoints not established",
+  "breakpoints": [
+    {
+      "max": 360,
+      "scope": "solution intrinsic containment"
+    },
+    {
+      "max": 520,
+      "scope": "one card column, vertical footer, mobile hero"
+    },
+    {
+      "max": 850,
+      "scope": "menu, one split column, two card columns"
+    },
+    {
+      "min": 851,
+      "scope": "desktop nav, two split columns, three card columns"
+    }
+  ],
+  "protectedEndpoints": [
+    {
+      "width": 390,
+      "height": 844,
+      "dpr": 1
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "dpr": 1
+    }
+  ],
+  "originalResponsiveParity": "HOLD"
+}

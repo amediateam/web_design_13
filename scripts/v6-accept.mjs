@@ -1,0 +1,2 @@
+import {readFile} from 'node:fs/promises';import assert from 'node:assert/strict';
+const s=JSON.parse(await readFile('audit-output/v6/summary.json'));assert.equal(s.geometryRecords,168);assert.equal(s.screens,56);assert.equal(s.originalRequests,0);assert.deepEqual(s.errors,[]);assert.deepEqual(s.geometryFailures,[]);assert.deepEqual(s.interactionFailures,[]);console.log('V6 expanded responsive gates PASS');

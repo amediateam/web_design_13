@@ -1,0 +1,13 @@
+{
+  "baseline": "17b35f98b0431a39f61b81fd49ee684bb4991ee5",
+  "historicalTests": 130,
+  "protectedPng": 16,
+  "h1Matches": 48,
+  "mae": 0.12526204442820832,
+  "originalRequests": 0,
+  "matrix": "PENDING_CI",
+  "originalResponsiveParity": "HOLD",
+  "deviceCertification": "HOLD",
+  "deployment": "NOT_RUN",
+  "v7": "NOT_STARTED"
+}
