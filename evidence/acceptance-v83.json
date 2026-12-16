@@ -1,0 +1,31 @@
+{
+  "baseline": "e4e3870c4df09643da1d143664cb5bf39ea110b6",
+  "status": "PENDING_CI",
+  "protected": {
+    "tests": 151,
+    "png": 32,
+    "h1": 96,
+    "geometry": 1680,
+    "adaptive": 45,
+    "profiles": 12,
+    "cpuSamples": 14833,
+    "heapSnapshots": 24,
+    "graphNodes": 1703338,
+    "graphEdges": 7589688,
+    "rootPaths": 1200,
+    "measuredCycles": 1080,
+    "defaultMAE": 0.12526204442820832,
+    "candidateMAE": 0.12000284883896437
+  },
+  "sourceArtifacts": [
+    16977390472,
+    16975289697,
+    16977340172,
+    16976303352,
+    16976467771
+  ],
+  "lockChange": "NOT_AUTHORIZED",
+  "originalRequests": 0,
+  "deployment": "NOT_RUN",
+  "v9": "NOT_STARTED"
+}

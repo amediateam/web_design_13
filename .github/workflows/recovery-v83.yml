@@ -1,0 +1,72 @@
+name: V8.3 time matched plateau and framework inventory
+on:
+  push:
+    branches: [recovery/production-audit]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  plateau:
+    if: contains(github.event.head_commit.message, '[v83-run]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        trial: [1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund && npm run build
+        working-directory: apps/next
+      - run: npx playwright install --with-deps chromium
+        working-directory: apps/next
+      - name: Run time matched direct CDP and idle pair
+        working-directory: apps/next
+        env:
+          TRIAL: ${{ matrix.trial }}
+        run: |
+          npm run start -- --hostname 127.0.0.1 --port 4173 >/tmp/v83.log 2>&1 &
+          trap 'kill $! 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do if curl -fsS http://127.0.0.1:4173/ >/dev/null; then break; fi; sleep 1; done
+          node scripts/v83-plateau.mjs
+      - name: Analyze fresh strong edge dominators
+        run: python scripts/v83-dominators.py audit-output/v83-memory/dominators.json audit-output/v83-memory/*.heapsnapshot
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v83-plateau-${{ matrix.trial }}
+          path: audit-output/v83-memory/
+  architecture:
+    if: contains(github.event.head_commit.message, '[v83-run]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund && npm run build
+        working-directory: apps/next
+      - run: node ../../scripts/v83-architecture.mjs
+        working-directory: apps/next
+      - uses: actions/download-artifact@v4
+        with:
+          name: v82-heap-evidence
+          run-id: 49751447038
+          github-token: ${{ github.token }}
+          path: historical/v82-heap
+      - uses: actions/download-artifact@v4
+        with:
+          name: v82-input-control-evidence
+          run-id: 49752159846
+          github-token: ${{ github.token }}
+          path: historical/v82-input
+      - run: python scripts/v83-dominators.py audit-output/v83-architecture/archived-dominators.json historical/v82-heap/*.heapsnapshot historical/v82-input/*.heapsnapshot
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v83-architecture-evidence
+          path: audit-output/v83-architecture/
