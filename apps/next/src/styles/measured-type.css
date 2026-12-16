@@ -1,0 +1,7 @@
+/* Independent fallback typeface. Two sampled viewport targets, interpolation is a local choice. */
+main h1{font-weight:600;letter-spacing:-.04em}
+[data-section=home-hero] h1{font-size:clamp(48px,5vw,72px);line-height:.95;max-width:768px}
+[data-section=solution-hero] h1{font-size:clamp(41.6px,4.45vw,64px);line-height:1}
+[data-section=pricing-plans] h1{font-size:clamp(36px,3.89vw,56px);line-height:.95;letter-spacing:-.035em}
+main .section h2{font-size:clamp(30px,2.78vw,40px);font-weight:600;line-height:1.2}
+[data-section=pricing-plans] .card h2{font-size:18px;line-height:1.5}

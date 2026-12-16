@@ -5,3 +5,5 @@ Bounded original measurements at 1440x900 and 390x844, same viewport local PNG a
 Acceptance pending CI; no HOLD closed without results.
 
 Initial V4 CI 49718430472: 11 unit tests passed; prerender failed on /airtable because SolutionWorkflow did not receive route. Explicit prop forwarding fixed; retest required. No visual measurements were produced by the failed run.
+
+Measured run 49718528343 succeeded; artifact 16961194744: 32 profiles, 16 viewport pairs, 32 PNG, 1684 style samples, mean normalized RGB MAE 0.1314688299487617. No original exact visual match. Root custom property enumeration empty even for local known tokens, so extraction incomplete. Verified named annual/monthly display facts now integrated; exact sampled heading size/weight/leading targets are implemented with independent system font, not copied font. Calibration compares archived original PNGs without new original requests. New calibration CI pending.

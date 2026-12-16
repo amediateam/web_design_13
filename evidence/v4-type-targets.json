@@ -1,0 +1,38 @@
+{
+  "sourceArtifact": 16961194744,
+  "scope": "measured endpoint values; independent font and intermediate viewport interpolation",
+  "targets": [
+    {
+      "scope": "home H1",
+      "desktop": 72,
+      "mobile": 48,
+      "weight": 600,
+      "lineHeight": 0.95,
+      "maxWidth": 768
+    },
+    {
+      "scope": "solution H1",
+      "desktop": 64,
+      "mobile": 41.6,
+      "weight": 600,
+      "lineHeight": 1
+    },
+    {
+      "scope": "pricing H1",
+      "desktop": 56,
+      "mobile": 36,
+      "weight": 600,
+      "lineHeight": 0.95
+    },
+    {
+      "scope": "general H2",
+      "desktop": 40,
+      "mobile": 30,
+      "weight": 600,
+      "lineHeight": 1.2
+    }
+  ],
+  "fontIdentity": "HOLD",
+  "customPropertyEnumeration": "INCOMPLETE",
+  "visualParity": "HOLD"
+}
