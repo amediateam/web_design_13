@@ -1,0 +1,1136 @@
+[
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "tab-1",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 0
+    },
+    "after": {
+      "tabs": [
+        "false",
+        "true",
+        "false"
+      ],
+      "prices": [
+        "$760",
+        "$760"
+      ],
+      "scrollY": 989
+    }
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "tab-2",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "false",
+        "true",
+        "false"
+      ],
+      "prices": [
+        "$760",
+        "$760"
+      ],
+      "scrollY": 989
+    },
+    "after": {
+      "tabs": [
+        "false",
+        "false",
+        "true"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 989
+    }
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "tab-key-home",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "false",
+        "false",
+        "true"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 989
+    },
+    "after": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 989
+    }
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "nav-hover",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 989
+    },
+    "after": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 0
+    }
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "nav-focus",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 0
+    },
+    "after": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 0
+    }
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "scroll-mid",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 0
+    },
+    "after": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 2258
+    }
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "scroll-top",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 2258
+    },
+    "after": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 0
+    }
+  },
+  {
+    "side": "local",
+    "path": "/pricing",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "billing-Yearly",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [],
+      "prices": [
+        "$79/mo",
+        "$179/mo",
+        "$349/mo"
+      ],
+      "scrollY": 0
+    },
+    "after": {
+      "tabs": [],
+      "prices": [
+        "$59/mo",
+        "$149/mo",
+        "$290/mo"
+      ],
+      "scrollY": 0
+    }
+  },
+  {
+    "side": "local",
+    "path": "/pricing",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "billing-Monthly",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [],
+      "prices": [
+        "$59/mo",
+        "$149/mo",
+        "$290/mo"
+      ],
+      "scrollY": 0
+    },
+    "after": {
+      "tabs": [],
+      "prices": [
+        "$79/mo",
+        "$179/mo",
+        "$349/mo"
+      ],
+      "scrollY": 0
+    }
+  },
+  {
+    "side": "local",
+    "path": "/customer-portals",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "faq-open",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [],
+      "prices": [],
+      "scrollY": 0
+    },
+    "after": {
+      "tabs": [],
+      "prices": [],
+      "scrollY": 1551
+    }
+  },
+  {
+    "side": "local",
+    "path": "/customer-portals",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "faq-close",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [],
+      "prices": [],
+      "scrollY": 1551
+    },
+    "after": {
+      "tabs": [],
+      "prices": [],
+      "scrollY": 1551
+    }
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "mobile",
+    "motion": "no-preference",
+    "action": "tab-1",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 0
+    },
+    "after": {
+      "tabs": [
+        "false",
+        "true",
+        "false"
+      ],
+      "prices": [
+        "$760",
+        "$760"
+      ],
+      "scrollY": 1460
+    }
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "mobile",
+    "motion": "no-preference",
+    "action": "tab-2",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "false",
+        "true",
+        "false"
+      ],
+      "prices": [
+        "$760",
+        "$760"
+      ],
+      "scrollY": 1460
+    },
+    "after": {
+      "tabs": [
+        "false",
+        "false",
+        "true"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 1460
+    }
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "mobile",
+    "motion": "no-preference",
+    "action": "tab-key-home",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "false",
+        "false",
+        "true"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 1460
+    },
+    "after": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 1460
+    }
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "mobile",
+    "motion": "no-preference",
+    "action": "menu-open",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 1460
+    },
+    "after": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 0
+    }
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "mobile",
+    "motion": "no-preference",
+    "action": "menu-close",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 0
+    },
+    "after": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 0
+    }
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "mobile",
+    "motion": "no-preference",
+    "action": "scroll-mid",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 0
+    },
+    "after": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 3264
+    }
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "mobile",
+    "motion": "no-preference",
+    "action": "scroll-top",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 3264
+    },
+    "after": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 0
+    }
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "reduce",
+    "action": "tab-1",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 0
+    },
+    "after": {
+      "tabs": [
+        "false",
+        "true",
+        "false"
+      ],
+      "prices": [
+        "$760",
+        "$760"
+      ],
+      "scrollY": 989
+    }
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "reduce",
+    "action": "tab-2",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "false",
+        "true",
+        "false"
+      ],
+      "prices": [
+        "$760",
+        "$760"
+      ],
+      "scrollY": 989
+    },
+    "after": {
+      "tabs": [
+        "false",
+        "false",
+        "true"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 989
+    }
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "reduce",
+    "action": "tab-key-home",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "false",
+        "false",
+        "true"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 989
+    },
+    "after": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 989
+    }
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "reduce",
+    "action": "nav-hover",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 989
+    },
+    "after": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 0
+    }
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "reduce",
+    "action": "nav-focus",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 0
+    },
+    "after": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 0
+    }
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "reduce",
+    "action": "scroll-mid",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 0
+    },
+    "after": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 2258
+    }
+  },
+  {
+    "side": "local",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "reduce",
+    "action": "scroll-top",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 2258
+    },
+    "after": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [
+        "$760"
+      ],
+      "scrollY": 0
+    }
+  },
+  {
+    "side": "original",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "tab-1",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [],
+      "scrollY": 0
+    },
+    "after": {
+      "tabs": [
+        "false",
+        "true",
+        "false"
+      ],
+      "prices": [],
+      "scrollY": 1313
+    }
+  },
+  {
+    "side": "original",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "tab-2",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "false",
+        "true",
+        "false"
+      ],
+      "prices": [],
+      "scrollY": 1313
+    },
+    "after": {
+      "tabs": [
+        "false",
+        "false",
+        "true"
+      ],
+      "prices": [],
+      "scrollY": 1313
+    }
+  },
+  {
+    "side": "original",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "tab-key-home",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "false",
+        "false",
+        "true"
+      ],
+      "prices": [],
+      "scrollY": 1313
+    },
+    "after": {
+      "tabs": [
+        "false",
+        "false",
+        "true"
+      ],
+      "prices": [],
+      "scrollY": 0
+    }
+  },
+  {
+    "side": "original",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "nav-hover",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "false",
+        "false",
+        "true"
+      ],
+      "prices": [],
+      "scrollY": 0
+    },
+    "after": {
+      "tabs": [
+        "false",
+        "false",
+        "true"
+      ],
+      "prices": [],
+      "scrollY": 0
+    }
+  },
+  {
+    "side": "original",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "nav-focus",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "false",
+        "false",
+        "true"
+      ],
+      "prices": [],
+      "scrollY": 0
+    },
+    "after": {
+      "tabs": [
+        "false",
+        "false",
+        "true"
+      ],
+      "prices": [],
+      "scrollY": 0
+    }
+  },
+  {
+    "side": "original",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "scroll-mid",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "false",
+        "false",
+        "true"
+      ],
+      "prices": [],
+      "scrollY": 0
+    },
+    "after": {
+      "tabs": [
+        "false",
+        "false",
+        "true"
+      ],
+      "prices": [],
+      "scrollY": 2911
+    }
+  },
+  {
+    "side": "original",
+    "path": "/",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "scroll-top",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "false",
+        "false",
+        "true"
+      ],
+      "prices": [],
+      "scrollY": 2941
+    },
+    "after": {
+      "tabs": [
+        "false",
+        "false",
+        "true"
+      ],
+      "prices": [],
+      "scrollY": 0
+    }
+  },
+  {
+    "side": "original",
+    "path": "/pricing",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "billing-Yearly",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [],
+      "prices": [
+        "$79",
+        "$179",
+        "$349"
+      ],
+      "scrollY": 0
+    },
+    "after": {
+      "tabs": [],
+      "prices": [
+        "$59",
+        "$149",
+        "$290"
+      ],
+      "scrollY": 0
+    }
+  },
+  {
+    "side": "original",
+    "path": "/pricing",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "billing-Monthly",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [],
+      "prices": [
+        "$59",
+        "$149",
+        "$290"
+      ],
+      "scrollY": 0
+    },
+    "after": {
+      "tabs": [],
+      "prices": [
+        "$79",
+        "$179",
+        "$349"
+      ],
+      "scrollY": 0
+    }
+  },
+  {
+    "side": "original",
+    "path": "/customer-portals",
+    "viewport": "desktop",
+    "motion": "no-preference",
+    "action": "faq",
+    "status": "HOLD_NATIVE_CONTROL_NOT_FOUND",
+    "before": null,
+    "after": null
+  },
+  {
+    "side": "original",
+    "path": "/",
+    "viewport": "mobile",
+    "motion": "no-preference",
+    "action": "tab-1",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "true",
+        "false",
+        "false"
+      ],
+      "prices": [],
+      "scrollY": 0
+    },
+    "after": {
+      "tabs": [
+        "false",
+        "true",
+        "false"
+      ],
+      "prices": [],
+      "scrollY": 1810
+    }
+  },
+  {
+    "side": "original",
+    "path": "/",
+    "viewport": "mobile",
+    "motion": "no-preference",
+    "action": "tab-2",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "false",
+        "true",
+        "false"
+      ],
+      "prices": [],
+      "scrollY": 1810
+    },
+    "after": {
+      "tabs": [
+        "false",
+        "false",
+        "true"
+      ],
+      "prices": [],
+      "scrollY": 1810
+    }
+  },
+  {
+    "side": "original",
+    "path": "/",
+    "viewport": "mobile",
+    "motion": "no-preference",
+    "action": "tab-key-home",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "false",
+        "false",
+        "true"
+      ],
+      "prices": [],
+      "scrollY": 1810
+    },
+    "after": {
+      "tabs": [
+        "false",
+        "false",
+        "true"
+      ],
+      "prices": [],
+      "scrollY": 0
+    }
+  },
+  {
+    "side": "original",
+    "path": "/",
+    "viewport": "mobile",
+    "motion": "no-preference",
+    "action": "menu-open",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "false",
+        "false",
+        "true"
+      ],
+      "prices": [],
+      "scrollY": 0
+    },
+    "after": {
+      "tabs": [
+        "false",
+        "false",
+        "true"
+      ],
+      "prices": [],
+      "scrollY": 0
+    }
+  },
+  {
+    "side": "original",
+    "path": "/",
+    "viewport": "mobile",
+    "motion": "no-preference",
+    "action": "menu-close",
+    "status": "HOLD",
+    "before": null,
+    "after": null
+  },
+  {
+    "side": "original",
+    "path": "/",
+    "viewport": "mobile",
+    "motion": "no-preference",
+    "action": "scroll-mid",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "false",
+        "false",
+        "true"
+      ],
+      "prices": [],
+      "scrollY": 0
+    },
+    "after": {
+      "tabs": [
+        "false",
+        "false",
+        "true"
+      ],
+      "prices": [],
+      "scrollY": 4743
+    }
+  },
+  {
+    "side": "original",
+    "path": "/",
+    "viewport": "mobile",
+    "motion": "no-preference",
+    "action": "scroll-top",
+    "status": "OBSERVED_SAMPLED",
+    "before": {
+      "tabs": [
+        "false",
+        "false",
+        "true"
+      ],
+      "prices": [],
+      "scrollY": 4743
+    },
+    "after": {
+      "tabs": [
+        "false",
+        "false",
+        "true"
+      ],
+      "prices": [],
+      "scrollY": 0
+    }
+  }
+]

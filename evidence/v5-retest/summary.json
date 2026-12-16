@@ -1,0 +1,10 @@
+{
+  "contexts": 10,
+  "http200": 10,
+  "motionRecords": 265,
+  "timelines": 42,
+  "frames": 240,
+  "originalRequests": 160,
+  "stop": "REQUEST_BUDGET",
+  "originalParity": "HOLD"
+}
