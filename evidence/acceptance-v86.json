@@ -1,7 +1,7 @@
 {
   "baseline": "8d1a6e840cadd22694c2a7be1be658fee5f8f8d4",
   "protectedHead": "a16889de8fabcd1d1c770c2bc953f3f4b8da4e87",
-  "status": "PENDING_CI",
+  "status": "PASS_SCOPED_COUNTERBALANCED_VARIANCE_AND_TRACE_MEASUREMENT__STRICT_NONREGRESSION_HOLD__NOT_PROMOTED",
   "historical": {
     "tests": 302,
     "png": 288,
@@ -27,11 +27,64 @@
       "cpu4-network"
     ],
     "marginMs": 0,
-    "predeclared": "all primary paired medians and conservative median interval upper bounds <=0; no waiver"
+    "predeclared": "all primary paired medians and conservative median interval upper bounds <=0; no waiver",
+    "run": 49763717554,
+    "artifact": 16983420324,
+    "artifactSHA256": "52c91d58f8f32921b112ef29e07582b72b75251cb3380088ef41fec5415d4d21",
+    "pairs": 30,
+    "sessions": 60,
+    "rawTraces": 60,
+    "traceEvents": 1433182,
+    "rafSamples": 7575,
+    "lcpCandidateMatches": 60,
+    "lcpEqualsFcp": 60,
+    "traceCandidateWithin4ms": 60,
+    "runTaskOverlap": 56,
+    "settledActions": 60,
+    "primaryGatesPassed": 1,
+    "primaryGatesTotal": 6,
+    "independentChecks": 15,
+    "registry": "evidence/v86-variance-summary.json"
   },
-  "mainPromotion": "NOT_RUN",
+  "mainPromotion": "HOLD_NOT_PROMOTED_CONDITIONAL_ACCEPTANCE_NOT_MET",
   "viteAdvisories": "HOLD",
   "originalRequests": 0,
   "deployment": "NOT_RUN",
-  "v9": "NOT_STARTED"
+  "v9": "NOT_STARTED",
+  "cumulative": {
+    "lighthouse": 68,
+    "rawTraces": 100,
+    "traceEvents": 1696950,
+    "exactHistoricalLcpMatches": 20,
+    "newCandidateWithin4ms": 60
+  },
+  "preservation": {
+    "baselineFiles": 320,
+    "identical": 320,
+    "modified": 0,
+    "appChanges": 0,
+    "dependencyChanges": 0,
+    "candidateLockBlob": "ab0b4f11d85b21a581f9f80fff2b893a445f480d",
+    "historicalVisualAndFunctional": "PRESERVED_NOT_RERUN"
+  },
+  "gates": {
+    "historicalEvidence": "PASS_SHA256_40_TRACES",
+    "secureProvision": "PASS_PINNED_4_EXECUTABLE_HASHES",
+    "actualMeasurements": "PASS_60",
+    "counterbalance": "PASS_30_PAIRS",
+    "statistics": "PASS_INDEPENDENT_15_METRIC_CHECKS",
+    "lcpCandidates": "PASS_60",
+    "frameTrace": "PASS_60_WITHIN_4MS",
+    "taskOverlap": "PASS_56",
+    "settledReadiness": "PASS_60",
+    "performanceNonregression": "HOLD_1_OF_6_STRICT_PRIMARY_GATES",
+    "historicalLighthouse": "HOLD",
+    "playwrightAdvisory": "FIXED_ISOLATED_MAIN_HOLD",
+    "viteAdvisories": "HOLD_EXISTING_THREE_HIGH_ENTRIES",
+    "mainPromotion": "NOT_RUN",
+    "originalParity": "HOLD",
+    "memoryLeak": "HOLD",
+    "deployment": "NOT_RUN",
+    "v9": "NOT_STARTED"
+  }
 }

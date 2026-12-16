@@ -1,0 +1,506 @@
+{
+  "run": 49763717554,
+  "artifact": 16983420324,
+  "sha256": "52c91d58f8f32921b112ef29e07582b72b75251cb3380088ef41fec5415d4d21",
+  "registrySHA256": "fe9dadb11d5c7497c3b1cb182b545fb28b8fa3b92f827b2ec68081500a3f7f68",
+  "statisticsSHA256": "5d0486b6af3b819db42b883698087acf78cdd5ed95ccc17392efd5affec08621",
+  "executableHashesSHA256": "f85a7d4c0482ba0d8e11efcff3078447b48559a7b7e81cae19167df5107f3c5c",
+  "scope": "One runner, one route, 10 fresh independent pairs per condition, 5 HS/5 SH, rotated condition order, real CDP throttling, not Lighthouse simulation. Network interception retained for local-only security; load timing confirms constrained delivery, but responseStart stays near local values; no assertion that every request experienced configured 150ms latency. Trace instrumentation and rAF callbacks can perturb timings. Observed long-task excess is not Lighthouse TBT.",
+  "groups": [
+    {
+      "condition": {
+        "id": "cpu1-local",
+        "cpu": 1,
+        "latency": 0,
+        "download": -1,
+        "upload": -1
+      },
+      "lcp": {
+        "historical": [
+          96,
+          68,
+          72,
+          76,
+          48,
+          76,
+          104,
+          64,
+          68,
+          72
+        ],
+        "supported": [
+          76,
+          76,
+          84,
+          68,
+          76,
+          72,
+          72,
+          76,
+          76,
+          68
+        ],
+        "medians": [
+          72,
+          76
+        ],
+        "paired": [
+          -20,
+          8,
+          12,
+          -8,
+          28,
+          -4,
+          -32,
+          12,
+          8,
+          -4
+        ],
+        "pairedMedian": 2,
+        "mean": 0,
+        "medianCI97_85": [
+          -20,
+          12
+        ],
+        "bootstrapMeanCI95": [
+          -10.4,
+          10
+        ],
+        "signFlipP": 1,
+        "orderMeanHS": -0.8,
+        "orderMeanSH": 0.8
+      },
+      "excessLongTaskMs": {
+        "medians": [
+          0,
+          0
+        ],
+        "paired": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pairedMedian": 0,
+        "medianCI97_85": [
+          0,
+          0
+        ],
+        "bootstrapMeanCI95": [
+          0,
+          0
+        ],
+        "signFlipP": 1,
+        "strictPass": true
+      },
+      "frame": {
+        "medianObservedRafGapMs": [
+          16.7,
+          16.7
+        ],
+        "maxObservedRafGapMs": [
+          49.9,
+          33.4
+        ],
+        "medianLcpAfterLastRafMs": [
+          5.85,
+          7
+        ],
+        "headingDomToLcpMedianMs": [
+          52.75,
+          55.65
+        ],
+        "preLcpRunTaskCountOver50ms": [
+          1,
+          0
+        ],
+        "preLcpMaxTaskMedianMs": [
+          28.293,
+          30.5765
+        ],
+        "preLcpTaskUnionMedianMs": [
+          52.336,
+          52.409
+        ],
+        "preLcpExcessMedianMs": [
+          0,
+          0
+        ],
+        "candidateOffsetRangeMs": [
+          [
+            -3.075,
+            -0.78
+          ],
+          [
+            -3.731,
+            -0.264
+          ]
+        ],
+        "observedLongTasks": [
+          1,
+          0
+        ],
+        "actionMedianMs": [
+          27.4,
+          26.1
+        ],
+        "loadMedianMs": [
+          101.5,
+          103.3
+        ],
+        "responseStartMedianMs": [
+          6.35,
+          6.1
+        ]
+      }
+    },
+    {
+      "condition": {
+        "id": "cpu4-local",
+        "cpu": 4,
+        "latency": 0,
+        "download": -1,
+        "upload": -1
+      },
+      "lcp": {
+        "historical": [
+          140,
+          132,
+          120,
+          124,
+          128,
+          124,
+          128,
+          132,
+          144,
+          124
+        ],
+        "supported": [
+          140,
+          140,
+          120,
+          128,
+          112,
+          148,
+          136,
+          124,
+          156,
+          124
+        ],
+        "medians": [
+          128,
+          132
+        ],
+        "paired": [
+          0,
+          8,
+          0,
+          4,
+          -16,
+          24,
+          8,
+          -8,
+          12,
+          0
+        ],
+        "pairedMedian": 2,
+        "mean": 3.2,
+        "medianCI97_85": [
+          -8,
+          12
+        ],
+        "bootstrapMeanCI95": [
+          -3.2,
+          9.6
+        ],
+        "signFlipP": 0.453125,
+        "orderMeanHS": 0.8,
+        "orderMeanSH": 5.6
+      },
+      "excessLongTaskMs": {
+        "medians": [
+          77,
+          76
+        ],
+        "paired": [
+          -4,
+          -19,
+          -1,
+          -15,
+          2,
+          12,
+          4,
+          -20,
+          8,
+          10
+        ],
+        "pairedMedian": 0.5,
+        "medianCI97_85": [
+          -19,
+          10
+        ],
+        "bootstrapMeanCI95": [
+          -9.6,
+          4.4
+        ],
+        "signFlipP": 0.56640625,
+        "strictPass": false
+      },
+      "frame": {
+        "medianObservedRafGapMs": [
+          49.9,
+          41.7
+        ],
+        "maxObservedRafGapMs": [
+          66.7,
+          83.3
+        ],
+        "medianLcpAfterLastRafMs": [
+          21.05,
+          16.1
+        ],
+        "headingDomToLcpMedianMs": [
+          77.15,
+          82.2
+        ],
+        "preLcpRunTaskCountOver50ms": [
+          7,
+          8
+        ],
+        "preLcpMaxTaskMedianMs": [
+          53.4065,
+          55.2515
+        ],
+        "preLcpTaskUnionMedianMs": [
+          114.4635,
+          115.7275
+        ],
+        "preLcpExcessMedianMs": [
+          3.4065,
+          5.2515
+        ],
+        "candidateOffsetRangeMs": [
+          [
+            -3.764,
+            -0.065
+          ],
+          [
+            -3.909,
+            -0.089
+          ]
+        ],
+        "observedLongTasks": [
+          16,
+          18
+        ],
+        "actionMedianMs": [
+          84.7,
+          85.8
+        ],
+        "loadMedianMs": [
+          277.3,
+          279.15
+        ],
+        "responseStartMedianMs": [
+          7,
+          6.75
+        ]
+      }
+    },
+    {
+      "condition": {
+        "id": "cpu4-network",
+        "cpu": 4,
+        "latency": 150,
+        "download": 204800,
+        "upload": 93750
+      },
+      "lcp": {
+        "historical": [
+          420,
+          432,
+          428,
+          420,
+          444,
+          448,
+          416,
+          412,
+          416,
+          424
+        ],
+        "supported": [
+          444,
+          480,
+          424,
+          444,
+          416,
+          404,
+          444,
+          412,
+          420,
+          444
+        ],
+        "medians": [
+          422,
+          434
+        ],
+        "paired": [
+          24,
+          48,
+          -4,
+          24,
+          -28,
+          -44,
+          28,
+          0,
+          4,
+          20
+        ],
+        "pairedMedian": 12,
+        "mean": 7.2,
+        "medianCI97_85": [
+          -28,
+          28
+        ],
+        "bootstrapMeanCI95": [
+          -9.6,
+          22.8
+        ],
+        "signFlipP": 0.47265625,
+        "orderMeanHS": 4.8,
+        "orderMeanSH": 9.6
+      },
+      "excessLongTaskMs": {
+        "medians": [
+          67,
+          66.5
+        ],
+        "paired": [
+          -2,
+          16,
+          -2,
+          -3,
+          -1,
+          -1,
+          3,
+          4,
+          1,
+          -1
+        ],
+        "pairedMedian": -1,
+        "medianCI97_85": [
+          -2,
+          4
+        ],
+        "bootstrapMeanCI95": [
+          -1.2,
+          5.1
+        ],
+        "signFlipP": 0.662109375,
+        "strictPass": false
+      },
+      "frame": {
+        "medianObservedRafGapMs": [
+          16.7,
+          16.7
+        ],
+        "maxObservedRafGapMs": [
+          50,
+          50
+        ],
+        "medianLcpAfterLastRafMs": [
+          9.9,
+          7.7
+        ],
+        "headingDomToLcpMedianMs": [
+          222.9,
+          229.65
+        ],
+        "preLcpRunTaskCountOver50ms": [
+          0,
+          2
+        ],
+        "preLcpMaxTaskMedianMs": [
+          36.8915,
+          36.9325
+        ],
+        "preLcpTaskUnionMedianMs": [
+          90.1895,
+          87.396
+        ],
+        "preLcpExcessMedianMs": [
+          0,
+          0
+        ],
+        "candidateOffsetRangeMs": [
+          [
+            -3.995,
+            -1.111
+          ],
+          [
+            -3.841,
+            -0.075
+          ]
+        ],
+        "observedLongTasks": [
+          10,
+          11
+        ],
+        "actionMedianMs": [
+          88.15,
+          86.35
+        ],
+        "loadMedianMs": [
+          1236.05,
+          1237.4
+        ],
+        "responseStartMedianMs": [
+          7.7,
+          7.15
+        ]
+      }
+    }
+  ],
+  "counts": {
+    "pairs": 30,
+    "sessions": 60,
+    "traceSHA256Matches": 60,
+    "traceEvents": 1433182,
+    "rafSamples": 7575,
+    "lcpElementMatches": 60,
+    "lcpEqualsFcp": 60,
+    "candidateWithin4ms": 60,
+    "longTaskWindows": 56,
+    "runTaskOverlap": 56,
+    "settledActionPass": 60,
+    "clsZero": 60,
+    "jsErrors": 0,
+    "blockedExternal": 0,
+    "originalRequests": 0,
+    "independentPairedMetricChecks": 15
+  },
+  "lcpCandidate": {
+    "tag": "H1",
+    "size": 42900,
+    "index": 1,
+    "onePerSession": true,
+    "scope": "Trace candidate time is within 4ms of observed rounded LCP, not exact timestamp equality."
+  },
+  "statistics": {
+    "marginMs": 0,
+    "conservativeMedianCoverage": 0.978515625,
+    "bootstrapReplicates": 20000,
+    "signFlipPermutations": 1024,
+    "strictPrimaryPassed": 1,
+    "strictPrimaryTotal": 6,
+    "strictAllPrimary": false,
+    "scope": "Intervals assume independent paired observations; tied and quantized values limit precision. Sign-flip p-values are descriptive tests of mean under exchangeability, not evidence of equivalence. No pooling or multiplicity-adjusted inference."
+  },
+  "conclusion": "V8.5 CPU4 actual LCP median increase +16ms not reproduced at same magnitude (+4ms in V8.6); primary paired median +2ms, CI [-8,12]. CPU4 network paired median +12ms, CI [-28,28]. All three LCP intervals include both signs. Cannot infer persistent regression or strict nonregression; original thresholds unchanged. Candidate LCP identity same; scheduling/renderer load and network delivery differ within conditions; no exclusive causal attribution. Promotion HOLD. Vite separate HOLD."
+}
