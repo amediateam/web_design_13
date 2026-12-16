@@ -1,0 +1,45 @@
+{
+  "run": 49756841234,
+  "regressionRun": 49757228011,
+  "closingRun": 49758603163,
+  "tls": "NODE_TLS_REJECT_UNAUTHORIZED=1; npm strict-ssl true; patched 1.55.1 installer; old core tarball verified against archived SHA512 before reading manifest; no old downloader execution in V8.4",
+  "historical": {
+    "version": "140.0.7339.16",
+    "revision": "1187",
+    "sha256": {
+      "chrome": "2fa605e3639b8cfbe8037d0b8e0324dbf7f9e6ad7beb345374ecd26764e2d92b",
+      "headless": "a6bd350a143a92159c12291f336d2f3cc65ea501e521070d9ebb596c8c90a2a7"
+    },
+    "fullFileRegistries": [
+      16979651529,
+      16979876170,
+      16979940986,
+      16979706482
+    ],
+    "fileRecordsEach": 485,
+    "allRecordsExact": true,
+    "scope": "Historical manifest in isolated patched installation; not supported pairing, not historical binary attestation."
+  },
+  "supported": {
+    "version": "140.0.7339.186",
+    "revision": "1193",
+    "sha256": {
+      "chrome": "5386de944dc312f838d69a974253d23bdb029acc072e28e6b11aa478c8b504d5",
+      "headless": "003728e0b77eb9d52e4d258594bd55ce22ecd245eb6d3b6858fbd844c901ad7d"
+    },
+    "fullFileRegistries": [
+      16979261859,
+      16979696736,
+      16980200001,
+      16979611271,
+      16979473480
+    ],
+    "fileRecordsEach": 485,
+    "allRecordsExact": true
+  },
+  "ffmpegSHA256": "460d44f3416005662f528d4b92e7b94ace924e8a0288106d3803b73c56eaadc8",
+  "closingExecutableChecks": "4/4 each job; two jobs",
+  "officialDigestAvailable": false,
+  "historicalOriginalExecutableSHA": "NOT_RECORDED",
+  "scope": "Current repeated TLS installations and subsequent pin verification; no vendor signed digest claim. Historical archive screenshots preserved; no use of original site."
+}

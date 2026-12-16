@@ -1,0 +1,19 @@
+{
+  "run": 49758603163,
+  "artifact": 16979729381,
+  "sha256": "66eb0a11afb56c4978744d22c2e6fb1e49aa3060c67e02e8ca26655d3b5af88c",
+  "perConfiguration": {
+    "segmentRecovery": 3,
+    "globalRecovery": 3,
+    "earlyInteraction": 6,
+    "documentHeaders": 19,
+    "staticHeaders": 10,
+    "blockedExternal": 0
+  },
+  "total": {
+    "faultRecovery": 12,
+    "earlyInteraction": 12,
+    "headers": 58
+  },
+  "scope": "Local isolated fixtures only, no app modification."
+}

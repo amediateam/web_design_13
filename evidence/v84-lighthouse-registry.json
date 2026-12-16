@@ -1,0 +1,158 @@
+{
+  "run": 49757228011,
+  "closingRun": 49758603163,
+  "version": "12.6.0",
+  "reports": 48,
+  "independentlyCrossChecked": 48,
+  "scope": "Mobile simulated Lighthouse, fresh full Chromium process per run. First 24 separate runner samples; second 24 interleaved on one runner. Three trials per route/browser per series. No field CWV or isolated browser causal guarantee.",
+  "artifacts": [
+    {
+      "id": 16979940986,
+      "sha256": "4e89736e34b5226cbb308144ccc7b10544c1fdac3e0adfc31606a390d494cfd1",
+      "summarySHA256": "1954d2c18b15560a12469e877737ba9e290f0279edf5154e8d10ff2272d00d95"
+    },
+    {
+      "id": 16979611271,
+      "sha256": "df05b7664a9ea6a21e41ee34ba9c98f3811675a61452075a8130d39f9ce1ac71",
+      "summarySHA256": "9d2f48f3331b1bdc57696f0f5d8a1891480c0bf16a07e3475763dc2f151552ca"
+    },
+    {
+      "id": 16980506809,
+      "sha256": "ee2b9cb3b6c353549f93b1669a54e9277484cf496af53c1b1cb53c09ed4946fc",
+      "summarySHA256": "87d6648c861634e082bc688859702347bf55d962b07650d07e4be623ac2491e1"
+    }
+  ],
+  "separate": {
+    "routes": [
+      "/",
+      "/airtable",
+      "/lab/center-stack",
+      "/lab/center-stack/airtable"
+    ],
+    "historicalTBT": [
+      47,
+      47,
+      52,
+      50
+    ],
+    "supportedTBT": [
+      86,
+      87.99999999999977,
+      86,
+      87
+    ],
+    "historicalLCP": [
+      2063.2195,
+      2059.5205000000005,
+      2060.3221,
+      2056.8464
+    ],
+    "supportedLCP": [
+      2103.1823,
+      2111.5733,
+      2134.6303000000003,
+      2110.0524
+    ]
+  },
+  "paired": [
+    {
+      "path": "/",
+      "historical": {
+        "tbt": [
+          49,
+          49,
+          45
+        ],
+        "medianTBT": 49,
+        "medianLCP": 2055.5708,
+        "performance": 0.99
+      },
+      "supported": {
+        "tbt": [
+          50,
+          45,
+          49
+        ],
+        "medianTBT": 49,
+        "medianLCP": 2057.2472,
+        "performance": 0.99
+      },
+      "bytes": 167140
+    },
+    {
+      "path": "/airtable",
+      "historical": {
+        "tbt": [
+          51,
+          47,
+          50
+        ],
+        "medianTBT": 50,
+        "medianLCP": 2055.6351,
+        "performance": 0.99
+      },
+      "supported": {
+        "tbt": [
+          51,
+          48,
+          22.5
+        ],
+        "medianTBT": 48,
+        "medianLCP": 2056.5924,
+        "performance": 0.99
+      },
+      "bytes": 168353
+    },
+    {
+      "path": "/lab/center-stack",
+      "historical": {
+        "tbt": [
+          48,
+          24.5,
+          47
+        ],
+        "medianTBT": 47,
+        "medianLCP": 1656.4562,
+        "performance": 1
+      },
+      "supported": {
+        "tbt": [
+          49,
+          46.99999999999977,
+          43
+        ],
+        "medianTBT": 46.99999999999977,
+        "medianLCP": 2054.4462,
+        "performance": 0.99
+      },
+      "bytes": 166513
+    },
+    {
+      "path": "/lab/center-stack/airtable",
+      "historical": {
+        "tbt": [
+          51,
+          25,
+          23.5
+        ],
+        "medianTBT": 25,
+        "medianLCP": 1658.4562,
+        "performance": 1
+      },
+      "supported": {
+        "tbt": [
+          22,
+          45.99999999999977,
+          46
+        ],
+        "medianTBT": 45.99999999999977,
+        "medianLCP": 2051.987,
+        "performance": 0.99
+      },
+      "bytes": 165860
+    }
+  ],
+  "clsZero": 48,
+  "runtimeErrors": 0,
+  "conclusion": "HOLD: cross-runner TBT increase not consistently reproduced same-host; same-host canonical TBT 49→49 and 50→48; opt-in Home LCP +397.99ms, opt-in Airtable +393.5308ms and TBT +21ms. No blanket performance nonregression claim. Do not promote migration; user conditional approval not satisfied. No cherry-picking runs or threshold relaxation."
+}

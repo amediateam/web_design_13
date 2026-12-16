@@ -1,7 +1,7 @@
 {
   "baseline": "a16889de8fabcd1d1c770c2bc953f3f4b8da4e87",
   "branch": "recovery/v84-secure-playwright",
-  "status": "PASS_ISOLATED_FULL_VISUAL_FUNCTIONAL_SECURITY_SCOPE__PAIRED_PERFORMANCE_PENDING",
+  "status": "PASS_ISOLATED_SECURITY_FUNCTIONAL_VISUAL_AND_FAULT__PERFORMANCE_NONREGRESSION_HOLD__NOT_INTEGRATED",
   "authorization": "CONDITIONAL_AFTER_ACCEPTANCE",
   "candidateVersion": "1.55.1",
   "protected": {
@@ -18,7 +18,7 @@
   },
   "baselineLockSHA256": "6963a22d253d1cdc8149fbd8387f784ad373743571c393c3957240566a1a5cb7",
   "candidateLockSHA256": "b8fe9dfde3db14d7c8189bc00c236d80713ba7d9b8088a13a3b8c513d308edee",
-  "mainIntegration": "NOT_RUN",
+  "mainIntegration": "HOLD_NOT_PROMOTED_CONDITIONAL_ACCEPTANCE_NOT_MET",
   "originalRequests": 0,
   "deployment": "NOT_RUN",
   "v9": "NOT_STARTED",
@@ -52,7 +52,10 @@
       "defaultMAE": 0.12526204442820832,
       "candidateMAE": 0.12000284883896437
     },
-    "viteRun": 49756841234
+    "viteRun": 49756841234,
+    "independentPNGChecks": 288,
+    "independentMAEChecks": 64,
+    "maxMAERecomputeError": 2.7755575615628914e-17
   },
   "security": {
     "run": 49756841234,
@@ -93,6 +96,144 @@
       "/lab/center-stack",
       "/lab/center-stack/airtable"
     ],
-    "status": "HOLD_CROSS_RUNNER_TBT_REGRESSION"
+    "status": "HOLD_OPT_IN_LCP_AND_TBT",
+    "totalReports": 48,
+    "pairedRun": 49758603163,
+    "pairedArtifact": 16980506809,
+    "pairedSHA256": "ee2b9cb3b6c353549f93b1669a54e9277484cf496af53c1b1cb53c09ed4946fc",
+    "pairedMedianTBT": {
+      "historical": [
+        49,
+        50,
+        47,
+        25
+      ],
+      "supported": [
+        49,
+        48,
+        47,
+        46
+      ]
+    },
+    "pairedMedianLCP": {
+      "historical": [
+        2055.5708,
+        2055.6351,
+        1656.4562,
+        1658.4562
+      ],
+      "supported": [
+        2057.2472,
+        2056.5924,
+        2054.4462,
+        2051.987
+      ]
+    }
+  },
+  "integrity": {
+    "run": 49756841234,
+    "regressionRun": 49757228011,
+    "closingRun": 49758603163,
+    "tls": "NODE_TLS_REJECT_UNAUTHORIZED=1; npm strict-ssl true; patched 1.55.1 installer; old core tarball verified against archived SHA512 before reading manifest; no old downloader execution in V8.4",
+    "historical": {
+      "version": "140.0.7339.16",
+      "revision": "1187",
+      "sha256": {
+        "chrome": "2fa605e3639b8cfbe8037d0b8e0324dbf7f9e6ad7beb345374ecd26764e2d92b",
+        "headless": "a6bd350a143a92159c12291f336d2f3cc65ea501e521070d9ebb596c8c90a2a7"
+      },
+      "fullFileRegistries": [
+        16979651529,
+        16979876170,
+        16979940986,
+        16979706482
+      ],
+      "fileRecordsEach": 485,
+      "allRecordsExact": true,
+      "scope": "Historical manifest in isolated patched installation; not supported pairing, not historical binary attestation."
+    },
+    "supported": {
+      "version": "140.0.7339.186",
+      "revision": "1193",
+      "sha256": {
+        "chrome": "5386de944dc312f838d69a974253d23bdb029acc072e28e6b11aa478c8b504d5",
+        "headless": "003728e0b77eb9d52e4d258594bd55ce22ecd245eb6d3b6858fbd844c901ad7d"
+      },
+      "fullFileRegistries": [
+        16979261859,
+        16979696736,
+        16980200001,
+        16979611271,
+        16979473480
+      ],
+      "fileRecordsEach": 485,
+      "allRecordsExact": true
+    },
+    "ffmpegSHA256": "460d44f3416005662f528d4b92e7b94ace924e8a0288106d3803b73c56eaadc8",
+    "closingExecutableChecks": "4/4 each job; two jobs",
+    "officialDigestAvailable": false,
+    "historicalOriginalExecutableSHA": "NOT_RECORDED",
+    "scope": "Current repeated TLS installations and subsequent pin verification; no vendor signed digest claim. Historical archive screenshots preserved; no use of original site."
+  },
+  "fault": {
+    "run": 49758603163,
+    "artifact": 16979729381,
+    "sha256": "66eb0a11afb56c4978744d22c2e6fb1e49aa3060c67e02e8ca26655d3b5af88c",
+    "perConfiguration": {
+      "segmentRecovery": 3,
+      "globalRecovery": 3,
+      "earlyInteraction": 6,
+      "documentHeaders": 19,
+      "staticHeaders": 10,
+      "blockedExternal": 0
+    },
+    "total": {
+      "faultRecovery": 12,
+      "earlyInteraction": 12,
+      "headers": 58
+    },
+    "scope": "Local isolated fixtures only, no app modification."
+  },
+  "preservation": {
+    "baselineFiles": 300,
+    "unchanged": 296,
+    "changedOnly": [
+      "apps/next/package.json",
+      "apps/next/package-lock.json",
+      "apps/next/tests/v4.test.mjs",
+      "package.json"
+    ],
+    "historicalLockBlob": "a13d05c7f656fc1458455b1c9d71cccec21bddb6",
+    "candidateLockBlob": "ab0b4f11d85b21a581f9f80fff2b893a445f480d",
+    "originalAppSourceChanges": 0,
+    "viteSourceChanges": 0,
+    "heapEvidenceHistorical": 36,
+    "defaultMAE": 0.12526204442820832,
+    "candidateMAE": 0.12000284883896437
+  },
+  "mainHead": "a16889de8fabcd1d1c770c2bc953f3f4b8da4e87",
+  "gates": {
+    "nextAudit": "PASS_CANDIDATE_ZERO",
+    "playwrightAdvisory": "PASS_CANDIDATE_ONLY_MAIN_HOLD",
+    "viteOtherAdvisories": "HOLD_THREE_HIGH_PACKAGE_ENTRIES",
+    "secureInstall": "PASS_SCOPED_TLS_HASH",
+    "originalHistoricalExecutable": "HOLD_DIGEST_UNAVAILABLE",
+    "functional": "PASS_151_EACH",
+    "protectedPNG": "PASS_32_EACH",
+    "matrixPNG": "PASS_112_EACH",
+    "geometry": "PASS_1512_1680_EACH",
+    "adaptive": "PASS_44_45_EACH",
+    "fault": "PASS_12",
+    "earlyInteraction": "PASS_12",
+    "headers": "PASS_58",
+    "lighthouse": "PASS_MEASUREMENT_48",
+    "performanceNonregression": "HOLD_OPT_IN",
+    "historicalTBT": "HOLD",
+    "memoryLeak": "HOLD",
+    "originalArchiveExact": "HOLD_14_OF_16",
+    "originalParity": "HOLD",
+    "mainPromotion": "NOT_RUN",
+    "deployment": "NOT_RUN",
+    "v9": "NOT_STARTED"
   }
 }
