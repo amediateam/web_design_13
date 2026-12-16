@@ -1,0 +1,23 @@
+/* V5: sampled public transition durations/easing; independently scoped to existing local states.
+   Full original property graph, timing, reveal and scroll engine remain HOLD. */
+:root {
+  --motion-control: 200ms;
+  --motion-nav-color: 150ms;
+  --motion-ease: cubic-bezier(.4, 0, .2, 1);
+}
+@media (prefers-reduced-motion: no-preference) {
+  [role="tab"], [aria-label="Billing period"] button {
+    transition-property: color, background-color, border-color;
+    transition-duration: var(--motion-control);
+    transition-timing-function: var(--motion-ease);
+  }
+  .header .nav a {
+    transition: color var(--motion-nav-color) var(--motion-ease);
+  }
+}
+@media (hover: hover) and (pointer: fine) {
+  .header .nav a:hover { color: var(--ds-ink); }
+}
+@media (prefers-reduced-motion: reduce) {
+  [role="tab"], [aria-label="Billing period"] button, .header .nav a { transition: none; }
+}

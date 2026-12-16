@@ -1,0 +1,107 @@
+{
+  "sourceArtifact": 16966116540,
+  "sourceRun": 49725254581,
+  "scope": "sampled computed properties, independent CSS implementation",
+  "contracts": [
+    {
+      "id": "T01",
+      "target": "Home tabs",
+      "original": {
+        "durationMs": 200,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "property": "all"
+      },
+      "local": {
+        "durationMs": 200,
+        "properties": [
+          "color",
+          "background-color",
+          "border-color"
+        ]
+      },
+      "status": "IMPLEMENTED_PENDING_CI",
+      "limits": "No original transform, panel or per-frame parity claimed"
+    },
+    {
+      "id": "T02",
+      "target": "Pricing buttons",
+      "original": {
+        "durationMs": 200,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "property": "all"
+      },
+      "local": {
+        "durationMs": 200,
+        "properties": [
+          "color",
+          "background-color",
+          "border-color"
+        ]
+      },
+      "status": "IMPLEMENTED_PENDING_CI",
+      "limits": "Preserve immediate price text update; no counter animation inferred"
+    },
+    {
+      "id": "T03",
+      "target": "Header nav links",
+      "original": {
+        "durationMs": 150,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "property": "color-related list",
+        "hoverColorChange": true
+      },
+      "local": {
+        "durationMs": 150,
+        "properties": [
+          "color"
+        ],
+        "hover": "existing local ink"
+      },
+      "status": "IMPLEMENTED_PENDING_CI",
+      "limits": "Independent local palette, retain visible focus"
+    },
+    {
+      "id": "T04",
+      "target": "Header padding",
+      "original": {
+        "durationMs": 500,
+        "property": "padding",
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)"
+      },
+      "status": "OBSERVED_CSS_ONLY_HOLD_INTEGRATION"
+    },
+    {
+      "id": "T05",
+      "target": "Unmapped CSS animations",
+      "original": {
+        "durationsMs": [
+          900,
+          18000,
+          32000
+        ],
+        "observed900DelaysMs": [
+          0,
+          100,
+          200,
+          300,
+          500
+        ]
+      },
+      "status": "HOLD_TARGETS_AND_KEYFRAMES"
+    },
+    {
+      "id": "T06",
+      "target": "Scroll",
+      "original": {
+        "observedMultiSampleScroll": true
+      },
+      "status": "HOLD_CONTROLLER_AND_EASING"
+    },
+    {
+      "id": "T07",
+      "target": "Reduced motion",
+      "local": "disable scoped transitions, retain states",
+      "status": "LOCAL_ACCESSIBILITY_ORIGINAL_HOLD"
+    }
+  ]
+}

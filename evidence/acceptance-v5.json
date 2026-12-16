@@ -1,11 +1,31 @@
 {
   "baseline": "839b8eea2ec4ace17e61cafea0a2d2457718408e",
   "historicalTests": 99,
+  "verifiedHistoricalPngAndMAE": 190,
   "protectedVisual": 16,
   "h1Matches": 48,
+  "localInitial": {
+    "status": "PASS",
+    "run": 49724874870,
+    "artifact": 16965387725,
+    "tests": 115
+  },
+  "publicSampling": {
+    "status": "PASS_BOUNDED_PARTIAL",
+    "run": 49725254581,
+    "artifact": 16966116540,
+    "contexts": 10,
+    "motionRecords": 265,
+    "timelines": 42,
+    "frames": 240,
+    "localFrames": 150,
+    "originalFrames": 90,
+    "firstAttemptRequests": 151,
+    "retestRequests": 160,
+    "stop": "REQUEST_BUDGET"
+  },
+  "motionIntegration": "PENDING_FINAL_CI",
   "originalMotion": "HOLD",
-  "local": "PENDING_CI",
-  "publicSampling": "PENDING_CI",
   "deployment": "NOT_RUN",
   "v6": "NOT_STARTED"
 }
