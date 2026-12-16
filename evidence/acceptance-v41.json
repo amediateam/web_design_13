@@ -1,0 +1,12 @@
+{
+  "baseline": "14aad394279f7a1e37410ed66b7ba1b289bf66b1",
+  "historicalTests": 97,
+  "h1Matches": 48,
+  "originalRequests": 0,
+  "lab": "PENDING_CI",
+  "mobileRegression": "HOLD",
+  "integration": "NOT_ACCEPTED",
+  "originalParity": "HOLD",
+  "v5": "BLOCKED",
+  "deployment": "NOT_RUN"
+}
