@@ -5,13 +5,69 @@
   "archivedPng": 16,
   "archivedMAE": 0.12526204442820832,
   "originalRequests": 0,
-  "archiveAnalysis": "PENDING_CI",
-  "integration": "PENDING_CI",
+  "archiveAnalysis": {
+    "status": "PASS_SCOPED_ARCHIVED_ANALYSIS",
+    "sourceSha256": "6e01c9a7a7bfc76a8f013ffa3c6bd5b0b3a60a6b0e7b76a916a1a06135b8f520",
+    "contexts": 10,
+    "frames": 240,
+    "originalFrames": 90,
+    "targetRecords": 94,
+    "animationObservations": 1402,
+    "timingGroups": 10,
+    "oracleSamples": 6,
+    "maxOpacityError": 4.4807185506368086e-7,
+    "maxYError": 3.96224653420596e-7,
+    "scrollResponses": 10,
+    "headerSamples": 109,
+    "menuFaqRecords": 7,
+    "originalRequests": 0,
+    "limitations": [
+      "Six late-phase samples only; model selection and clock matching on same archive; no independent original holdout",
+      "Computed H1 identity is direct; document.getAnimations lacks effect.target and stable IDs",
+      "Null endTime is serialized non-finite or null; iteration count not archived",
+      "No exact original scroll controller or header trajectory inferred"
+    ]
+  },
+  "integration": {
+    "status": "PASS_LOCAL_SCOPED",
+    "testedCommit": "dbdf23375c3ecb278875058fbf639d2c8da47b24",
+    "run": 49726564253,
+    "artifact": 16966860248,
+    "artifactSha256": "7d2d8bcd177bc1791b4d3f7862f811f25c9157ce9cd7ae4b6e9e59e1f257cda1",
+    "nextUnit": 19,
+    "nextBrowser": 86,
+    "viteUnit": 5,
+    "viteBrowser": 20,
+    "total": 130,
+    "failed": 0,
+    "nextBrowserFlaky": 0,
+    "nextBrowserSkipped": 0,
+    "protectedPng": 16,
+    "h1Matches": 48,
+    "mae": 0.12526204442820832,
+    "originalRequests": 0,
+    "regressionRuns": [
+      49726564305,
+      49726564217
+    ]
+  },
   "originalKeyframes": "HOLD_EXACT_SOURCE",
   "originalScrollController": "HOLD",
   "originalHeader": "HOLD",
   "originalFAQ": "HOLD",
   "originalMenuClose": "HOLD",
   "originalReducedMotion": "HOLD",
-  "deployment": "NOT_RUN"
+  "deployment": "NOT_RUN",
+  "reducedMotionLocal": {
+    "status": "PASS",
+    "original": "HOLD",
+    "checks": [
+      "H1 reveal disabled",
+      "native scrolling auto",
+      "unobserved headings remain unanimated",
+      "existing control behavior retained"
+    ]
+  },
+  "stageStatus": "PASS_SCOPED_ARCHIVE_MODEL_LOCAL_INTEGRATION__ORIGINAL_RUNTIME_PARITY_HOLD",
+  "v6": "NOT_STARTED"
 }
