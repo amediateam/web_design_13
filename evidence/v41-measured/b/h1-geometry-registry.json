@@ -1,0 +1,3134 @@
+[
+  {
+    "path": "/",
+    "viewport": "desktop",
+    "variant": "control",
+    "original": {
+      "x": 336,
+      "y": 176,
+      "w": 768,
+      "h": 205.171875
+    },
+    "baseline": {
+      "x": 270,
+      "y": 217.921875,
+      "w": 900,
+      "h": 233.25
+    },
+    "local": {
+      "x": 336,
+      "y": 217.921875,
+      "w": 768,
+      "h": 205.171875
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "72px",
+      "fontWeight": "600",
+      "lineHeight": "68.4px",
+      "letterSpacing": "-2.88px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "768px",
+      "height": "205.172px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 72,
+      "weight": "600",
+      "leading": 68.4,
+      "spacing": "-2.88px"
+    }
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "desktop",
+    "variant": "control",
+    "original": {
+      "x": 336,
+      "y": 208,
+      "w": 768,
+      "h": 128
+    },
+    "baseline": {
+      "x": 164,
+      "y": 228.3125,
+      "w": 540,
+      "h": 233.25
+    },
+    "local": {
+      "x": 164,
+      "y": 248.9375,
+      "w": 540,
+      "h": 192
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "64px",
+      "fontWeight": "600",
+      "lineHeight": "64px",
+      "letterSpacing": "-2.56px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "768px",
+      "height": "128px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 64,
+      "weight": "600",
+      "leading": 64,
+      "spacing": "-2.56px"
+    }
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "desktop",
+    "variant": "control",
+    "original": {
+      "x": 336,
+      "y": 208,
+      "w": 768,
+      "h": 192
+    },
+    "baseline": {
+      "x": 164,
+      "y": 217.921875,
+      "w": 540,
+      "h": 311
+    },
+    "local": {
+      "x": 164,
+      "y": 227.734375,
+      "w": 540,
+      "h": 192
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "64px",
+      "fontWeight": "600",
+      "lineHeight": "64px",
+      "letterSpacing": "-2.56px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "768px",
+      "height": "192px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 64,
+      "weight": "600",
+      "leading": 64,
+      "spacing": "-2.56px"
+    }
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "desktop",
+    "variant": "control",
+    "original": {
+      "x": 336,
+      "y": 208,
+      "w": 768,
+      "h": 192
+    },
+    "baseline": {
+      "x": 164,
+      "y": 217.921875,
+      "w": 540,
+      "h": 311
+    },
+    "local": {
+      "x": 164,
+      "y": 217.921875,
+      "w": 540,
+      "h": 256
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "64px",
+      "fontWeight": "600",
+      "lineHeight": "64px",
+      "letterSpacing": "-2.56px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "768px",
+      "height": "192px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 64,
+      "weight": "600",
+      "leading": 64,
+      "spacing": "-2.56px"
+    }
+  },
+  {
+    "path": "/pricing",
+    "viewport": "desktop",
+    "variant": "control",
+    "original": {
+      "x": 120,
+      "y": 160,
+      "w": 1200,
+      "h": 53.1875
+    },
+    "baseline": {
+      "x": 164,
+      "y": 217.921875,
+      "w": 900,
+      "h": 77.75
+    },
+    "local": {
+      "x": 164,
+      "y": 217.921875,
+      "w": 900,
+      "h": 53.1875
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "56px",
+      "fontWeight": "600",
+      "lineHeight": "53.2px",
+      "letterSpacing": "-1.96px",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgb(0, 0, 0)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "1200px",
+      "height": "53.1875px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 56,
+      "weight": "600",
+      "leading": 53.2,
+      "spacing": "-1.96px"
+    }
+  },
+  {
+    "path": "/airtable",
+    "viewport": "desktop",
+    "variant": "control",
+    "original": {
+      "x": 336,
+      "y": 208,
+      "w": 768,
+      "h": 192
+    },
+    "baseline": {
+      "x": 164,
+      "y": 417.9375,
+      "w": 540,
+      "h": 311
+    },
+    "local": {
+      "x": 164,
+      "y": 477.4375,
+      "w": 540,
+      "h": 192
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "64px",
+      "fontWeight": "600",
+      "lineHeight": "64px",
+      "letterSpacing": "-2.56px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "768px",
+      "height": "192px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 64,
+      "weight": "600",
+      "leading": 64,
+      "spacing": "-2.56px"
+    }
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "desktop",
+    "variant": "control",
+    "original": {
+      "x": 336,
+      "y": 208,
+      "w": 768,
+      "h": 128
+    },
+    "baseline": {
+      "x": 164,
+      "y": 417.9375,
+      "w": 540,
+      "h": 311
+    },
+    "local": {
+      "x": 164,
+      "y": 477.4375,
+      "w": 540,
+      "h": 192
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "64px",
+      "fontWeight": "600",
+      "lineHeight": "64px",
+      "letterSpacing": "-2.56px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "768px",
+      "height": "128px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 64,
+      "weight": "600",
+      "leading": 64,
+      "spacing": "-2.56px"
+    }
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "desktop",
+    "variant": "control",
+    "original": {
+      "x": 336,
+      "y": 208,
+      "w": 768,
+      "h": 192
+    },
+    "baseline": {
+      "x": 164,
+      "y": 217.921875,
+      "w": 540,
+      "h": 311
+    },
+    "local": {
+      "x": 164,
+      "y": 254.40625,
+      "w": 540,
+      "h": 192
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "64px",
+      "fontWeight": "600",
+      "lineHeight": "64px",
+      "letterSpacing": "-2.56px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "768px",
+      "height": "192px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 64,
+      "weight": "600",
+      "leading": 64,
+      "spacing": "-2.56px"
+    }
+  },
+  {
+    "path": "/",
+    "viewport": "mobile",
+    "variant": "control",
+    "original": {
+      "x": 24,
+      "y": 160,
+      "w": 342,
+      "h": 227.96875
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 155.5
+    },
+    "local": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 227.96875
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "48px",
+      "fontWeight": "600",
+      "lineHeight": "45.6px",
+      "letterSpacing": "-1.92px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "227.969px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 48,
+      "weight": "600",
+      "leading": 45.6,
+      "spacing": "-1.92px"
+    }
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "mobile",
+    "variant": "control",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "124.781px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "mobile",
+    "variant": "hero-offset",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "124.781px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "mobile",
+    "variant": "offset-center",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "124.781px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "mobile",
+    "variant": "offset-center-lead",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "124.781px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "mobile",
+    "variant": "offset-center-wrap",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "124.781px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "mobile",
+    "variant": "offset-center-lead-min",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "124.781px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "mobile",
+    "variant": "offset-lead-min",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "124.781px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "mobile",
+    "variant": "offset-center-gap",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "124.781px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "mobile",
+    "variant": "control",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "mobile",
+    "variant": "hero-offset",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "mobile",
+    "variant": "offset-center",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "mobile",
+    "variant": "offset-center-lead",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "mobile",
+    "variant": "offset-center-wrap",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "mobile",
+    "variant": "offset-center-lead-min",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "mobile",
+    "variant": "offset-lead-min",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "mobile",
+    "variant": "offset-center-gap",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "mobile",
+    "variant": "control",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 166.375
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "mobile",
+    "variant": "hero-offset",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "mobile",
+    "variant": "offset-center",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "mobile",
+    "variant": "offset-center-lead",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "mobile",
+    "variant": "offset-center-wrap",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "mobile",
+    "variant": "offset-center-lead-min",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "mobile",
+    "variant": "offset-lead-min",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "mobile",
+    "variant": "offset-center-gap",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/pricing",
+    "viewport": "mobile",
+    "variant": "control",
+    "original": {
+      "x": 24,
+      "y": 144,
+      "w": 342,
+      "h": 34.1875
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 38.875
+    },
+    "local": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 34.1875
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "36px",
+      "fontWeight": "600",
+      "lineHeight": "34.2px",
+      "letterSpacing": "-1.26px",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgb(0, 0, 0)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "34.1875px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 36,
+      "weight": "600",
+      "leading": 34.2,
+      "spacing": "-1.26px"
+    }
+  },
+  {
+    "path": "/airtable",
+    "viewport": "mobile",
+    "variant": "control",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "124.781px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/airtable",
+    "viewport": "mobile",
+    "variant": "hero-offset",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "124.781px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/airtable",
+    "viewport": "mobile",
+    "variant": "offset-center",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "124.781px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/airtable",
+    "viewport": "mobile",
+    "variant": "offset-center-lead",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "124.781px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/airtable",
+    "viewport": "mobile",
+    "variant": "offset-center-wrap",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "124.781px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/airtable",
+    "viewport": "mobile",
+    "variant": "offset-center-lead-min",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "124.781px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/airtable",
+    "viewport": "mobile",
+    "variant": "offset-lead-min",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "124.781px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/airtable",
+    "viewport": "mobile",
+    "variant": "offset-center-gap",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "124.781px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "mobile",
+    "variant": "control",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 166.375
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "mobile",
+    "variant": "hero-offset",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "mobile",
+    "variant": "offset-center",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "mobile",
+    "variant": "offset-center-lead",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "mobile",
+    "variant": "offset-center-wrap",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "mobile",
+    "variant": "offset-center-lead-min",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "mobile",
+    "variant": "offset-lead-min",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "mobile",
+    "variant": "offset-center-gap",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "mobile",
+    "variant": "control",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "mobile",
+    "variant": "hero-offset",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "mobile",
+    "variant": "offset-center",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "mobile",
+    "variant": "offset-center-lead",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "mobile",
+    "variant": "offset-center-wrap",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "mobile",
+    "variant": "offset-center-lead-min",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "mobile",
+    "variant": "offset-lead-min",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "mobile",
+    "variant": "offset-center-gap",
+    "original": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 166.375
+    },
+    "baseline": {
+      "x": 24,
+      "y": 204.40625,
+      "w": 342,
+      "h": 116.625
+    },
+    "local": {
+      "x": 24,
+      "y": 192,
+      "w": 342,
+      "h": 124.78125
+    },
+    "originalComputed": {
+      "fontFamily": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "fontSize": "41.6px",
+      "fontWeight": "600",
+      "lineHeight": "41.6px",
+      "letterSpacing": "-1.664px",
+      "color": "rgba(26, 26, 26, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderTopColor": "rgba(26, 26, 26, 0.9)",
+      "borderTopWidth": "0px",
+      "borderRadius": "0px",
+      "paddingTop": "0px",
+      "paddingRight": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "marginTop": "0px",
+      "marginBottom": "0px",
+      "display": "block",
+      "gap": "normal",
+      "gridTemplateColumns": "none",
+      "maxWidth": "none",
+      "width": "342px",
+      "height": "166.375px",
+      "boxShadow": "none"
+    },
+    "localComputed": {
+      "size": 41.6,
+      "weight": "600",
+      "leading": 41.6,
+      "spacing": "-1.664px"
+    }
+  }
+]

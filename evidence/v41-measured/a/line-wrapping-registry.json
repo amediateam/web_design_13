@@ -1,0 +1,1338 @@
+[
+  {
+    "path": "/",
+    "viewport": "desktop",
+    "variant": "control",
+    "originalLineCountEstimate": 2.9995888157894735,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 209.92,
+        "text": "Build a workspace "
+      },
+      {
+        "y": 278.31,
+        "text": "around the data "
+      },
+      {
+        "y": 346.7,
+        "text": "you already use."
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "desktop",
+    "variant": "control",
+    "originalLineCountEstimate": 2,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 243.94,
+        "text": "Give clients a "
+      },
+      {
+        "y": 307.94,
+        "text": "workspace of "
+      },
+      {
+        "y": 371.94,
+        "text": "their own"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "desktop",
+    "variant": "control",
+    "originalLineCountEstimate": 3,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 222.73,
+        "text": "Organize your "
+      },
+      {
+        "y": 286.73,
+        "text": "team’s "
+      },
+      {
+        "y": 350.73,
+        "text": "everyday work"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "desktop",
+    "variant": "control",
+    "originalLineCountEstimate": 3,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 212.92,
+        "text": "Coordinate "
+      },
+      {
+        "y": 276.92,
+        "text": "work with "
+      },
+      {
+        "y": 340.92,
+        "text": "external "
+      },
+      {
+        "y": 404.92,
+        "text": "partners"
+      }
+    ],
+    "localLineCount": 4
+  },
+  {
+    "path": "/pricing",
+    "viewport": "desktop",
+    "variant": "control",
+    "originalLineCountEstimate": 0.9997650375939849,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 211.92,
+        "text": "Compare plans"
+      }
+    ],
+    "localLineCount": 1
+  },
+  {
+    "path": "/airtable",
+    "viewport": "desktop",
+    "variant": "control",
+    "originalLineCountEstimate": 3,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 472.44,
+        "text": "A front end for "
+      },
+      {
+        "y": 536.44,
+        "text": "your Airtable "
+      },
+      {
+        "y": 600.44,
+        "text": "records"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "desktop",
+    "variant": "control",
+    "originalLineCountEstimate": 2,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 472.44,
+        "text": "Build interfaces "
+      },
+      {
+        "y": 536.44,
+        "text": "around "
+      },
+      {
+        "y": 600.44,
+        "text": "spreadsheets"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "desktop",
+    "variant": "control",
+    "originalLineCountEstimate": 3,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 249.41,
+        "text": "Bring different "
+      },
+      {
+        "y": 313.41,
+        "text": "data sources "
+      },
+      {
+        "y": 377.41,
+        "text": "together"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/",
+    "viewport": "mobile",
+    "variant": "control",
+    "originalLineCountEstimate": 4.999314692982456,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 198.41,
+        "text": "Build a "
+      },
+      {
+        "y": 244,
+        "text": "workspace "
+      },
+      {
+        "y": 289.59,
+        "text": "around the "
+      },
+      {
+        "y": 335.19,
+        "text": "data you "
+      },
+      {
+        "y": 380.78,
+        "text": "already use."
+      }
+    ],
+    "localLineCount": 5
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "mobile",
+    "variant": "control",
+    "originalLineCountEstimate": 2.9995492788461537,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 200.41,
+        "text": "Give clients a "
+      },
+      {
+        "y": 242,
+        "text": "workspace of "
+      },
+      {
+        "y": 283.59,
+        "text": "their own"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "mobile",
+    "variant": "hero-offset",
+    "originalLineCountEstimate": 2.9995492788461537,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 188,
+        "text": "Give clients a "
+      },
+      {
+        "y": 229.59,
+        "text": "workspace of "
+      },
+      {
+        "y": 271.19,
+        "text": "their own"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "mobile",
+    "variant": "lead-metrics",
+    "originalLineCountEstimate": 2.9995492788461537,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 200.41,
+        "text": "Give clients a "
+      },
+      {
+        "y": 242,
+        "text": "workspace of "
+      },
+      {
+        "y": 283.59,
+        "text": "their own"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "mobile",
+    "variant": "hero-gap",
+    "originalLineCountEstimate": 2.9995492788461537,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 200.41,
+        "text": "Give clients a "
+      },
+      {
+        "y": 242,
+        "text": "workspace of "
+      },
+      {
+        "y": 283.59,
+        "text": "their own"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "mobile",
+    "variant": "offset-lead",
+    "originalLineCountEstimate": 2.9995492788461537,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 188,
+        "text": "Give clients a "
+      },
+      {
+        "y": 229.59,
+        "text": "workspace of "
+      },
+      {
+        "y": 271.19,
+        "text": "their own"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "mobile",
+    "variant": "balanced-wrap",
+    "originalLineCountEstimate": 2.9995492788461537,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 200.41,
+        "text": "Give clients "
+      },
+      {
+        "y": 242,
+        "text": "a workspace "
+      },
+      {
+        "y": 283.59,
+        "text": "of their own"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "mobile",
+    "variant": "offset-wrap",
+    "originalLineCountEstimate": 2.9995492788461537,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 188,
+        "text": "Give clients "
+      },
+      {
+        "y": 229.59,
+        "text": "a workspace "
+      },
+      {
+        "y": 271.19,
+        "text": "of their own"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "mobile",
+    "variant": "offset-lead-gap",
+    "originalLineCountEstimate": 2.9995492788461537,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 188,
+        "text": "Give clients a "
+      },
+      {
+        "y": 229.59,
+        "text": "workspace of "
+      },
+      {
+        "y": 271.19,
+        "text": "their own"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "mobile",
+    "variant": "control",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 200.41,
+        "text": "Organize your "
+      },
+      {
+        "y": 242,
+        "text": "team’s "
+      },
+      {
+        "y": 283.59,
+        "text": "everyday work"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "mobile",
+    "variant": "hero-offset",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 188,
+        "text": "Organize your "
+      },
+      {
+        "y": 229.59,
+        "text": "team’s "
+      },
+      {
+        "y": 271.19,
+        "text": "everyday work"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "mobile",
+    "variant": "lead-metrics",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 200.41,
+        "text": "Organize your "
+      },
+      {
+        "y": 242,
+        "text": "team’s "
+      },
+      {
+        "y": 283.59,
+        "text": "everyday work"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "mobile",
+    "variant": "hero-gap",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 200.41,
+        "text": "Organize your "
+      },
+      {
+        "y": 242,
+        "text": "team’s "
+      },
+      {
+        "y": 283.59,
+        "text": "everyday work"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "mobile",
+    "variant": "offset-lead",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 188,
+        "text": "Organize your "
+      },
+      {
+        "y": 229.59,
+        "text": "team’s "
+      },
+      {
+        "y": 271.19,
+        "text": "everyday work"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "mobile",
+    "variant": "balanced-wrap",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 200.41,
+        "text": "Organize "
+      },
+      {
+        "y": 242,
+        "text": "your team’s "
+      },
+      {
+        "y": 283.59,
+        "text": "everyday work"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "mobile",
+    "variant": "offset-wrap",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 188,
+        "text": "Organize "
+      },
+      {
+        "y": 229.59,
+        "text": "your team’s "
+      },
+      {
+        "y": 271.19,
+        "text": "everyday work"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "mobile",
+    "variant": "offset-lead-gap",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 188,
+        "text": "Organize your "
+      },
+      {
+        "y": 229.59,
+        "text": "team’s "
+      },
+      {
+        "y": 271.19,
+        "text": "everyday work"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "mobile",
+    "variant": "control",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 200.41,
+        "text": "Coordinate "
+      },
+      {
+        "y": 242,
+        "text": "work with "
+      },
+      {
+        "y": 283.59,
+        "text": "external "
+      },
+      {
+        "y": 325.19,
+        "text": "partners"
+      }
+    ],
+    "localLineCount": 4
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "mobile",
+    "variant": "hero-offset",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 188,
+        "text": "Coordinate "
+      },
+      {
+        "y": 229.59,
+        "text": "work with "
+      },
+      {
+        "y": 271.19,
+        "text": "external "
+      },
+      {
+        "y": 312.78,
+        "text": "partners"
+      }
+    ],
+    "localLineCount": 4
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "mobile",
+    "variant": "lead-metrics",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 200.41,
+        "text": "Coordinate "
+      },
+      {
+        "y": 242,
+        "text": "work with "
+      },
+      {
+        "y": 283.59,
+        "text": "external "
+      },
+      {
+        "y": 325.19,
+        "text": "partners"
+      }
+    ],
+    "localLineCount": 4
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "mobile",
+    "variant": "hero-gap",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 200.41,
+        "text": "Coordinate "
+      },
+      {
+        "y": 242,
+        "text": "work with "
+      },
+      {
+        "y": 283.59,
+        "text": "external "
+      },
+      {
+        "y": 325.19,
+        "text": "partners"
+      }
+    ],
+    "localLineCount": 4
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "mobile",
+    "variant": "offset-lead",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 188,
+        "text": "Coordinate "
+      },
+      {
+        "y": 229.59,
+        "text": "work with "
+      },
+      {
+        "y": 271.19,
+        "text": "external "
+      },
+      {
+        "y": 312.78,
+        "text": "partners"
+      }
+    ],
+    "localLineCount": 4
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "mobile",
+    "variant": "balanced-wrap",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 200.41,
+        "text": "Coordinate "
+      },
+      {
+        "y": 242,
+        "text": "work with "
+      },
+      {
+        "y": 283.59,
+        "text": "external "
+      },
+      {
+        "y": 325.19,
+        "text": "partners"
+      }
+    ],
+    "localLineCount": 4
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "mobile",
+    "variant": "offset-wrap",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 188,
+        "text": "Coordinate "
+      },
+      {
+        "y": 229.59,
+        "text": "work with "
+      },
+      {
+        "y": 271.19,
+        "text": "external "
+      },
+      {
+        "y": 312.78,
+        "text": "partners"
+      }
+    ],
+    "localLineCount": 4
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "mobile",
+    "variant": "offset-lead-gap",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 188,
+        "text": "Coordinate "
+      },
+      {
+        "y": 229.59,
+        "text": "work with "
+      },
+      {
+        "y": 271.19,
+        "text": "external "
+      },
+      {
+        "y": 312.78,
+        "text": "partners"
+      }
+    ],
+    "localLineCount": 4
+  },
+  {
+    "path": "/pricing",
+    "viewport": "mobile",
+    "variant": "control",
+    "originalLineCountEstimate": 0.9996345029239765,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 200.41,
+        "text": "Compare plans"
+      }
+    ],
+    "localLineCount": 1
+  },
+  {
+    "path": "/airtable",
+    "viewport": "mobile",
+    "variant": "control",
+    "originalLineCountEstimate": 2.9995492788461537,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 200.41,
+        "text": "A front end for "
+      },
+      {
+        "y": 242,
+        "text": "your Airtable "
+      },
+      {
+        "y": 283.59,
+        "text": "records"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/airtable",
+    "viewport": "mobile",
+    "variant": "hero-offset",
+    "originalLineCountEstimate": 2.9995492788461537,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 188,
+        "text": "A front end for "
+      },
+      {
+        "y": 229.59,
+        "text": "your Airtable "
+      },
+      {
+        "y": 271.19,
+        "text": "records"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/airtable",
+    "viewport": "mobile",
+    "variant": "lead-metrics",
+    "originalLineCountEstimate": 2.9995492788461537,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 200.41,
+        "text": "A front end for "
+      },
+      {
+        "y": 242,
+        "text": "your Airtable "
+      },
+      {
+        "y": 283.59,
+        "text": "records"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/airtable",
+    "viewport": "mobile",
+    "variant": "hero-gap",
+    "originalLineCountEstimate": 2.9995492788461537,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 200.41,
+        "text": "A front end for "
+      },
+      {
+        "y": 242,
+        "text": "your Airtable "
+      },
+      {
+        "y": 283.59,
+        "text": "records"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/airtable",
+    "viewport": "mobile",
+    "variant": "offset-lead",
+    "originalLineCountEstimate": 2.9995492788461537,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 188,
+        "text": "A front end for "
+      },
+      {
+        "y": 229.59,
+        "text": "your Airtable "
+      },
+      {
+        "y": 271.19,
+        "text": "records"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/airtable",
+    "viewport": "mobile",
+    "variant": "balanced-wrap",
+    "originalLineCountEstimate": 2.9995492788461537,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 200.41,
+        "text": "A front end for "
+      },
+      {
+        "y": 242,
+        "text": "your Airtable "
+      },
+      {
+        "y": 283.59,
+        "text": "records"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/airtable",
+    "viewport": "mobile",
+    "variant": "offset-wrap",
+    "originalLineCountEstimate": 2.9995492788461537,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 188,
+        "text": "A front end for "
+      },
+      {
+        "y": 229.59,
+        "text": "your Airtable "
+      },
+      {
+        "y": 271.19,
+        "text": "records"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/airtable",
+    "viewport": "mobile",
+    "variant": "offset-lead-gap",
+    "originalLineCountEstimate": 2.9995492788461537,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 188,
+        "text": "A front end for "
+      },
+      {
+        "y": 229.59,
+        "text": "your Airtable "
+      },
+      {
+        "y": 271.19,
+        "text": "records"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "mobile",
+    "variant": "control",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 200.41,
+        "text": "Build "
+      },
+      {
+        "y": 242,
+        "text": "interfaces "
+      },
+      {
+        "y": 283.59,
+        "text": "around "
+      },
+      {
+        "y": 325.19,
+        "text": "spreadsheets"
+      }
+    ],
+    "localLineCount": 4
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "mobile",
+    "variant": "hero-offset",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 188,
+        "text": "Build "
+      },
+      {
+        "y": 229.59,
+        "text": "interfaces "
+      },
+      {
+        "y": 271.19,
+        "text": "around "
+      },
+      {
+        "y": 312.78,
+        "text": "spreadsheets"
+      }
+    ],
+    "localLineCount": 4
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "mobile",
+    "variant": "lead-metrics",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 200.41,
+        "text": "Build "
+      },
+      {
+        "y": 242,
+        "text": "interfaces "
+      },
+      {
+        "y": 283.59,
+        "text": "around "
+      },
+      {
+        "y": 325.19,
+        "text": "spreadsheets"
+      }
+    ],
+    "localLineCount": 4
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "mobile",
+    "variant": "hero-gap",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 200.41,
+        "text": "Build "
+      },
+      {
+        "y": 242,
+        "text": "interfaces "
+      },
+      {
+        "y": 283.59,
+        "text": "around "
+      },
+      {
+        "y": 325.19,
+        "text": "spreadsheets"
+      }
+    ],
+    "localLineCount": 4
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "mobile",
+    "variant": "offset-lead",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 188,
+        "text": "Build "
+      },
+      {
+        "y": 229.59,
+        "text": "interfaces "
+      },
+      {
+        "y": 271.19,
+        "text": "around "
+      },
+      {
+        "y": 312.78,
+        "text": "spreadsheets"
+      }
+    ],
+    "localLineCount": 4
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "mobile",
+    "variant": "balanced-wrap",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 200.41,
+        "text": "Build "
+      },
+      {
+        "y": 242,
+        "text": "interfaces "
+      },
+      {
+        "y": 283.59,
+        "text": "around "
+      },
+      {
+        "y": 325.19,
+        "text": "spreadsheets"
+      }
+    ],
+    "localLineCount": 4
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "mobile",
+    "variant": "offset-wrap",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 188,
+        "text": "Build "
+      },
+      {
+        "y": 229.59,
+        "text": "interfaces "
+      },
+      {
+        "y": 271.19,
+        "text": "around "
+      },
+      {
+        "y": 312.78,
+        "text": "spreadsheets"
+      }
+    ],
+    "localLineCount": 4
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "mobile",
+    "variant": "offset-lead-gap",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 188,
+        "text": "Build "
+      },
+      {
+        "y": 229.59,
+        "text": "interfaces "
+      },
+      {
+        "y": 271.19,
+        "text": "around "
+      },
+      {
+        "y": 312.78,
+        "text": "spreadsheets"
+      }
+    ],
+    "localLineCount": 4
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "mobile",
+    "variant": "control",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 200.41,
+        "text": "Bring different "
+      },
+      {
+        "y": 242,
+        "text": "data sources "
+      },
+      {
+        "y": 283.59,
+        "text": "together"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "mobile",
+    "variant": "hero-offset",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 188,
+        "text": "Bring different "
+      },
+      {
+        "y": 229.59,
+        "text": "data sources "
+      },
+      {
+        "y": 271.19,
+        "text": "together"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "mobile",
+    "variant": "lead-metrics",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 200.41,
+        "text": "Bring different "
+      },
+      {
+        "y": 242,
+        "text": "data sources "
+      },
+      {
+        "y": 283.59,
+        "text": "together"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "mobile",
+    "variant": "hero-gap",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 200.41,
+        "text": "Bring different "
+      },
+      {
+        "y": 242,
+        "text": "data sources "
+      },
+      {
+        "y": 283.59,
+        "text": "together"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "mobile",
+    "variant": "offset-lead",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 188,
+        "text": "Bring different "
+      },
+      {
+        "y": 229.59,
+        "text": "data sources "
+      },
+      {
+        "y": 271.19,
+        "text": "together"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "mobile",
+    "variant": "balanced-wrap",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 200.41,
+        "text": "Bring different "
+      },
+      {
+        "y": 242,
+        "text": "data sources "
+      },
+      {
+        "y": 283.59,
+        "text": "together"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "mobile",
+    "variant": "offset-wrap",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 188,
+        "text": "Bring different "
+      },
+      {
+        "y": 229.59,
+        "text": "data sources "
+      },
+      {
+        "y": 271.19,
+        "text": "together"
+      }
+    ],
+    "localLineCount": 3
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "mobile",
+    "variant": "offset-lead-gap",
+    "originalLineCountEstimate": 3.9993990384615383,
+    "originalTextAndExactWrap": "HOLD_NOT_ARCHIVED",
+    "localLines": [
+      {
+        "y": 188,
+        "text": "Bring different "
+      },
+      {
+        "y": 229.59,
+        "text": "data sources "
+      },
+      {
+        "y": 271.19,
+        "text": "together"
+      }
+    ],
+    "localLineCount": 3
+  }
+]

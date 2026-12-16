@@ -1,0 +1,3120 @@
+{
+  "sourceArtifacts": [
+    16961194744,
+    16963330932
+  ],
+  "originalRequests": 0,
+  "hashes": [
+    {
+      "path": "/",
+      "viewport": "desktop",
+      "verified": 3
+    },
+    {
+      "path": "/customer-portals",
+      "viewport": "desktop",
+      "verified": 3
+    },
+    {
+      "path": "/internal-tools",
+      "viewport": "desktop",
+      "verified": 3
+    },
+    {
+      "path": "/partner-apps",
+      "viewport": "desktop",
+      "verified": 3
+    },
+    {
+      "path": "/pricing",
+      "viewport": "desktop",
+      "verified": 3
+    },
+    {
+      "path": "/airtable",
+      "viewport": "desktop",
+      "verified": 3
+    },
+    {
+      "path": "/google-sheets",
+      "viewport": "desktop",
+      "verified": 3
+    },
+    {
+      "path": "/data-sources",
+      "viewport": "desktop",
+      "verified": 3
+    },
+    {
+      "path": "/",
+      "viewport": "mobile",
+      "verified": 3
+    },
+    {
+      "path": "/customer-portals",
+      "viewport": "mobile",
+      "verified": 3
+    },
+    {
+      "path": "/internal-tools",
+      "viewport": "mobile",
+      "verified": 3
+    },
+    {
+      "path": "/partner-apps",
+      "viewport": "mobile",
+      "verified": 3
+    },
+    {
+      "path": "/pricing",
+      "viewport": "mobile",
+      "verified": 3
+    },
+    {
+      "path": "/airtable",
+      "viewport": "mobile",
+      "verified": 3
+    },
+    {
+      "path": "/google-sheets",
+      "viewport": "mobile",
+      "verified": 3
+    },
+    {
+      "path": "/data-sources",
+      "viewport": "mobile",
+      "verified": 3
+    }
+  ],
+  "verifiedPngs": 48,
+  "historicalMaeRecomputations": 32,
+  "controlStable": true,
+  "controlHashMatches": 16,
+  "experiments": 58,
+  "summaries": [
+    {
+      "id": "lead-min-control",
+      "css": "[data-section=solution-hero]{padding-top:27.6px}[data-section=solution-hero] .lead{font-size:18.4px;font-weight:600;line-height:25.76px;letter-spacing:-.3px;min-height:103.04px}",
+      "pairs": 6,
+      "pass": 5,
+      "mean": 0.14461890119194273,
+      "eligible": false
+    },
+    {
+      "id": "lead-min-gap-20",
+      "css": "[data-section=solution-hero]{padding-top:27.6px}[data-section=solution-hero] .lead{font-size:18.4px;font-weight:600;line-height:25.76px;letter-spacing:-.3px;min-height:103.04px}[data-section=solution-hero]{gap:20px}",
+      "pairs": 6,
+      "pass": 5,
+      "mean": 0.14465138236604644,
+      "eligible": false
+    },
+    {
+      "id": "lead-min-gap-24",
+      "css": "[data-section=solution-hero]{padding-top:27.6px}[data-section=solution-hero] .lead{font-size:18.4px;font-weight:600;line-height:25.76px;letter-spacing:-.3px;min-height:103.04px}[data-section=solution-hero]{gap:24px}",
+      "pairs": 6,
+      "pass": 6,
+      "mean": 0.14457852443309185,
+      "eligible": true
+    },
+    {
+      "id": "lead-min-gap-28",
+      "css": "[data-section=solution-hero]{padding-top:27.6px}[data-section=solution-hero] .lead{font-size:18.4px;font-weight:600;line-height:25.76px;letter-spacing:-.3px;min-height:103.04px}[data-section=solution-hero]{gap:28px}",
+      "pairs": 6,
+      "pass": 6,
+      "mean": 0.14472672103096784,
+      "eligible": true
+    },
+    {
+      "id": "lead-min-gap-36",
+      "css": "[data-section=solution-hero]{padding-top:27.6px}[data-section=solution-hero] .lead{font-size:18.4px;font-weight:600;line-height:25.76px;letter-spacing:-.3px;min-height:103.04px}[data-section=solution-hero]{gap:36px}",
+      "pairs": 6,
+      "pass": 5,
+      "mean": 0.14432768788102865,
+      "eligible": false
+    },
+    {
+      "id": "lead-min-gap-40",
+      "css": "[data-section=solution-hero]{padding-top:27.6px}[data-section=solution-hero] .lead{font-size:18.4px;font-weight:600;line-height:25.76px;letter-spacing:-.3px;min-height:103.04px}[data-section=solution-hero]{gap:40px}",
+      "pairs": 6,
+      "pass": 5,
+      "mean": 0.14407835512379702,
+      "eligible": false
+    },
+    {
+      "id": "lead-min-gap-48",
+      "css": "[data-section=solution-hero]{padding-top:27.6px}[data-section=solution-hero] .lead{font-size:18.4px;font-weight:600;line-height:25.76px;letter-spacing:-.3px;min-height:103.04px}[data-section=solution-hero]{gap:48px}",
+      "pairs": 6,
+      "pass": 5,
+      "mean": 0.14429074628730795,
+      "eligible": false
+    }
+  ],
+  "eligibleCandidate": {
+    "id": "lead-min-gap-24",
+    "css": "[data-section=solution-hero]{padding-top:27.6px}[data-section=solution-hero] .lead{font-size:18.4px;font-weight:600;line-height:25.76px;letter-spacing:-.3px;min-height:103.04px}[data-section=solution-hero]{gap:24px}",
+    "pairs": 6,
+    "pass": 6,
+    "mean": 0.14457852443309185,
+    "eligible": true
+  },
+  "records": [
+    {
+      "path": "/",
+      "viewport": "desktop",
+      "variant": "control",
+      "mae": 0.12288207354958444,
+      "threshold": 0.12288207354958444,
+      "delta": 0,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "71357379713a122ad4e01cdbba46cc4c2fab8a1a5bfe24bf96cbbb8d81a3d7a9",
+      "matchesArchive": true,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.01570978677479222,
+          "mae": 0.14138808097313
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.01246408153796498,
+          "mae": 0.11217673384168482
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.0389044632050351,
+          "mae": 0.2334267792302106
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.021225328814653433,
+          "mae": 0.1273519728879206
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.01181003086419753,
+          "mae": 0.07086018518518518
+        },
+        {
+          "start": 650,
+          "end": 900,
+          "contribution": 0.022768382352941176,
+          "mae": 0.08196617647058824
+        }
+      ]
+    },
+    {
+      "path": "/customer-portals",
+      "viewport": "desktop",
+      "variant": "control",
+      "mae": 0.11959746530299363,
+      "threshold": 0.11959746530299363,
+      "delta": 0,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "d1e56f1d2665e8f30788c9880aa6bf655aca71b0ce83d5b7fc149fa8d88b7190",
+      "matchesArchive": true,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015618383361575082,
+          "mae": 0.14056545025417574
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.009463756757847172,
+          "mae": 0.08517381082062454
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.03365877007181473,
+          "mae": 0.2019526204308884
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.02174156983781167,
+          "mae": 0.13044941902687002
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.015812925643508433,
+          "mae": 0.0948775538610506
+        },
+        {
+          "start": 650,
+          "end": 900,
+          "contribution": 0.023302059630436536,
+          "mae": 0.08388741466957153
+        }
+      ]
+    },
+    {
+      "path": "/internal-tools",
+      "viewport": "desktop",
+      "variant": "control",
+      "mae": 0.12246575385298152,
+      "threshold": 0.12246575385298152,
+      "delta": 0,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "7aa3768a7a7c483e680e487787742736cb1f6e3023cfe61cfd809d84b0ad1be7",
+      "matchesArchive": true,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015584556806261599,
+          "mae": 0.1402610112563544
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.009280338699265714,
+          "mae": 0.08352304829339142
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.03384684095860566,
+          "mae": 0.203081045751634
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.02127175623335754,
+          "mae": 0.12763053740014524
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.0181016329782942,
+          "mae": 0.10860979786976518
+        },
+        {
+          "start": 650,
+          "end": 900,
+          "contribution": 0.024380628177196804,
+          "mae": 0.0877702614379085
+        }
+      ]
+    },
+    {
+      "path": "/partner-apps",
+      "viewport": "desktop",
+      "variant": "control",
+      "mae": 0.12205228556443154,
+      "threshold": 0.12205228556443154,
+      "delta": 0,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "d203586cc0b6288d7a40ca6f4f08ec874297a525b683f26f043f8b43fc4483ae",
+      "matchesArchive": true,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015613393649640926,
+          "mae": 0.14052054284676835
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.009703787420317921,
+          "mae": 0.0873340867828613
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.031909456951504885,
+          "mae": 0.1914567417090293
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.022780848059388365,
+          "mae": 0.1366850883563302
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.018409083756959575,
+          "mae": 0.11045450254175744
+        },
+        {
+          "start": 650,
+          "end": 900,
+          "contribution": 0.023635715726619867,
+          "mae": 0.08508857661583152
+        }
+      ]
+    },
+    {
+      "path": "/pricing",
+      "viewport": "desktop",
+      "variant": "control",
+      "mae": 0.05550109638505608,
+      "threshold": 0.05550109638505608,
+      "delta": 0,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "a577a14fcaf0491ff75796851c7e57a3fc21d8200567005dc4035b8d70522027",
+      "matchesArchive": true,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.010809746429435971,
+          "mae": 0.09728771786492375
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.00673740619704672,
+          "mae": 0.06063665577342048
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.011099651012668441,
+          "mae": 0.06659790607601065
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.008546250907770515,
+          "mae": 0.051277505446623094
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.008448422496570645,
+          "mae": 0.05069053497942387
+        },
+        {
+          "start": 650,
+          "end": 900,
+          "contribution": 0.009859619341563786,
+          "mae": 0.03549462962962963
+        }
+      ]
+    },
+    {
+      "path": "/airtable",
+      "viewport": "desktop",
+      "variant": "control",
+      "mae": 0.11742207697893972,
+      "threshold": 0.11742207697893972,
+      "delta": 0,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "dbfec7bb2e957a74f37d409aaef4e90e9a3fd0e65be73d219fdeeda722c070fb",
+      "matchesArchive": true,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015729971556523843,
+          "mae": 0.1415697440087146
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.009888216130073428,
+          "mae": 0.08899394517066085
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.023194214475913823,
+          "mae": 0.13916528685548293
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.017835324376664245,
+          "mae": 0.10701194625998547
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.02612402162511095,
+          "mae": 0.1567441297506657
+        },
+        {
+          "start": 650,
+          "end": 900,
+          "contribution": 0.024650328814653434,
+          "mae": 0.08874118373275236
+        }
+      ]
+    },
+    {
+      "path": "/google-sheets",
+      "viewport": "desktop",
+      "variant": "control",
+      "mae": 0.11629955720971516,
+      "threshold": 0.11629955720971516,
+      "delta": 0,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "279a83a9292f4642145ea7cd047767cd0c6045ac45b309b1c9f68f931bc59cee",
+      "matchesArchive": true,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.01563110727830227,
+          "mae": 0.1406799655047204
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.009729803114661503,
+          "mae": 0.08756822803195352
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.026595353223593965,
+          "mae": 0.1595721193415638
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.01569776991043331,
+          "mae": 0.09418661946259986
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.022772397724521908,
+          "mae": 0.13663438634713146
+        },
+        {
+          "start": 650,
+          "end": 900,
+          "contribution": 0.025873125958202212,
+          "mae": 0.09314325344952797
+        }
+      ]
+    },
+    {
+      "path": "/data-sources",
+      "viewport": "desktop",
+      "variant": "control",
+      "mae": 0.12037247841523441,
+      "threshold": 0.12037247841523441,
+      "delta": 0,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "fe18b4b51b64ad392c98047c84045a19345c4b8cfff5587222e891c012d3144c",
+      "matchesArchive": true,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.01565569373840071,
+          "mae": 0.14090124364560638
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.009659285483740822,
+          "mae": 0.08693356935366739
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.0325754367384814,
+          "mae": 0.1954526204308884
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.02227875312676511,
+          "mae": 0.13367251876059066
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.017994266924876948,
+          "mae": 0.10796560154926169
+        },
+        {
+          "start": 650,
+          "end": 900,
+          "contribution": 0.022209042402969417,
+          "mae": 0.0799525526506899
+        }
+      ]
+    },
+    {
+      "path": "/",
+      "viewport": "mobile",
+      "variant": "control",
+      "mae": 0.1589099605492134,
+      "threshold": 0.1589099605492134,
+      "delta": 0,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "3507b82d1a956fa1f67f805643e07a462c62544c2f7a4fb83f21f5b39a05e833",
+      "matchesArchive": true,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.01573773447484069,
+          "mae": 0.13282647896765543
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.015157874629578003,
+          "mae": 0.12793246187363835
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.041826380003129375,
+          "mae": 0.2353430981509413
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.03511204198129205,
+          "mae": 0.1975637562147366
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.03414802344966828,
+          "mae": 0.1921395452768002
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.016927906010705006,
+          "mae": 0.07364511687131457
+        }
+      ]
+    },
+    {
+      "path": "/customer-portals",
+      "viewport": "mobile",
+      "variant": "control",
+      "mae": 0.15982704241416257,
+      "threshold": 0.15245835507614153,
+      "delta": 0,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "2c907eec7d5050b25405851d7e45b16c3bede95ce49b601aa116921e97941edd",
+      "matchesArchive": true,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015150106787965722,
+          "mae": 0.1278669012904307
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.010799726298750553,
+          "mae": 0.09114968996145467
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.04718960999557598,
+          "mae": 0.2655202055751075
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.04490160336828862,
+          "mae": 0.2526463549522373
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.023867007085574134,
+          "mae": 0.13429169320149711
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.017918988878007556,
+          "mae": 0.07795683821153802
+        }
+      ]
+    },
+    {
+      "path": "/customer-portals",
+      "viewport": "mobile",
+      "variant": "lead-min-control",
+      "mae": 0.13750650298601233,
+      "threshold": 0.15245835507614153,
+      "delta": -0.022320539428150238,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "6b72e691a06bdc429cb089f607f253ee5172c2daf39633ccacaec6baf965a341",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015150106787965722,
+          "mae": 0.1278669012904307
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.011178444318951706,
+          "mae": 0.0943460700519524
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.040754620396382314,
+          "mae": 0.22931266409697781
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.02949563833310697,
+          "mae": 0.16596212502094854
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.018980697151870833,
+          "mae": 0.10679805597452656
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.021946995997734777,
+          "mae": 0.09548074547468119
+        }
+      ]
+    },
+    {
+      "path": "/customer-portals",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-20",
+      "mae": 0.13651017801700824,
+      "threshold": 0.15245835507614153,
+      "delta": -0.02331686439715433,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "f100a2ed5f3231ddeb4856bb340417cd3a337895c2ae81a42b23259ff61bf0f0",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015150106787965722,
+          "mae": 0.1278669012904307
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.011178444318951706,
+          "mae": 0.0943460700519524
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.040754620396382314,
+          "mae": 0.22931266409697781
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.02949563833310697,
+          "mae": 0.16596212502094854
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.01956419072672209,
+          "mae": 0.1100811798223563
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.020367177453879434,
+          "mae": 0.08860772046945485
+        }
+      ]
+    },
+    {
+      "path": "/customer-portals",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-24",
+      "mae": 0.13616448523752678,
+      "threshold": 0.15245835507614153,
+      "delta": -0.02366255717663579,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "cbb742f978e38c265ce89d54588b8434eadb54388bf88ebe456176cfe56e07d9",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015150106787965722,
+          "mae": 0.1278669012904307
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.011178444318951706,
+          "mae": 0.0943460700519524
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.040754620396382314,
+          "mae": 0.22931266409697781
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.02949563833310697,
+          "mae": 0.16596212502094854
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.018770917772869263,
+          "mae": 0.10561769733534439
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.0208147576282508,
+          "mae": 0.09055492493940039
+        }
+      ]
+    },
+    {
+      "path": "/customer-portals",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-28",
+      "mae": 0.1369368453826218,
+      "threshold": 0.15245835507614153,
+      "delta": -0.02289019703154077,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "a411d5770b9652131990eb526b9fd3314aff26dfb8475269a52581fcde057b6b",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015150106787965722,
+          "mae": 0.1278669012904307
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.011178444318951706,
+          "mae": 0.0943460700519524
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.040754620396382314,
+          "mae": 0.22931266409697781
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.02949563833310697,
+          "mae": 0.16596212502094854
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.018942969904776428,
+          "mae": 0.10658577733087538
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.021415065641438656,
+          "mae": 0.09316657423388776
+        }
+      ]
+    },
+    {
+      "path": "/customer-portals",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-36",
+      "mae": 0.13695190451114622,
+      "threshold": 0.15245835507614153,
+      "delta": -0.022875137903016346,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "643ffd7f520843c2af4141cc276b51a1e4a6ff93d964cdbcb05b146e5a8b0f17",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015150106787965722,
+          "mae": 0.1278669012904307
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.011178444318951706,
+          "mae": 0.0943460700519524
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.040754620396382314,
+          "mae": 0.22931266409697781
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.02949563833310697,
+          "mae": 0.16596212502094854
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.019145140293732432,
+          "mae": 0.10772332271940115
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.02122795438100707,
+          "mae": 0.09235254380190705
+        }
+      ]
+    },
+    {
+      "path": "/customer-portals",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-40",
+      "mae": 0.13515021798406243,
+      "threshold": 0.15245835507614153,
+      "delta": -0.024676824430100136,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "c955ba3535d7ec17df4726042446ddd25c9aa37b40a94cd391301a7223526ba8",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015150106787965722,
+          "mae": 0.1278669012904307
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.011178444318951706,
+          "mae": 0.0943460700519524
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.040754620396382314,
+          "mae": 0.22931266409697781
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.02949563833310697,
+          "mae": 0.16596212502094854
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.019330694808810226,
+          "mae": 0.10876737612423887
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.019240713338845482,
+          "mae": 0.08370702091745148
+        }
+      ]
+    },
+    {
+      "path": "/customer-portals",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-48",
+      "mae": 0.13645141087990265,
+      "threshold": 0.15245835507614153,
+      "delta": -0.023375631534259922,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "b8aa0021d510d4ab3743f341062d6d81368b73a46a3cabb86d9a50bf20740f47",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015150106787965722,
+          "mae": 0.1278669012904307
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.011178444318951706,
+          "mae": 0.0943460700519524
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.040754620396382314,
+          "mae": 0.22931266409697781
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.02949563833310697,
+          "mae": 0.16596212502094854
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.019538417060022857,
+          "mae": 0.10993615999106195
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.020334183983473083,
+          "mae": 0.08846418186624372
+        }
+      ]
+    },
+    {
+      "path": "/internal-tools",
+      "viewport": "mobile",
+      "variant": "control",
+      "mae": 0.15849273690924096,
+      "threshold": 0.1540407271589318,
+      "delta": 0,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "8ae64f5bb404655262d7c413b8638fe74f7e18fe8dd3fd310a201640b70cefdb",
+      "matchesArchive": true,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.014969381360516013,
+          "mae": 0.12634157868275514
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.010166647207349744,
+          "mae": 0.08580650243003184
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.05312137371657862,
+          "mae": 0.2988962627786157
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.03112205201276849,
+          "mae": 0.1751134126585107
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.030384464475627006,
+          "mae": 0.17096325344952795
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.018728818136401076,
+          "mae": 0.08148001292331189
+        }
+      ]
+    },
+    {
+      "path": "/internal-tools",
+      "viewport": "mobile",
+      "variant": "lead-min-control",
+      "mae": 0.15444856664260065,
+      "threshold": 0.1540407271589318,
+      "delta": -0.004044170266640307,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "2e8ed0cb55a1287d66318ca668275c1d9b1f407a09a68e84cf300339c1fe636b",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.014969381360516013,
+          "mae": 0.12634157868275514
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.01032946212065253,
+          "mae": 0.08718066029830736
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.0455835372590321,
+          "mae": 0.25648336964415397
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.03237034336560403,
+          "mae": 0.18213713200379866
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.03301405756939629,
+          "mae": 0.18575909725713646
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.018181784967399688,
+          "mae": 0.07910013666229555
+        }
+      ]
+    },
+    {
+      "path": "/internal-tools",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-20",
+      "mae": 0.153207276672568,
+      "threshold": 0.1540407271589318,
+      "delta": -0.005285460236672951,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "62ca65bcc68572304c1c3975812555da0277bff93b040ee37f4794fefc878cad",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.014969381360516013,
+          "mae": 0.12634157868275514
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.01032946212065253,
+          "mae": 0.08718066029830736
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.0455835372590321,
+          "mae": 0.25648336964415397
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.03237034336560403,
+          "mae": 0.18213713200379866
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.032684226118851155,
+          "mae": 0.18390324562873583
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.017270326447912175,
+          "mae": 0.07513482227854575
+        }
+      ]
+    },
+    {
+      "path": "/internal-tools",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-24",
+      "mae": 0.15322750641958893,
+      "threshold": 0.1540407271589318,
+      "delta": -0.005265230489652023,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "4a8b8b0a5fb9a6cb1b631f6424fdf1bd9e537d8ec05772f2b6ffc93d8adedc79",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.014969381360516013,
+          "mae": 0.12634157868275514
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.01032946212065253,
+          "mae": 0.08718066029830736
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.0455835372590321,
+          "mae": 0.25648336964415397
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.03237034336560403,
+          "mae": 0.18213713200379866
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.03268137473322865,
+          "mae": 0.18388720183229987
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.017293407580555614,
+          "mae": 0.07523523710303577
+        }
+      ]
+    },
+    {
+      "path": "/internal-tools",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-28",
+      "mae": 0.1540036631171284,
+      "threshold": 0.1540407271589318,
+      "delta": -0.004489073792112552,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "3f3089749ac633911244496131c8689dcc5925a4ed36f497a5238a7a783e3f90",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.014969381360516013,
+          "mae": 0.12634157868275514
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.01032946212065253,
+          "mae": 0.08718066029830736
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.0455835372590321,
+          "mae": 0.25648336964415397
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.03237034336560403,
+          "mae": 0.18213713200379866
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.03272814063446904,
+          "mae": 0.18415033796994582
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.018022798376854693,
+          "mae": 0.07840846304157402
+        }
+      ]
+    },
+    {
+      "path": "/internal-tools",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-36",
+      "mae": 0.1542653432742644,
+      "threshold": 0.1540407271589318,
+      "delta": -0.004227393634976567,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "2877bffee92f0ded10817fbb8348ff769c12a1bb310369220b38baf02c062470",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.014969381360516013,
+          "mae": 0.12634157868275514
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.01032946212065253,
+          "mae": 0.08718066029830736
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.0455835372590321,
+          "mae": 0.25648336964415397
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.03237034336560403,
+          "mae": 0.18213713200379866
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.033449009044213954,
+          "mae": 0.1882064242221105
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.017563610124245753,
+          "mae": 0.07641075744774957
+        }
+      ]
+    },
+    {
+      "path": "/internal-tools",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-40",
+      "mae": 0.15438297285941557,
+      "threshold": 0.1540407271589318,
+      "delta": -0.004109764049825382,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "51f0af3675f827aa67a75d8985ebf0a0e40ed5e8593f826a8fb1f938bf28e35d",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.014969381360516013,
+          "mae": 0.12634157868275514
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.01032946212065253,
+          "mae": 0.08718066029830736
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.0455835372590321,
+          "mae": 0.25648336964415397
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.03237034336560403,
+          "mae": 0.18213713200379866
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.0336569139747283,
+          "mae": 0.18937623596447126
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.01747333477888259,
+          "mae": 0.07601801316173663
+        }
+      ]
+    },
+    {
+      "path": "/internal-tools",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-48",
+      "mae": 0.15466178912931072,
+      "threshold": 0.1540407271589318,
+      "delta": -0.0038309477799302327,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "b7831ab92029f964368d5117306a3a5e525eb0c0847917e494c353e20eec9d17",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.014969381360516013,
+          "mae": 0.12634157868275514
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.01032946212065253,
+          "mae": 0.08718066029830736
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.0455835372590321,
+          "mae": 0.25648336964415397
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.03237034336560403,
+          "mae": 0.18213713200379866
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.03381647640220264,
+          "mae": 0.1902740405563935
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.017592588621303425,
+          "mae": 0.07653682884732005
+        }
+      ]
+    },
+    {
+      "path": "/partner-apps",
+      "viewport": "mobile",
+      "variant": "control",
+      "mae": 0.1528288485564761,
+      "threshold": 0.1528288485564761,
+      "delta": 0,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "b6fcf968c3a31ac649d68c3314af5a839467f2af3a6eb3ada810cc2118a3d744",
+      "matchesArchive": true,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015210367129798409,
+          "mae": 0.12837549857549857
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.011016896246893459,
+          "mae": 0.09298260432378079
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.05157244385987068,
+          "mae": 0.2901809507848723
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.024181056632966307,
+          "mae": 0.13605874532149043
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.032522952065745486,
+          "mae": 0.18299581028992792
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.01832513262120176,
+          "mae": 0.07972377284687776
+        }
+      ]
+    },
+    {
+      "path": "/partner-apps",
+      "viewport": "mobile",
+      "variant": "lead-min-control",
+      "mae": 0.14197034717804163,
+      "threshold": 0.1528288485564761,
+      "delta": -0.01085850137843447,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "9eabeaae94d8aa6d8f1fba0b15a6175d2b7825554ceb73e24fc81a6644eec8fd",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015210367129798409,
+          "mae": 0.12837549857549857
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.011225730459073085,
+          "mae": 0.09474516507457684
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.047531136892720385,
+          "mae": 0.26744186358304006
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.018414431029429634,
+          "mae": 0.10361186525892409
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.0303275519305628,
+          "mae": 0.17064302552930005
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.019261129736457307,
+          "mae": 0.08379584277097922
+        }
+      ]
+    },
+    {
+      "path": "/partner-apps",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-20",
+      "mae": 0.14193817179320387,
+      "threshold": 0.1528288485564761,
+      "delta": -0.010890676763272239,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "c5d76b4708436fc6a10894c923ce4a64506d4ecadbd5436f8127c7064f0c4bd4",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015210367129798409,
+          "mae": 0.12837549857549857
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.011225730459073085,
+          "mae": 0.09474516507457684
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.047531136892720385,
+          "mae": 0.26744186358304006
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.018414431029429634,
+          "mae": 0.10361186525892409
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.03150587711083948,
+          "mae": 0.1772730685436568
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.01805062917134286,
+          "mae": 0.07852954134336791
+        }
+      ]
+    },
+    {
+      "path": "/partner-apps",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-24",
+      "mae": 0.14195172977442283,
+      "threshold": 0.1528288485564761,
+      "delta": -0.010877118782053274,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "22fb2b12b5bd45e7330b86e9c59e0a973930ea82eef108a39ff44b8a4dcdfdb4",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015210367129798409,
+          "mae": 0.12837549857549857
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.011225730459073085,
+          "mae": 0.09474516507457684
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.047531136892720385,
+          "mae": 0.26744186358304006
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.018414431029429634,
+          "mae": 0.10361186525892409
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.03147789143607376,
+          "mae": 0.17711560248030836
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.018092172827327554,
+          "mae": 0.07871027766115699
+        }
+      ]
+    },
+    {
+      "path": "/partner-apps",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-28",
+      "mae": 0.1420786442336484,
+      "threshold": 0.1528288485564761,
+      "delta": -0.010750204322827694,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "8a0c48a0d41261a0a172a5a86d66f49238a1a92a044230d2ba4e548e456f8878",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015210367129798409,
+          "mae": 0.12837549857549857
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.011225730459073085,
+          "mae": 0.09474516507457684
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.047531136892720385,
+          "mae": 0.26744186358304006
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.018414431029429634,
+          "mae": 0.10361186525892409
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.03106606477808039,
+          "mae": 0.17479839115133233
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.018630913944546506,
+          "mae": 0.08105407922266625
+        }
+      ]
+    },
+    {
+      "path": "/partner-apps",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-36",
+      "mae": 0.1418265150269611,
+      "threshold": 0.1528288485564761,
+      "delta": -0.011002333529515018,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "38c47eb36c2813a9aa0d671799b79aacde21b1f18cae7033b47881483893aeb8",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015210367129798409,
+          "mae": 0.12837549857549857
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.011225730459073085,
+          "mae": 0.09474516507457684
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.047531136892720385,
+          "mae": 0.26744186358304006
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.018414431029429634,
+          "mae": 0.10361186525892409
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.029591104153412488,
+          "mae": 0.1664992793698676
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.019853745362527073,
+          "mae": 0.0863740262163549
+        }
+      ]
+    },
+    {
+      "path": "/partner-apps",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-40",
+      "mae": 0.1419842030059482,
+      "threshold": 0.1528288485564761,
+      "delta": -0.010844645550527915,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "099ccf6ed618e567770702048bd0bcf2fc84c33b327c0f98a87082261a82db3f",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015210367129798409,
+          "mae": 0.12837549857549857
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.011225730459073085,
+          "mae": 0.09474516507457684
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.047531136892720385,
+          "mae": 0.26744186358304006
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.018414431029429634,
+          "mae": 0.10361186525892409
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.029569635364171187,
+          "mae": 0.16637848164906988
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.02003290213075549,
+          "mae": 0.08715345050699812
+        }
+      ]
+    },
+    {
+      "path": "/partner-apps",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-48",
+      "mae": 0.1423562254326124,
+      "threshold": 0.1528288485564761,
+      "delta": -0.010472623123863711,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "de4a823a78dd81da6a43ae7631e85da382b7a5312535fb6d70d72b73472caf2e",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015210367129798409,
+          "mae": 0.12837549857549857
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.011225730459073085,
+          "mae": 0.09474516507457684
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.047531136892720385,
+          "mae": 0.26744186358304006
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.018414431029429634,
+          "mae": 0.10361186525892409
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.029673738738416743,
+          "mae": 0.16696423663482488
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.020300821183174125,
+          "mae": 0.08831903648762351
+        }
+      ]
+    },
+    {
+      "path": "/pricing",
+      "viewport": "mobile",
+      "variant": "control",
+      "mae": 0.08121881644463189,
+      "threshold": 0.08121881644463189,
+      "delta": 0,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "9908093ee1710d9faa6debe3096a28d023c0b0e895173593834027902e36a712",
+      "matchesArchive": true,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.013172718514229527,
+          "mae": 0.1111777442600972
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.011930125961349826,
+          "mae": 0.10069026311379252
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.021811396329099144,
+          "mae": 0.12272545667839785
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.017041882009821794,
+          "mae": 0.09588898944193062
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.008235429141478765,
+          "mae": 0.04633801463605385
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.009027264488652835,
+          "mae": 0.039273253754757695
+        }
+      ]
+    },
+    {
+      "path": "/airtable",
+      "viewport": "mobile",
+      "variant": "control",
+      "mae": 0.16124771948719538,
+      "threshold": 0.1535486328042782,
+      "delta": 0,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "ff0ed90fa483ae1c5ed13cad213acf60b5fe5a0368f36d0c7013a90bc19fe588",
+      "matchesArchive": true,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.01557602755121573,
+          "mae": 0.13146167253226076
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.011235638825546826,
+          "mae": 0.09482879168761521
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.05104743148930492,
+          "mae": 0.28722688117982237
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.045242101701538556,
+          "mae": 0.2545622255739903
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.021219026922957785,
+          "mae": 0.11939239148650914
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.016927492996631554,
+          "mae": 0.07364332004720119
+        }
+      ]
+    },
+    {
+      "path": "/airtable",
+      "viewport": "mobile",
+      "variant": "lead-min-control",
+      "mae": 0.13674109656825018,
+      "threshold": 0.1535486328042782,
+      "delta": -0.024506622918945203,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "62f330cccb2abe6556c46bd28ece9339158284a19d3c416edb81f2abdea21da8",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.01557602755121573,
+          "mae": 0.13146167253226076
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.011513319306739992,
+          "mae": 0.09717241494888554
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.043976209595111185,
+          "mae": 0.24743947265515892
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.030030662323664834,
+          "mae": 0.16897252667448745
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.019434436795741507,
+          "mae": 0.10935109770403888
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.016210440995776933,
+          "mae": 0.07052377422905015
+        }
+      ]
+    },
+    {
+      "path": "/airtable",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-20",
+      "mae": 0.13687357877488907,
+      "threshold": 0.1535486328042782,
+      "delta": -0.024374140712306314,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "b31fac754221103dfc7d28d4fd31a78814a786885fa0cf57594d1c8536dbee0c",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.01557602755121573,
+          "mae": 0.13146167253226076
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.011513319306739992,
+          "mae": 0.09717241494888554
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.043976209595111185,
+          "mae": 0.24743947265515892
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.030030662323664834,
+          "mae": 0.16897252667448745
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.019361825744596863,
+          "mae": 0.10894253952293168
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.01641553425356046,
+          "mae": 0.07141603561858262
+        }
+      ]
+    },
+    {
+      "path": "/airtable",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-24",
+      "mae": 0.1373614834194706,
+      "threshold": 0.1535486328042782,
+      "delta": -0.023886236067724775,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "57e42f9971762328142643e90e3daefa66d49bab25b28b7eb02822ee74b71d42",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.01557602755121573,
+          "mae": 0.13146167253226076
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.011513319306739992,
+          "mae": 0.09717241494888554
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.043976209595111185,
+          "mae": 0.24743947265515892
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.030030662323664834,
+          "mae": 0.16897252667448745
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.019155271052399572,
+          "mae": 0.1077803251215016
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.017109993590339285,
+          "mae": 0.0744372917023008
+        }
+      ]
+    },
+    {
+      "path": "/airtable",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-28",
+      "mae": 0.1374780486991248,
+      "threshold": 0.1535486328042782,
+      "delta": -0.023769670788070574,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "284983022132d08fbd22bcde7215ab0bcf31d8696697e0560b53ea62c4eab2a5",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.01557602755121573,
+          "mae": 0.13146167253226076
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.011513319306739992,
+          "mae": 0.09717241494888554
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.043976209595111185,
+          "mae": 0.24743947265515892
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.030030662323664834,
+          "mae": 0.16897252667448745
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.0192445138625791,
+          "mae": 0.10828246466677839
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.01713731605981397,
+          "mae": 0.07455615852826283
+        }
+      ]
+    },
+    {
+      "path": "/airtable",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-36",
+      "mae": 0.13624310087789318,
+      "threshold": 0.1535486328042782,
+      "delta": -0.025004618609302198,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "c679515c900361080626a14ee84b51f55b37d8607495dfb9180680204e531339",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.01557602755121573,
+          "mae": 0.13146167253226076
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.011513319306739992,
+          "mae": 0.09717241494888554
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.043976209595111185,
+          "mae": 0.24743947265515892
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.030030662323664834,
+          "mae": 0.16897252667448745
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.019435262823888418,
+          "mae": 0.10935574548907882
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.015711619277273027,
+          "mae": 0.068353642628961
+        }
+      ]
+    },
+    {
+      "path": "/airtable",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-40",
+      "mae": 0.1363139248489123,
+      "threshold": 0.1535486328042782,
+      "delta": -0.024933794638283074,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "6ca2d0bc7259cd3457538928b323d7b7f5a2bc2d5e78bd95ea3fd207d5d04d3e",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.01557602755121573,
+          "mae": 0.13146167253226076
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.011513319306739992,
+          "mae": 0.09717241494888554
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.043976209595111185,
+          "mae": 0.24743947265515892
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.030030662323664834,
+          "mae": 0.16897252667448745
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.01937281827301342,
+          "mae": 0.10900439081615552
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.01584488779916714,
+          "mae": 0.06893342939431478
+        }
+      ]
+    },
+    {
+      "path": "/airtable",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-48",
+      "mae": 0.13575129642734884,
+      "threshold": 0.1535486328042782,
+      "delta": -0.025496423059846535,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "a09eab59a5a7a8d2c7e17d8928aa852750ec3bdef39ff193e3be28af106c1f49",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.01557602755121573,
+          "mae": 0.13146167253226076
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.011513319306739992,
+          "mae": 0.09717241494888554
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.043976209595111185,
+          "mae": 0.24743947265515892
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.030030662323664834,
+          "mae": 0.16897252667448745
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.019333832127252815,
+          "mae": 0.1087850287693425
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.015321245523364285,
+          "mae": 0.0666553155758735
+        }
+      ]
+    },
+    {
+      "path": "/google-sheets",
+      "viewport": "mobile",
+      "variant": "control",
+      "mae": 0.1652146759785455,
+      "threshold": 0.1554343518101533,
+      "delta": 0,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "fbd8f114e8dbd3e0c8be47cc2efc782d47c912b758b018787ce8c25205574cab",
+      "matchesArchive": true,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015620827664318047,
+          "mae": 0.1318397854868443
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.011985505588795246,
+          "mae": 0.10115766716943188
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.049213915079540954,
+          "mae": 0.2769102955142171
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.03528999147761345,
+          "mae": 0.1985650187140383
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.0366731557531669,
+          "mae": 0.20634762303781912
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.016431280415110914,
+          "mae": 0.07148453953790522
+        }
+      ]
+    },
+    {
+      "path": "/google-sheets",
+      "viewport": "mobile",
+      "variant": "lead-min-control",
+      "mae": 0.14212328152389486,
+      "threshold": 0.1554343518101533,
+      "delta": -0.023091394454650638,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "30c0bddaa8aadef01ccd9a83523856574eea35d60e07f2f7791b738206c40cf8",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015620827664318047,
+          "mae": 0.1318397854868443
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.012343711900444546,
+          "mae": 0.10418092843975196
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.048499420588910415,
+          "mae": 0.27289007318026925
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.018733778276571696,
+          "mae": 0.10540872576951009
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.030770175936052715,
+          "mae": 0.1731335232668566
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.016155367157597432,
+          "mae": 0.07028417464439296
+        }
+      ]
+    },
+    {
+      "path": "/google-sheets",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-20",
+      "mae": 0.14222808384503394,
+      "threshold": 0.1554343518101533,
+      "delta": -0.022986592133511563,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "71246fd9290e49f7d3123fb997111d92d19591365ce0b45c5dc27a3b1143c48f",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015620827664318047,
+          "mae": 0.1318397854868443
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.012343711900444546,
+          "mae": 0.10418092843975196
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.048499420588910415,
+          "mae": 0.27289007318026925
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.018733778276571696,
+          "mae": 0.10540872576951009
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.031233506243263702,
+          "mae": 0.1757405284620971
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.01579683917152554,
+          "mae": 0.06872439309673997
+        }
+      ]
+    },
+    {
+      "path": "/google-sheets",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-24",
+      "mae": 0.1424870357265116,
+      "threshold": 0.1554343518101533,
+      "delta": -0.022727640252033887,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "325ae56bab6cde8b225963e5eb3e48cf4d0a381d6c0dfa169ebc70ca9872dfcf",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015620827664318047,
+          "mae": 0.1318397854868443
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.012343711900444546,
+          "mae": 0.10418092843975196
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.048499420588910415,
+          "mae": 0.27289007318026925
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.018733778276571696,
+          "mae": 0.10540872576951009
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.03100335415083115,
+          "mae": 0.17444553935534327
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.016285943145435758,
+          "mae": 0.0708522474986999
+        }
+      ]
+    },
+    {
+      "path": "/google-sheets",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-28",
+      "mae": 0.1425262958912248,
+      "threshold": 0.1554343518101533,
+      "delta": -0.022688380087320686,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "81c83af8a3455571526ba6e3fd83daf1c6bf8cc96cb040ef19443b70588ca003",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015620827664318047,
+          "mae": 0.1318397854868443
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.012343711900444546,
+          "mae": 0.10418092843975196
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.048499420588910415,
+          "mae": 0.27289007318026925
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.018733778276571696,
+          "mae": 0.10540872576951009
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.03090616876231596,
+          "mae": 0.17389870956929782
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.016422388698664137,
+          "mae": 0.07144585598800274
+        }
+      ]
+    },
+    {
+      "path": "/google-sheets",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-36",
+      "mae": 0.14164908576952068,
+      "threshold": 0.1554343518101533,
+      "delta": -0.023565590209024823,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "397fc850e5a24e2500f95536fd51f766c270b52989ef279babf16969bf92466d",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015620827664318047,
+          "mae": 0.1318397854868443
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.012343711900444546,
+          "mae": 0.10418092843975196
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.048499420588910415,
+          "mae": 0.27289007318026925
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.018733778276571696,
+          "mae": 0.10540872576951009
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.030371335393638153,
+          "mae": 0.17088938048153735
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.016080011945637816,
+          "mae": 0.06995634062947587
+        }
+      ]
+    },
+    {
+      "path": "/google-sheets",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-40",
+      "mae": 0.14135321678393883,
+      "threshold": 0.1554343518101533,
+      "delta": -0.023861459194606666,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "6b83a284b1618ad79fd6fb03bd9640bf2f161f18a5c3861c5cc415448c9bfe15",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015620827664318047,
+          "mae": 0.1318397854868443
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.012343711900444546,
+          "mae": 0.10418092843975196
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.048499420588910415,
+          "mae": 0.27289007318026925
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.018733778276571696,
+          "mae": 0.10540872576951009
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.030225878985287963,
+          "mae": 0.17007094575722026
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.01592959936840617,
+          "mae": 0.0693019683862619
+        }
+      ]
+    },
+    {
+      "path": "/google-sheets",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-48",
+      "mae": 0.14091021947726715,
+      "threshold": 0.1554343518101533,
+      "delta": -0.024304456501278354,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "3cfc6714a5a782a7e4de35c5254d61ebfba89ee1b0720a5310e23176b700278f",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015620827664318047,
+          "mae": 0.1318397854868443
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.012343711900444546,
+          "mae": 0.10418092843975196
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.048499420588910415,
+          "mae": 0.27289007318026925
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.018733778276571696,
+          "mae": 0.10540872576951009
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.0301729734709941,
+          "mae": 0.16977326406346013
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.015539507576028346,
+          "mae": 0.06760486801117487
+        }
+      ]
+    },
+    {
+      "path": "/data-sources",
+      "viewport": "mobile",
+      "variant": "control",
+      "mae": 0.1602996655380263,
+      "threshold": 0.15638808867412157,
+      "delta": 0,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "a1cd07086091a3eaddf2cc31573f068f2e7c3f6f9c5694b32624f6182ba586b9",
+      "matchesArchive": true,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015604013225981445,
+          "mae": 0.13169787162728339
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.01187653341402993,
+          "mae": 0.1002379420144126
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.051266587082031745,
+          "mae": 0.28845999664823196
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.03336710120512741,
+          "mae": 0.18774555611418356
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.030748151166327915,
+          "mae": 0.17300959722920506
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.01743727944452784,
+          "mae": 0.07586115387206958
+        }
+      ]
+    },
+    {
+      "path": "/data-sources",
+      "viewport": "mobile",
+      "variant": "lead-min-control",
+      "mae": 0.15492361225285675,
+      "threshold": 0.15638808867412157,
+      "delta": -0.005376053285169546,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "ea7a332c8e021181cbf886f5a5843a9e02f0919efc01e48380d942b46c4da8dd",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015604013225981445,
+          "mae": 0.13169787162728339
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.012346110559101916,
+          "mae": 0.10420117311882018
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.04434345456090647,
+          "mae": 0.2495058376627004
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.03166506226584286,
+          "mae": 0.1781687503491425
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.03412827025734748,
+          "mae": 0.1920284006480085
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.016836701383676572,
+          "mae": 0.07324832973104653
+        }
+      ]
+    },
+    {
+      "path": "/data-sources",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-20",
+      "mae": 0.1571510050935755,
+      "threshold": 0.15638808867412157,
+      "delta": -0.003148660444450807,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "d99d0c34e379abd323a3546216ab5c29127e113005ac49591eac323e3f2c8da2",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015604013225981445,
+          "mae": 0.13169787162728339
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.012346110559101916,
+          "mae": 0.10420117311882018
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.04434345456090647,
+          "mae": 0.2495058376627004
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.03166506226584286,
+          "mae": 0.1781687503491425
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.03513164823591364,
+          "mae": 0.19767407407407409
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.018060716245829153,
+          "mae": 0.07857342531690621
+        }
+      ]
+    },
+    {
+      "path": "/data-sources",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-24",
+      "mae": 0.15627890602103037,
+      "threshold": 0.15638808867412157,
+      "delta": -0.004020759516995931,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "3a7665daf11154b61e0316a965b48e0c0f00001b104abd7571f4ee08b792e90d",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015604013225981445,
+          "mae": 0.13169787162728339
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.012346110559101916,
+          "mae": 0.10420117311882018
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.04434345456090647,
+          "mae": 0.2495058376627004
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.03166506226584286,
+          "mae": 0.1781687503491425
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.0346380527339546,
+          "mae": 0.19489677671638456
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.017682212675243062,
+          "mae": 0.07692673967992343
+        }
+      ]
+    },
+    {
+      "path": "/data-sources",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-28",
+      "mae": 0.15533682886205885,
+      "threshold": 0.15638808867412157,
+      "delta": -0.004962836675967447,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "a151a0a88008d6a52fa59161c3e11de3a2371699222a40ef5aec2ce9b8ef3fe8",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015604013225981445,
+          "mae": 0.13169787162728339
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.012346110559101916,
+          "mae": 0.10420117311882018
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.04434345456090647,
+          "mae": 0.2495058376627004
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.03166506226584286,
+          "mae": 0.1781687503491425
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.03436385507336163,
+          "mae": 0.19335395787944806
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.01701433317686454,
+          "mae": 0.07402111959419419
+        }
+      ]
+    },
+    {
+      "path": "/data-sources",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-36",
+      "mae": 0.15503017782638637,
+      "threshold": 0.15638808867412157,
+      "delta": -0.005269487711639931,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "c58e3266337fee1b1d68a7d90ee622329cf8ac89d2d1afc858de90756c0c6d3d",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015604013225981445,
+          "mae": 0.13169787162728339
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.012346110559101916,
+          "mae": 0.10420117311882018
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.04434345456090647,
+          "mae": 0.2495058376627004
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.03166506226584286,
+          "mae": 0.1781687503491425
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.034025382097587285,
+          "mae": 0.19144948326909111
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.01704615511696638,
+          "mae": 0.07415956143669909
+        }
+      ]
+    },
+    {
+      "path": "/data-sources",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-40",
+      "mae": 0.15528559526050464,
+      "threshold": 0.15638808867412157,
+      "delta": -0.005014070277521654,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "b7f202dde8ab47d8c6df3b90d2ecc6ca65d9a6a2d515b1b9f65198486f59b0f6",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015604013225981445,
+          "mae": 0.13169787162728339
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.012346110559101916,
+          "mae": 0.10420117311882018
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.04434345456090647,
+          "mae": 0.2495058376627004
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.03166506226584286,
+          "mae": 0.1781687503491425
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.03411630873437397,
+          "mae": 0.19196109714541087
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.01721064591429799,
+          "mae": 0.0748751811941624
+        }
+      ]
+    },
+    {
+      "path": "/data-sources",
+      "viewport": "mobile",
+      "variant": "lead-min-gap-48",
+      "mae": 0.1556135363774059,
+      "threshold": 0.15638808867412157,
+      "delta": -0.004686129160620389,
+      "protectedH1": true,
+      "overflow": false,
+      "notice": true,
+      "sha256": "b98edad519a3ffe6b151a7af140518869faa017c25bd247d1bd9e45b1d871ffb",
+      "matchesArchive": false,
+      "regional": [
+        {
+          "start": 0,
+          "end": 100,
+          "contribution": 0.015604013225981445,
+          "mae": 0.13169787162728339
+        },
+        {
+          "start": 100,
+          "end": 200,
+          "contribution": 0.012346110559101916,
+          "mae": 0.10420117311882018
+        },
+        {
+          "start": 200,
+          "end": 350,
+          "contribution": 0.04434345456090647,
+          "mae": 0.2495058376627004
+        },
+        {
+          "start": 350,
+          "end": 500,
+          "contribution": 0.03166506226584286,
+          "mae": 0.1781687503491425
+        },
+        {
+          "start": 500,
+          "end": 650,
+          "contribution": 0.034396221080079455,
+          "mae": 0.19353607061058042
+        },
+        {
+          "start": 650,
+          "end": 844,
+          "contribution": 0.017258674685493754,
+          "mae": 0.07508413110596251
+        }
+      ]
+    }
+  ]
+}

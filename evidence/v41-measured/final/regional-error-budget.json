@@ -1,0 +1,898 @@
+[
+  {
+    "path": "/",
+    "viewport": "desktop",
+    "before": 0.1252096364883402,
+    "calibrated": 0.12288207354958444,
+    "bands": [
+      {
+        "start": 0,
+        "end": 100,
+        "contribution": 0.01570978677479222,
+        "mae": 0.14138808097313,
+        "calibratedContribution": 0.01570978677479222,
+        "delta": 0
+      },
+      {
+        "start": 100,
+        "end": 200,
+        "contribution": 0.01246408153796498,
+        "mae": 0.11217673384168482,
+        "calibratedContribution": 0.01246408153796498,
+        "delta": 0
+      },
+      {
+        "start": 200,
+        "end": 350,
+        "contribution": 0.03802544783345437,
+        "mae": 0.22815268700072622,
+        "calibratedContribution": 0.0389044632050351,
+        "delta": 0.0008790153715807283
+      },
+      {
+        "start": 350,
+        "end": 500,
+        "contribution": 0.02110471233760994,
+        "mae": 0.12662827402565965,
+        "calibratedContribution": 0.021225328814653433,
+        "delta": 0.00012061647704349199
+      },
+      {
+        "start": 500,
+        "end": 650,
+        "contribution": 0.015586813120309852,
+        "mae": 0.09352087872185912,
+        "calibratedContribution": 0.01181003086419753,
+        "delta": -0.0037767822561123217
+      },
+      {
+        "start": 650,
+        "end": 900,
+        "contribution": 0.022318794884208827,
+        "mae": 0.08034766158315178,
+        "calibratedContribution": 0.022768382352941176,
+        "delta": 0.00044958746873234937
+      }
+    ]
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "desktop",
+    "before": 0.1229936607358993,
+    "calibrated": 0.11959746530299363,
+    "bands": [
+      {
+        "start": 0,
+        "end": 100,
+        "contribution": 0.015618383361575082,
+        "mae": 0.14056545025417574,
+        "calibratedContribution": 0.015618383361575082,
+        "delta": 0
+      },
+      {
+        "start": 100,
+        "end": 200,
+        "contribution": 0.009463756757847172,
+        "mae": 0.08517381082062454,
+        "calibratedContribution": 0.009463756757847172,
+        "delta": 0
+      },
+      {
+        "start": 200,
+        "end": 350,
+        "contribution": 0.034600022189945935,
+        "mae": 0.20760013313967562,
+        "calibratedContribution": 0.03365877007181473,
+        "delta": -0.0009412521181312028
+      },
+      {
+        "start": 350,
+        "end": 500,
+        "contribution": 0.023337143952231097,
+        "mae": 0.1400228637133866,
+        "calibratedContribution": 0.02174156983781167,
+        "delta": -0.0015955741144194277
+      },
+      {
+        "start": 500,
+        "end": 650,
+        "contribution": 0.01592059025256193,
+        "mae": 0.09552354151537158,
+        "calibratedContribution": 0.015812925643508433,
+        "delta": -0.00010766460905349898
+      },
+      {
+        "start": 650,
+        "end": 900,
+        "contribution": 0.024053764221738078,
+        "mae": 0.08659355119825708,
+        "calibratedContribution": 0.023302059630436536,
+        "delta": -0.0007517045913015413
+      }
+    ]
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "desktop",
+    "before": 0.12308139473896554,
+    "calibrated": 0.12246575385298152,
+    "bands": [
+      {
+        "start": 0,
+        "end": 100,
+        "contribution": 0.015584556806261599,
+        "mae": 0.1402610112563544,
+        "calibratedContribution": 0.015584556806261599,
+        "delta": 0
+      },
+      {
+        "start": 100,
+        "end": 200,
+        "contribution": 0.009563577221011862,
+        "mae": 0.08607219498910676,
+        "calibratedContribution": 0.009280338699265714,
+        "delta": -0.0002832385217461479
+      },
+      {
+        "start": 200,
+        "end": 350,
+        "contribution": 0.033782537521181315,
+        "mae": 0.20269522512708787,
+        "calibratedContribution": 0.03384684095860566,
+        "delta": 0.00006430343742434841
+      },
+      {
+        "start": 350,
+        "end": 500,
+        "contribution": 0.021606018518518517,
+        "mae": 0.12963611111111112,
+        "calibratedContribution": 0.02127175623335754,
+        "delta": -0.00033426228516097653
+      },
+      {
+        "start": 500,
+        "end": 650,
+        "contribution": 0.01785860465585411,
+        "mae": 0.10715162793512467,
+        "calibratedContribution": 0.0181016329782942,
+        "delta": 0.00024302832244008782
+      },
+      {
+        "start": 650,
+        "end": 900,
+        "contribution": 0.024686100016138142,
+        "mae": 0.08886996005809732,
+        "calibratedContribution": 0.024380628177196804,
+        "delta": -0.00030547183894133814
+      }
+    ]
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "desktop",
+    "before": 0.1278548000887598,
+    "calibrated": 0.12205228556443154,
+    "bands": [
+      {
+        "start": 0,
+        "end": 100,
+        "contribution": 0.015613393649640926,
+        "mae": 0.14052054284676835,
+        "calibratedContribution": 0.015613393649640926,
+        "delta": 0
+      },
+      {
+        "start": 100,
+        "end": 200,
+        "contribution": 0.009703787420317921,
+        "mae": 0.0873340867828613,
+        "calibratedContribution": 0.009703787420317921,
+        "delta": 0
+      },
+      {
+        "start": 200,
+        "end": 350,
+        "contribution": 0.0344685154926168,
+        "mae": 0.2068110929557008,
+        "calibratedContribution": 0.031909456951504885,
+        "delta": -0.002559058541111915
+      },
+      {
+        "start": 350,
+        "end": 500,
+        "contribution": 0.024008616759460987,
+        "mae": 0.14405170055676592,
+        "calibratedContribution": 0.022780848059388365,
+        "delta": -0.001227768700072622
+      },
+      {
+        "start": 500,
+        "end": 650,
+        "contribution": 0.018164297385620917,
+        "mae": 0.10898578431372549,
+        "calibratedContribution": 0.018409083756959575,
+        "delta": 0.00024478637133865805
+      },
+      {
+        "start": 650,
+        "end": 900,
+        "contribution": 0.025896189381102237,
+        "mae": 0.09322628177196805,
+        "calibratedContribution": 0.023635715726619867,
+        "delta": -0.00226047365448237
+      }
+    ]
+  },
+  {
+    "path": "/pricing",
+    "viewport": "desktop",
+    "before": 0.05863192628903413,
+    "calibrated": 0.05550109638505608,
+    "bands": [
+      {
+        "start": 0,
+        "end": 100,
+        "contribution": 0.010809746429435971,
+        "mae": 0.09728771786492375,
+        "calibratedContribution": 0.010809746429435971,
+        "delta": 0
+      },
+      {
+        "start": 100,
+        "end": 200,
+        "contribution": 0.00673740619704672,
+        "mae": 0.06063665577342048,
+        "calibratedContribution": 0.00673740619704672,
+        "delta": 0
+      },
+      {
+        "start": 200,
+        "end": 350,
+        "contribution": 0.013750508351488744,
+        "mae": 0.08250305010893247,
+        "calibratedContribution": 0.011099651012668441,
+        "delta": -0.002650857338820303
+      },
+      {
+        "start": 350,
+        "end": 500,
+        "contribution": 0.009081169813604455,
+        "mae": 0.05448701888162673,
+        "calibratedContribution": 0.008546250907770515,
+        "delta": -0.0005349189058339397
+      },
+      {
+        "start": 500,
+        "end": 650,
+        "contribution": 0.008234645566045348,
+        "mae": 0.04940787339627209,
+        "calibratedContribution": 0.008448422496570645,
+        "delta": 0.0002137769305252963
+      },
+      {
+        "start": 650,
+        "end": 900,
+        "contribution": 0.010018449931412895,
+        "mae": 0.03606641975308642,
+        "calibratedContribution": 0.009859619341563786,
+        "delta": -0.00015883058984910922
+      }
+    ]
+  },
+  {
+    "path": "/airtable",
+    "viewport": "desktop",
+    "before": 0.12209647280722989,
+    "calibrated": 0.11742207697893972,
+    "bands": [
+      {
+        "start": 0,
+        "end": 100,
+        "contribution": 0.015729971556523843,
+        "mae": 0.1415697440087146,
+        "calibratedContribution": 0.015729971556523843,
+        "delta": 0
+      },
+      {
+        "start": 100,
+        "end": 200,
+        "contribution": 0.009888216130073428,
+        "mae": 0.08899394517066085,
+        "calibratedContribution": 0.009888216130073428,
+        "delta": 0
+      },
+      {
+        "start": 200,
+        "end": 350,
+        "contribution": 0.023194214475913823,
+        "mae": 0.13916528685548293,
+        "calibratedContribution": 0.023194214475913823,
+        "delta": 0
+      },
+      {
+        "start": 350,
+        "end": 500,
+        "contribution": 0.022347304930202535,
+        "mae": 0.1340838295812152,
+        "calibratedContribution": 0.017835324376664245,
+        "delta": -0.00451198055353829
+      },
+      {
+        "start": 500,
+        "end": 650,
+        "contribution": 0.02271887456628742,
+        "mae": 0.13631324739772452,
+        "calibratedContribution": 0.02612402162511095,
+        "delta": 0.00340514705882353
+      },
+      {
+        "start": 650,
+        "end": 900,
+        "contribution": 0.028217891148228837,
+        "mae": 0.10158440813362382,
+        "calibratedContribution": 0.024650328814653434,
+        "delta": -0.0035675623335754032
+      }
+    ]
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "desktop",
+    "before": 0.12312080004841443,
+    "calibrated": 0.11629955720971516,
+    "bands": [
+      {
+        "start": 0,
+        "end": 100,
+        "contribution": 0.01563110727830227,
+        "mae": 0.1406799655047204,
+        "calibratedContribution": 0.01563110727830227,
+        "delta": 0
+      },
+      {
+        "start": 100,
+        "end": 200,
+        "contribution": 0.009729803114661503,
+        "mae": 0.08756822803195352,
+        "calibratedContribution": 0.009729803114661503,
+        "delta": 0
+      },
+      {
+        "start": 200,
+        "end": 350,
+        "contribution": 0.026595353223593965,
+        "mae": 0.1595721193415638,
+        "calibratedContribution": 0.026595353223593965,
+        "delta": 0
+      },
+      {
+        "start": 350,
+        "end": 500,
+        "contribution": 0.017878330509158397,
+        "mae": 0.10726998305495038,
+        "calibratedContribution": 0.01569776991043331,
+        "delta": -0.0021805605987250884
+      },
+      {
+        "start": 500,
+        "end": 650,
+        "contribution": 0.02142049443234084,
+        "mae": 0.12852296659404502,
+        "calibratedContribution": 0.022772397724521908,
+        "delta": 0.001351903292181069
+      },
+      {
+        "start": 650,
+        "end": 900,
+        "contribution": 0.03186571149035746,
+        "mae": 0.11471656136528685,
+        "calibratedContribution": 0.025873125958202212,
+        "delta": -0.005992585532155249
+      }
+    ]
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "desktop",
+    "before": 0.1251769385943678,
+    "calibrated": 0.12037247841523441,
+    "bands": [
+      {
+        "start": 0,
+        "end": 100,
+        "contribution": 0.01565569373840071,
+        "mae": 0.14090124364560638,
+        "calibratedContribution": 0.01565569373840071,
+        "delta": 0
+      },
+      {
+        "start": 100,
+        "end": 200,
+        "contribution": 0.009922369482772532,
+        "mae": 0.08930132534495279,
+        "calibratedContribution": 0.009659285483740822,
+        "delta": -0.00026308399903171055
+      },
+      {
+        "start": 200,
+        "end": 350,
+        "contribution": 0.033759976397966594,
+        "mae": 0.20255985838779955,
+        "calibratedContribution": 0.0325754367384814,
+        "delta": -0.001184539659485194
+      },
+      {
+        "start": 350,
+        "end": 500,
+        "contribution": 0.02316487028967966,
+        "mae": 0.13898922173807796,
+        "calibratedContribution": 0.02227875312676511,
+        "delta": -0.0008861171629145487
+      },
+      {
+        "start": 500,
+        "end": 650,
+        "contribution": 0.019976921447591382,
+        "mae": 0.1198615286855483,
+        "calibratedContribution": 0.017994266924876948,
+        "delta": -0.0019826545227144346
+      },
+      {
+        "start": 650,
+        "end": 900,
+        "contribution": 0.022697107237956912,
+        "mae": 0.08170958605664488,
+        "calibratedContribution": 0.022209042402969417,
+        "delta": -0.00048806483498749567
+      }
+    ]
+  },
+  {
+    "path": "/",
+    "viewport": "mobile",
+    "before": 0.16258864513115975,
+    "calibrated": 0.1589099605492134,
+    "bands": [
+      {
+        "start": 0,
+        "end": 100,
+        "contribution": 0.01573773447484069,
+        "mae": 0.13282647896765543,
+        "calibratedContribution": 0.01573773447484069,
+        "delta": 0
+      },
+      {
+        "start": 100,
+        "end": 200,
+        "contribution": 0.015157874629578003,
+        "mae": 0.12793246187363835,
+        "calibratedContribution": 0.015157874629578003,
+        "delta": 0
+      },
+      {
+        "start": 200,
+        "end": 350,
+        "contribution": 0.04900691560295686,
+        "mae": 0.275745578459304,
+        "calibratedContribution": 0.041826380003129375,
+        "delta": -0.007180535599827488
+      },
+      {
+        "start": 350,
+        "end": 500,
+        "contribution": 0.02422406569465393,
+        "mae": 0.13630074297525277,
+        "calibratedContribution": 0.03511204198129205,
+        "delta": 0.01088797628663812
+      },
+      {
+        "start": 500,
+        "end": 650,
+        "contribution": 0.04284465428736407,
+        "mae": 0.24107258812356852,
+        "calibratedContribution": 0.03414802344966828,
+        "delta": -0.008696630837695792
+      },
+      {
+        "start": 650,
+        "end": 844,
+        "contribution": 0.015617400441766207,
+        "mae": 0.06794374212809628,
+        "calibratedContribution": 0.016927906010705006,
+        "delta": 0.0013105055689387989
+      }
+    ]
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "mobile",
+    "before": 0.15245835507614153,
+    "calibrated": 0.15982704241416257,
+    "bands": [
+      {
+        "start": 0,
+        "end": 100,
+        "contribution": 0.015150106787965722,
+        "mae": 0.1278669012904307,
+        "calibratedContribution": 0.015150106787965722,
+        "delta": 0
+      },
+      {
+        "start": 100,
+        "end": 200,
+        "contribution": 0.010799726298750553,
+        "mae": 0.09114968996145467,
+        "calibratedContribution": 0.010799726298750553,
+        "delta": 0
+      },
+      {
+        "start": 200,
+        "end": 350,
+        "contribution": 0.04146483383728993,
+        "mae": 0.23330879839115135,
+        "calibratedContribution": 0.04718960999557598,
+        "delta": 0.005724776158286052
+      },
+      {
+        "start": 350,
+        "end": 500,
+        "contribution": 0.04409445473008339,
+        "mae": 0.24810479861460252,
+        "calibratedContribution": 0.04490160336828862,
+        "delta": 0.0008071486382052323
+      },
+      {
+        "start": 500,
+        "end": 650,
+        "contribution": 0.02419495614505372,
+        "mae": 0.1361369532428356,
+        "calibratedContribution": 0.023867007085574134,
+        "delta": -0.00032794905947958544
+      },
+      {
+        "start": 650,
+        "end": 844,
+        "contribution": 0.016754277276998214,
+        "mae": 0.07288974238034275,
+        "calibratedContribution": 0.017918988878007556,
+        "delta": 0.0011647116010093418
+      }
+    ]
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "mobile",
+    "before": 0.1540407271589318,
+    "calibrated": 0.15849273690924096,
+    "bands": [
+      {
+        "start": 0,
+        "end": 100,
+        "contribution": 0.014969381360516013,
+        "mae": 0.12634157868275514,
+        "calibratedContribution": 0.014969381360516013,
+        "delta": 0
+      },
+      {
+        "start": 100,
+        "end": 200,
+        "contribution": 0.010166647207349744,
+        "mae": 0.08580650243003184,
+        "calibratedContribution": 0.010166647207349744,
+        "delta": 0
+      },
+      {
+        "start": 200,
+        "end": 350,
+        "contribution": 0.0475660484957948,
+        "mae": 0.2676382995363388,
+        "calibratedContribution": 0.05312137371657862,
+        "delta": 0.005555325220783822
+      },
+      {
+        "start": 350,
+        "end": 500,
+        "contribution": 0.03205797764481902,
+        "mae": 0.18037955421484833,
+        "calibratedContribution": 0.03112205201276849,
+        "delta": -0.0009359256320505306
+      },
+      {
+        "start": 500,
+        "end": 650,
+        "contribution": 0.030360875017970083,
+        "mae": 0.170830523434445,
+        "calibratedContribution": 0.030384464475627006,
+        "delta": 0.000023589457656923718
+      },
+      {
+        "start": 650,
+        "end": 844,
+        "contribution": 0.01891979743248213,
+        "mae": 0.08231087130420059,
+        "calibratedContribution": 0.018728818136401076,
+        "delta": -0.00019097929608105288
+      }
+    ]
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "mobile",
+    "before": 0.15933476538020724,
+    "calibrated": 0.1528288485564761,
+    "bands": [
+      {
+        "start": 0,
+        "end": 100,
+        "contribution": 0.015210367129798409,
+        "mae": 0.12837549857549857,
+        "calibratedContribution": 0.015210367129798409,
+        "delta": 0
+      },
+      {
+        "start": 100,
+        "end": 200,
+        "contribution": 0.011016896246893459,
+        "mae": 0.09298260432378079,
+        "calibratedContribution": 0.011016896246893459,
+        "delta": 0
+      },
+      {
+        "start": 200,
+        "end": 350,
+        "contribution": 0.048058758400269415,
+        "mae": 0.2704106139321826,
+        "calibratedContribution": 0.05157244385987068,
+        "delta": 0.0035136854596012623
+      },
+      {
+        "start": 350,
+        "end": 500,
+        "contribution": 0.03430296726784042,
+        "mae": 0.19301136249371542,
+        "calibratedContribution": 0.024181056632966307,
+        "delta": -0.010121910634874113
+      },
+      {
+        "start": 500,
+        "end": 650,
+        "contribution": 0.030281218899841703,
+        "mae": 0.170382325009776,
+        "calibratedContribution": 0.032522952065745486,
+        "delta": 0.002241733165903783
+      },
+      {
+        "start": 650,
+        "end": 844,
+        "contribution": 0.020464557435563847,
+        "mae": 0.0890313735856489,
+        "calibratedContribution": 0.01832513262120176,
+        "delta": -0.0021394248143620856
+      }
+    ]
+  },
+  {
+    "path": "/pricing",
+    "viewport": "mobile",
+    "before": 0.0815420833541826,
+    "calibrated": 0.08121881644463189,
+    "bands": [
+      {
+        "start": 0,
+        "end": 100,
+        "contribution": 0.013172718514229527,
+        "mae": 0.1111777442600972,
+        "calibratedContribution": 0.013172718514229527,
+        "delta": 0
+      },
+      {
+        "start": 100,
+        "end": 200,
+        "contribution": 0.011930125961349826,
+        "mae": 0.10069026311379252,
+        "calibratedContribution": 0.011930125961349826,
+        "delta": 0
+      },
+      {
+        "start": 200,
+        "end": 350,
+        "contribution": 0.023090663737443777,
+        "mae": 0.12992346796268364,
+        "calibratedContribution": 0.021811396329099144,
+        "delta": -0.001279267408344633
+      },
+      {
+        "start": 350,
+        "end": 500,
+        "contribution": 0.014314944675970604,
+        "mae": 0.08054542204346125,
+        "calibratedContribution": 0.017041882009821794,
+        "delta": 0.00272693733385119
+      },
+      {
+        "start": 500,
+        "end": 650,
+        "contribution": 0.009212000918162055,
+        "mae": 0.05183285849952517,
+        "calibratedContribution": 0.008235429141478765,
+        "delta": -0.0009765717766832896
+      },
+      {
+        "start": 650,
+        "end": 844,
+        "contribution": 0.009821629547026815,
+        "mae": 0.04272915122520944,
+        "calibratedContribution": 0.009027264488652835,
+        "delta": -0.0007943650583739793
+      }
+    ]
+  },
+  {
+    "path": "/airtable",
+    "viewport": "mobile",
+    "before": 0.1535486328042782,
+    "calibrated": 0.16124771948719538,
+    "bands": [
+      {
+        "start": 0,
+        "end": 100,
+        "contribution": 0.01557602755121573,
+        "mae": 0.13146167253226076,
+        "calibratedContribution": 0.01557602755121573,
+        "delta": 0
+      },
+      {
+        "start": 100,
+        "end": 200,
+        "contribution": 0.011235638825546826,
+        "mae": 0.09482879168761521,
+        "calibratedContribution": 0.011235638825546826,
+        "delta": 0
+      },
+      {
+        "start": 200,
+        "end": 350,
+        "contribution": 0.0446362259409374,
+        "mae": 0.25115316462767445,
+        "calibratedContribution": 0.05104743148930492,
+        "delta": 0.006411205548367521
+      },
+      {
+        "start": 350,
+        "end": 500,
+        "contribution": 0.04434843455752293,
+        "mae": 0.24953385844366235,
+        "calibratedContribution": 0.045242101701538556,
+        "delta": 0.0008936671440156266
+      },
+      {
+        "start": 500,
+        "end": 650,
+        "contribution": 0.020651005490704404,
+        "mae": 0.11619632422769678,
+        "calibratedContribution": 0.021219026922957785,
+        "delta": 0.0005680214322533808
+      },
+      {
+        "start": 650,
+        "end": 844,
+        "contribution": 0.017101300438350897,
+        "mae": 0.07439947201014514,
+        "calibratedContribution": 0.016927492996631554,
+        "delta": -0.00017380744171934318
+      }
+    ]
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "mobile",
+    "before": 0.1554343518101533,
+    "calibrated": 0.1652146759785455,
+    "bands": [
+      {
+        "start": 0,
+        "end": 100,
+        "contribution": 0.015620827664318047,
+        "mae": 0.1318397854868443,
+        "calibratedContribution": 0.015620827664318047,
+        "delta": 0
+      },
+      {
+        "start": 100,
+        "end": 200,
+        "contribution": 0.011985505588795246,
+        "mae": 0.10115766716943188,
+        "calibratedContribution": 0.011985505588795246,
+        "delta": 0
+      },
+      {
+        "start": 200,
+        "end": 350,
+        "contribution": 0.045740387296004804,
+        "mae": 0.2573659125188537,
+        "calibratedContribution": 0.049213915079540954,
+        "delta": 0.0034735277835361497
+      },
+      {
+        "start": 350,
+        "end": 500,
+        "contribution": 0.0328837000024622,
+        "mae": 0.18502561868052064,
+        "calibratedContribution": 0.03528999147761345,
+        "delta": 0.0024062914751512496
+      },
+      {
+        "start": 500,
+        "end": 650,
+        "contribution": 0.030630029141319914,
+        "mae": 0.1723449639684934,
+        "calibratedContribution": 0.0366731557531669,
+        "delta": 0.006043126611846989
+      },
+      {
+        "start": 650,
+        "end": 844,
+        "contribution": 0.018573902117253106,
+        "mae": 0.08080604838640011,
+        "calibratedContribution": 0.016431280415110914,
+        "delta": -0.0021426217021421924
+      }
+    ]
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "mobile",
+    "before": 0.15638808867412157,
+    "calibrated": 0.1602996655380263,
+    "bands": [
+      {
+        "start": 0,
+        "end": 100,
+        "contribution": 0.015604013225981445,
+        "mae": 0.13169787162728339,
+        "calibratedContribution": 0.015604013225981445,
+        "delta": 0
+      },
+      {
+        "start": 100,
+        "end": 200,
+        "contribution": 0.01187653341402993,
+        "mae": 0.1002379420144126,
+        "calibratedContribution": 0.01187653341402993,
+        "delta": 0
+      },
+      {
+        "start": 200,
+        "end": 350,
+        "contribution": 0.0460592977013384,
+        "mae": 0.2591603150661974,
+        "calibratedContribution": 0.051266587082031745,
+        "delta": 0.005207289380693342
+      },
+      {
+        "start": 350,
+        "end": 500,
+        "contribution": 0.03444863018322734,
+        "mae": 0.1938309591642925,
+        "calibratedContribution": 0.03336710120512741,
+        "delta": -0.0010815289780999257
+      },
+      {
+        "start": 500,
+        "end": 650,
+        "contribution": 0.031236115380246968,
+        "mae": 0.1757552092061896,
+        "calibratedContribution": 0.030748151166327915,
+        "delta": -0.00048796421391905306
+      },
+      {
+        "start": 650,
+        "end": 844,
+        "contribution": 0.017163498769297486,
+        "mae": 0.07467006681075813,
+        "calibratedContribution": 0.01743727944452784,
+        "delta": 0.0002737806752303555
+      }
+    ]
+  }
+]
