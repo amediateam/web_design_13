@@ -1,0 +1,11 @@
+{
+  "baseline": "839b8eea2ec4ace17e61cafea0a2d2457718408e",
+  "historicalTests": 99,
+  "protectedVisual": 16,
+  "h1Matches": 48,
+  "originalMotion": "HOLD",
+  "local": "PENDING_CI",
+  "publicSampling": "PENDING_CI",
+  "deployment": "NOT_RUN",
+  "v6": "NOT_STARTED"
+}

@@ -1,0 +1,73 @@
+[
+  {
+    "id": "M01",
+    "area": "Home tabs",
+    "states": [
+      0,
+      1,
+      2
+    ],
+    "events": [
+      "select",
+      "ArrowLeft",
+      "ArrowRight",
+      "Home",
+      "End"
+    ],
+    "evidence": "V3 artifact 16962572402 confirms pointer selection and URL invariant; keyboard independent local behavior",
+    "originalTiming": "HOLD"
+  },
+  {
+    "id": "M02",
+    "area": "Pricing",
+    "states": [
+      "monthly",
+      "yearly"
+    ],
+    "events": [
+      "select"
+    ],
+    "evidence": "V4 verified rates; original timing HOLD",
+    "originalTiming": "HOLD"
+  },
+  {
+    "id": "M03",
+    "area": "Navigation/menu",
+    "states": [
+      "closed",
+      "open"
+    ],
+    "events": [
+      "toggle",
+      "navigate"
+    ],
+    "evidence": "local baseline only",
+    "originalTiming": "HOLD"
+  },
+  {
+    "id": "M04",
+    "area": "FAQ",
+    "states": [
+      "closed",
+      "open"
+    ],
+    "events": [
+      "native toggle"
+    ],
+    "evidence": "local native details",
+    "originalTiming": "HOLD"
+  },
+  {
+    "id": "M05",
+    "area": "Scroll/reveal",
+    "states": [
+      "native scroll"
+    ],
+    "events": [
+      "anchor",
+      "scroll"
+    ],
+    "evidence": "no new animation until measured",
+    "originalTiming": "HOLD"
+  }
+]
