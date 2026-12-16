@@ -15,7 +15,7 @@ jobs:
       matrix:
         mode: [regression, lighthouse, security]
     env:
-      PLAYWRIGHT_BROWSERS_PATH: ${{ runner.temp }}/v84-browser
+      PLAYWRIGHT_BROWSERS_PATH: ${{ github.workspace }}/historical/v84-browser
       NODE_TLS_REJECT_UNAUTHORIZED: '1'
       PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
     steps:
@@ -30,8 +30,11 @@ jobs:
           test "$(npm config get strict-ssl)" = true
           test "${NODE_TLS_REJECT_UNAUTHORIZED:-1}" != 0
           npm pack playwright-core@1.55.0 --ignore-scripts --pack-destination historical/v84-old
+          git show a16889de8fabcd1d1c770c2bc953f3f4b8da4e87:apps/next/package-lock.json > historical/v84-old/lock.json
+          node -e 'const fs=require("fs"),c=require("crypto"),p="historical/v84-old/",l=JSON.parse(fs.readFileSync(p+"lock.json")),b=fs.readFileSync(p+"playwright-core-1.55.0.tgz");if("sha512-"+c.createHash("sha512").update(b).digest("base64")!==l.packages["node_modules/playwright-core"].integrity)process.exit(1)'
           tar -xOf historical/v84-old/playwright-core-1.55.0.tgz package/browsers.json > historical/v84-old/browsers.json
           (cd apps/next && npm ci --ignore-scripts --no-audit --no-fund)
+          set -o pipefail
           (cd apps/next && npx --no-install playwright install --with-deps chromium) 2>&1 | tee audit-output/v84/install.log
           (cd apps/next && node scripts/v84-browser-integrity.mjs)
       - name: Audit dependency candidate
