@@ -1,0 +1,92 @@
+{
+  "scope": "Two discrepant desktop routes only; no application or baseline changes",
+  "historicalSource": "1682f443ce81576612cbeffbdb24f0b7817d6abe",
+  "currentSource": "9494e0a5fcea1c23df5932cad09e7595e3055eae",
+  "sourceArtifacts": [
+    16973297374,
+    16972823209,
+    16967679017,
+    16961194744
+  ],
+  "archiveHashes": {
+    "16973297374": "d81af1c015249754205e82042e19f75b45594736d7e3a7934eadb90f33e423b2",
+    "16972823209": "20e1837593cfdcc7754d3614e02ef65304ce89e654091afa6b2cacd012b0a0f0",
+    "16967679017": "92955acbe5ffaa8abe04b3e794ae635c2937d666ccbb2fa1bb62103e6e59473b",
+    "16961194744": "48e8c67082253e9a1180f11a0217bf0048a451a5f85668fb51020270d066eefc"
+  },
+  "pixels": [
+    {
+      "path": "/customer-portals",
+      "xy": [
+        163,
+        195
+      ],
+      "archive": [
+        251,
+        252,
+        243
+      ],
+      "production": [
+        251,
+        252,
+        249
+      ],
+      "matchingPriorVariants": [
+        "align-start"
+      ]
+    },
+    {
+      "path": "/google-sheets",
+      "xy": [
+        163,
+        454
+      ],
+      "archive": [
+        251,
+        252,
+        243
+      ],
+      "production": [
+        251,
+        252,
+        249
+      ],
+      "matchingPriorVariants": [
+        "control"
+      ]
+    },
+    {
+      "path": "/google-sheets",
+      "xy": [
+        163,
+        708
+      ],
+      "archive": [
+        251,
+        247,
+        229
+      ],
+      "production": [
+        251,
+        252,
+        249
+      ],
+      "matchingPriorVariants": [
+        "control"
+      ]
+    }
+  ],
+  "trials": 3,
+  "modes": [
+    "incremental",
+    "incremental-repaint",
+    "fresh-injection",
+    "fresh-injection-repaint",
+    "clean-production",
+    "clean-production-repaint"
+  ],
+  "paintProtocol": "viewport +1 CSS px then restore, two RAFs per resize; diagnostic only",
+  "acceptance": "Exact archived candidate gate remains unchanged; a separate clean-render gate can pass against independent historical source, but does not turn 14/16 into 16/16. Provenance requires observed mode-dependent reproduction; browser internal cause remains HOLD unless directly established.",
+  "originalRequests": 0,
+  "status": "PENDING_CI"
+}

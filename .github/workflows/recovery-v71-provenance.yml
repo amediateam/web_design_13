@@ -1,0 +1,62 @@
+name: V7.1 raster provenance and independent clean render
+on:
+  push:
+    branches: [recovery/production-audit]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  provenance:
+    if: contains(github.event.head_commit.message, '[v71-provenance]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 1682f443ce81576612cbeffbdb24f0b7817d6abe
+          path: historical/v7-source
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          name: v4-design-evidence
+          run-id: 49718528343
+          github-token: ${{ github.token }}
+          path: historical/v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: v7-visual-evidence
+          run-id: 49732432998
+          github-token: ${{ github.token }}
+          path: historical/v7
+      - uses: actions/download-artifact@v4
+        with:
+          name: v71-renderer-evidence
+          run-id: 49742908235
+          github-token: ${{ github.token }}
+          path: historical/v71-first
+      - run: npm ci --no-audit --no-fund && npm run build
+        working-directory: historical/v7-source/apps/next
+      - run: npm ci --no-audit --no-fund && npm run build
+        working-directory: apps/next
+      - run: npx playwright install --with-deps chromium
+        working-directory: apps/next
+      - name: Compare historical injection and clean integrated render
+        run: |
+          (cd historical/v7-source/apps/next && exec npm run start -- --hostname 127.0.0.1 --port 4174) >/tmp/v71-old.log 2>&1 &
+          old=$!
+          (cd apps/next && exec npm run start -- --hostname 127.0.0.1 --port 4173) >/tmp/v71-new.log 2>&1 &
+          new=$!
+          trap 'kill "$old" "$new" 2>/dev/null || true' EXIT
+          for port in 4173 4174; do
+            for i in $(seq 1 30); do if curl -fsS http://127.0.0.1:$port/ >/dev/null; then break; fi; sleep 1; done
+          done
+          cd apps/next
+          node scripts/v71-provenance.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v71-raster-provenance
+          path: audit-output/v71-provenance/
