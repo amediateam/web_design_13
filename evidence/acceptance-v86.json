@@ -1,0 +1,37 @@
+{
+  "baseline": "8d1a6e840cadd22694c2a7be1be658fee5f8f8d4",
+  "protectedHead": "a16889de8fabcd1d1c770c2bc953f3f4b8da4e87",
+  "status": "PENDING_CI",
+  "historical": {
+    "tests": 302,
+    "png": 288,
+    "h1": 192,
+    "geometry": 6384,
+    "adaptive": 178,
+    "lighthouse": 68,
+    "rawTraces": 40,
+    "traceEvents": 263768,
+    "lcpMatches": 20,
+    "errorRecovery": 12,
+    "defaultMAE": 0.12526204442820832,
+    "candidateMAE": 0.12000284883896437
+  },
+  "sourceArtifact": 16981062512,
+  "sourceRun": 49760710932,
+  "sourceSHA256": "7a82f2d7c86745e67eccd1cd2befc23b43879bb05625eb975f3a94873ff0926c",
+  "experiment": {
+    "pairsPerCondition": 10,
+    "conditions": [
+      "cpu1-local",
+      "cpu4-local",
+      "cpu4-network"
+    ],
+    "marginMs": 0,
+    "predeclared": "all primary paired medians and conservative median interval upper bounds <=0; no waiver"
+  },
+  "mainPromotion": "NOT_RUN",
+  "viteAdvisories": "HOLD",
+  "originalRequests": 0,
+  "deployment": "NOT_RUN",
+  "v9": "NOT_STARTED"
+}

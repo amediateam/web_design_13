@@ -1,0 +1,60 @@
+name: V8.6 counterbalanced actual throttling variance
+on:
+  push:
+    branches: [recovery/v84-secure-playwright]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  paired:
+    if: contains(github.event.head_commit.message, '[v86-run]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      NODE_TLS_REJECT_UNAUTHORIZED: '1'
+      PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Provision both browsers via fixed downloader; verify exact measured executable hashes
+        run: |
+          mkdir -p historical/v84-old audit-output/v84-closing
+          test "$(npm config get strict-ssl)" = true
+          test "${NODE_TLS_REJECT_UNAUTHORIZED:-1}" = 1
+          npm pack playwright-core@1.55.0 --ignore-scripts --pack-destination historical/v84-old >/dev/null
+          node -e 'const fs=require("fs"),c=require("crypto"),p="historical/v84-old/",l=JSON.parse(fs.readFileSync("evidence/v84-historical-package-lock.json")),b=fs.readFileSync(p+"playwright-core-1.55.0.tgz");if("sha512-"+c.createHash("sha512").update(b).digest("base64")!==l.packages["node_modules/playwright-core"].integrity)process.exit(1)'
+          tar -xOf historical/v84-old/playwright-core-1.55.0.tgz package/browsers.json > historical/v84-old/browsers.json
+          (cd apps/next && npm ci --ignore-scripts --no-audit --no-fund)
+          cp apps/next/node_modules/playwright-core/browsers.json historical/v84-old/supported.json
+          (cd apps/next && PLAYWRIGHT_BROWSERS_PATH="$GITHUB_WORKSPACE/historical/v84-supported" npx --no-install playwright install --with-deps chromium)
+          cp historical/v84-old/browsers.json apps/next/node_modules/playwright-core/browsers.json
+          (cd apps/next && PLAYWRIGHT_BROWSERS_PATH="$GITHUB_WORKSPACE/historical/v84-historical" npx --no-install playwright install chromium)
+          cp historical/v84-old/supported.json apps/next/node_modules/playwright-core/browsers.json
+          echo "5386de944dc312f838d69a974253d23bdb029acc072e28e6b11aa478c8b504d5  historical/v84-supported/chromium-1193/chrome-linux/chrome" | sha256sum -c
+          echo "003728e0b77eb9d52e4d258594bd55ce22ecd245eb6d3b6858fbd844c901ad7d  historical/v84-supported/chromium_headless_shell-1193/chrome-linux/headless_shell" | sha256sum -c
+          echo "2fa605e3639b8cfbe8037d0b8e0324dbf7f9e6ad7beb345374ecd26764e2d92b  historical/v84-historical/chromium-1187/chrome-linux/chrome" | sha256sum -c
+          echo "a6bd350a143a92159c12291f336d2f3cc65ea501e521070d9ebb596c8c90a2a7  historical/v84-historical/chromium_headless_shell-1187/chrome-linux/headless_shell" | sha256sum -c
+          sha256sum historical/v84-*/chromium-*/chrome-linux/chrome historical/v84-*/chromium_headless_shell-*/chrome-linux/headless_shell > audit-output/v84-closing/executable-hashes.txt
+      - run: npm run build
+        working-directory: apps/next
+      - name: Ten same-host pairs per actual throttling condition
+        run: |
+          (cd apps/next && exec npm run start -- --hostname 127.0.0.1 --port 4173) >/tmp/v86.log 2>&1 &
+          app=$!
+          trap 'kill "$app" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do if curl -fsS http://127.0.0.1:4173/ >/dev/null; then break; fi; sleep 1; done
+          export V84_SUPPORTED_EXE="$GITHUB_WORKSPACE/historical/v84-supported/chromium-1193/chrome-linux/chrome"
+          export V84_HISTORICAL_EXE="$GITHUB_WORKSPACE/historical/v84-historical/chromium-1187/chrome-linux/chrome"
+          cd apps/next
+          node scripts/v86-variance.mjs
+          cd ../..
+          python scripts/v86-statistics.py audit-output/v86
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v86-variance-evidence
+          path: |
+            audit-output/v86/
+            audit-output/v84-closing/executable-hashes.txt
