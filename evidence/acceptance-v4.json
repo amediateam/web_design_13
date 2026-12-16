@@ -1,12 +1,79 @@
 {
-  "baseline": "V3 historical 85/85; final CI registry test regression fixed in V4",
-  "lockfile": "PRESERVED",
-  "local": "PENDING_CI",
-  "originalGeometry": "HOLD_PENDING_MEASUREMENT",
-  "originalTypography": "HOLD_PENDING_MEASUREMENT",
-  "originalSectionMapping": "HOLD",
-  "originalVisualParity": "HOLD",
-  "pricing": "HOLD_PENDING_CARD_CONTEXT",
+  "baseline": {
+    "commit": "484be393e6b19acbbf0fb325109ef869ef78a614",
+    "historicalPass": 85,
+    "files": 100,
+    "preservedVite": true,
+    "preservedLockSha256": "6963a22d253d1cdc8149fbd8387f784ad373743571c393c3957240566a1a5cb7",
+    "historicalEvidence": "V3 registers unchanged"
+  },
+  "localMeasured": {
+    "commit": "699a3a74815e2f55d2799885826ae3c997fade30",
+    "status": "PASS",
+    "unit": 11,
+    "browser": 58,
+    "viteUnit": 5,
+    "viteBrowser": 20,
+    "total": 94,
+    "runs": [
+      49718528343,
+      49718528347,
+      49718528499
+    ]
+  },
+  "originalMeasurements": {
+    "status": "PASS_BOUNDED_MEASUREMENT",
+    "run": 49718528343,
+    "artifact": 16961194744,
+    "artifactSha256": "48e8c67082253e9a1180f11a0217bf0048a451a5f85668fb51020270d066eefc",
+    "profiles": 32,
+    "originalProfiles": 16,
+    "localProfiles": 16,
+    "pairs": 16,
+    "png": 32,
+    "styleSamples": 1684,
+    "meanMAE": 0.1314688299487617,
+    "originalSectionsPerEightPages": 54,
+    "localSectionsPerEightPages": 46,
+    "sectionCountGap": 8,
+    "customPropertyEnumeration": "INCOMPLETE"
+  },
+  "pricing": {
+    "status": "VERIFIED_PUBLIC_DISPLAY",
+    "artifact": 16961194744,
+    "monthly": [
+      79,
+      179,
+      349
+    ],
+    "yearly": [
+      59,
+      149,
+      290
+    ],
+    "plans": [
+      "Starter",
+      "Plus",
+      "Pro"
+    ],
+    "unit": "USD per month",
+    "annualBilling": "billed yearly",
+    "payment": "HOLD"
+  },
+  "calibration": {
+    "commit": "ea6390d2a35bedf6e9519b8de98717e95612944d",
+    "run": 49719022867,
+    "status": "PENDING_FINAL_ARTIFACT_INSPECTION",
+    "npmCi": "PASS",
+    "unitStep": "PASS",
+    "build": "PASS",
+    "originalRequests": 0
+  },
   "originalSource": "HOLD",
+  "originalModuleIdentity": "HOLD",
+  "originalSectionMapping": "HOLD",
+  "originalFontIdentity": "HOLD",
+  "originalVisualParity": "HOLD",
+  "originalAPI": "HOLD",
   "deployment": "NOT_RUN"
 }
