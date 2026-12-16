@@ -1,0 +1,79 @@
+name: V8.2 isolated CPU, heap and dependency laboratory
+on:
+  push:
+    branches: [recovery/production-audit]
+permissions:
+  contents: read
+jobs:
+  runtime:
+    if: contains(github.event.head_commit.message, '[v82-run]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [profile, heap]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund && npm run build
+        working-directory: apps/next
+      - run: npx playwright install --with-deps chromium
+        working-directory: apps/next
+      - name: Local-only independent measurements
+        working-directory: apps/next
+        env:
+          MODE: ${{ matrix.mode }}
+        run: |
+          npm run start -- --hostname 127.0.0.1 --port 4173 >/tmp/v82.log 2>&1 &
+          trap 'kill $! 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do if curl -fsS http://127.0.0.1:4173/ >/dev/null; then break; fi; sleep 1; done
+          node --max-old-space-size=4096 scripts/v82-$MODE.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v82-${{ matrix.mode }}-evidence
+          path: audit-output/v82-${{ matrix.mode }}/
+  dependency:
+    if: contains(github.event.head_commit.message, '[v82-run]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Isolated lock remediation without browser download
+        run: |
+          mkdir -p historical/v82-dependency audit-output/v82-dependency
+          cp apps/next/package{,-lock}.json historical/v82-dependency/
+          sha256sum apps/next/package-lock.json > audit-output/v82-dependency/main-lock-before.txt
+          cp historical/v82-dependency/package-lock.json audit-output/v82-dependency/baseline-lock.json
+          cd historical/v82-dependency
+          export PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1
+          set +e
+          npm audit --json > ../../audit-output/v82-dependency/baseline-audit.json
+          echo $? > ../../audit-output/v82-dependency/baseline-audit.exit
+          set -e
+          npm install --package-lock-only --ignore-scripts --save-dev --save-exact @playwright/test@1.55.1
+          cp package-lock.json ../../audit-output/v82-dependency/candidate-lock.json
+          cp package.json ../../audit-output/v82-dependency/candidate-package.json
+          npm ci --ignore-scripts --no-audit --no-fund
+          node -e 'for(const n of ["@playwright/test","playwright","playwright-core"])console.log(n,require(n+"/package.json").version)' > ../../audit-output/v82-dependency/versions.txt
+          set +e
+          npm audit --json > ../../audit-output/v82-dependency/candidate-audit.json
+          echo $? > ../../audit-output/v82-dependency/candidate-audit.exit
+          npm audit --omit=dev --json > ../../audit-output/v82-dependency/candidate-production-audit.json
+          echo $? > ../../audit-output/v82-dependency/candidate-production-audit.exit
+          set -e
+          cd ../..
+          sha256sum apps/next/package-lock.json > audit-output/v82-dependency/main-lock-after.txt
+          cmp audit-output/v82-dependency/main-lock-before.txt audit-output/v82-dependency/main-lock-after.txt
+          git diff --exit-code -- apps/next/package.json apps/next/package-lock.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v82-dependency-evidence
+          path: audit-output/v82-dependency/

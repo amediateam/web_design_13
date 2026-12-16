@@ -1,0 +1,27 @@
+{
+  "baseline": "cec02bd6c7aa77f723ea43c6ecbafd83b321bda5",
+  "status": "PENDING_CI",
+  "protected": {
+    "tests": 151,
+    "png": 32,
+    "h1": 96,
+    "geometry": 1680,
+    "adaptive": 45,
+    "lighthouse": 18,
+    "memoryCycles": 360,
+    "earlyInteraction": 12,
+    "errorRecovery": 6,
+    "defaultMAE": 0.12526204442820832,
+    "candidateMAE": 0.12000284883896437
+  },
+  "sourceArtifacts": [
+    16975527369,
+    16975128521,
+    16976600121,
+    16975612975
+  ],
+  "productionDependencyUpgrade": "NOT_AUTHORIZED",
+  "originalRequests": 0,
+  "deployment": "NOT_RUN",
+  "v9": "NOT_STARTED"
+}
