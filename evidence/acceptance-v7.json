@@ -9,11 +9,53 @@
   "labComparisons": 174,
   "mae": 0.12526204442820832,
   "originalRequests": 0,
-  "archiveAnalysis": "PENDING_CI",
-  "candidateAcceptance": "PENDING_CI",
+  "archiveAnalysis": {
+    "status": "PASS",
+    "run": 49732432998,
+    "artifact": 16967679017,
+    "artifactSha256": "92955acbe5ffaa8abe04b3e794ae635c2937d666ccbb2fa1bb62103e6e59473b",
+    "independentPNGChecks": 46,
+    "independentMAEChecks": 46,
+    "maxMAERecomputeError": 2.7755575615628914e-17,
+    "bandRecords": 96,
+    "tileRecords": 384,
+    "componentROIRecords": 1034,
+    "measuredROI": 713,
+    "outsideViewportROI": 189,
+    "unmappedROI": 132,
+    "geometryRecords": 46,
+    "sectionProfiles": 16
+  },
+  "candidateAcceptance": {
+    "status": "PASS_ARCHIVED_CANDIDATE_ONLY",
+    "selected": "center-stack",
+    "calibration": 2,
+    "routeValidation": 4,
+    "strictMAEPass": 6,
+    "allSolutionH1YDelta": 0,
+    "projectedMeanMAE": 0.12000284915416247,
+    "defaultIntegration": "HOLD_CONFLICT_WITH_EXACT_PNG_AND_V6_GRID_CONTRACT",
+    "independentOriginalHoldout": "HOLD"
+  },
   "defaultIntegration": "UNCHANGED",
   "originalVisualParity": "HOLD",
   "originalHoldout": "HOLD",
   "deployment": "NOT_RUN",
-  "v8": "NOT_STARTED"
+  "v8": "NOT_STARTED",
+  "functional": {
+    "status": "PASS",
+    "nextUnit": 19,
+    "nextBrowser": 90,
+    "viteUnit": 5,
+    "viteBrowser": 20,
+    "total": 134,
+    "runs": [
+      49732432812,
+      49732432906
+    ],
+    "browserUnexpected": 0,
+    "browserFlaky": 0,
+    "browserSkipped": 0
+  },
+  "stageStatus": "PASS_ARCHIVE_LAB__DEFAULT_INTEGRATION_AND_ORIGINAL_PARITY_HOLD"
 }
