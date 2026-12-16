@@ -1,0 +1,54 @@
+name: V6 targeted touch and archived geometry acceptance
+on:
+  push:
+    branches: [recovery/production-audit]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  touch:
+    if: contains(github.event.head_commit.message, '[v6-touch]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          name: v6-responsive-evidence
+          run-id: 49730696496
+          github-token: ${{ github.token }}
+          path: historical/v6
+      - run: npm ci --no-audit --no-fund
+        working-directory: apps/next
+      - run: npm run build
+        working-directory: apps/next
+      - run: npx playwright install --with-deps chromium
+        working-directory: apps/next
+      - name: Retest only failed touch scenarios
+        working-directory: apps/next
+        run: |
+          npm run start -- --hostname 127.0.0.1 --port 4173 >/tmp/v6-touch.log 2>&1 &
+          trap 'kill $! 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do if curl -fsS http://127.0.0.1:4173/ >/dev/null; then break; fi; sleep 1; done
+          node scripts/v6-touch-retest.mjs
+      - run: node scripts/v6-merge-evidence.mjs
+      - name: Preserve full measured JSON registries
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add evidence/v6-measured
+          git commit -m "V6 preserve verified geometry and targeted touch registries"
+          git push origin HEAD:recovery/production-audit
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v6-touch-evidence
+          path: |
+            audit-output/v6-touch/
+            evidence/v6-measured/

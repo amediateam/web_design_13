@@ -7,9 +7,16 @@
   "originalRequests": 0,
   "matrix": {
     "run": 49730696496,
-    "status": "PENDING_FINAL_ARTIFACT_INSPECTION",
-    "plannedProfiles": 168,
-    "plannedScreenshots": 56
+    "artifact": 16968725541,
+    "artifactSha256": "01f3a593406d8731d6900ebb63767c34ed37c951455bdc734208541cfd0b14b1",
+    "status": "PASS_GEOMETRY__TOUCH_TEST_LOCATOR_RETEST",
+    "profiles": 168,
+    "geometryChecks": 1512,
+    "geometryFailures": 0,
+    "screenHashes": 56,
+    "protectedPng": 16,
+    "h1Matches": 48,
+    "originalRequests": 0
   },
   "originalResponsiveParity": "HOLD",
   "deviceCertification": "HOLD",
@@ -42,5 +49,10 @@
     "lockBlob": "a13d05c7f656fc1458455b1c9d71cccec21bddb6",
     "viteChanges": 0
   },
-  "stageStatus": "FUNCTIONAL_PASS_MATRIX_ACCEPTANCE_PENDING"
+  "stageStatus": "PENDING_TARGETED_TOUCH_RETEST",
+  "accessibilityDiagnostics": {
+    "enabledTouchControlObservations": 723,
+    "below24pxEitherDimension": 415,
+    "fullCompliance": "HOLD"
+  }
 }
