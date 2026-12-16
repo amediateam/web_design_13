@@ -1,0 +1,5 @@
+import {Link} from 'react-router-dom';
+import Demo from '../components/demos/Demo.jsx';
+import FAQ from '../components/FAQ.jsx';
+import {Section,Cards} from '../components/Section.jsx';
+export default function Solution({route}){return <><section className="section split"><div><p className="eyebrow">{route.label}</p><h1>{route.title}</h1><p className="lead">{route.description}</p><Link className="primary" to="/pricing">Pricing reference</Link></div><Demo type={route.demo}/></section><Section title="Explore the capabilities"><Cards items={route.features}/></Section><FAQ items={[{q:'Does this example connect to real data?',a:'No. All records in this recovery lab are synthetic.'},{q:'Are permissions enforced?',a:'No production authentication or authorization has been implemented.'},{q:'Can I use this on mobile?',a:'The prototype uses responsive layouts; browser acceptance is tracked separately.'}]}/><Section title="More examples"><Link to="/">Back to overview</Link></Section></>}

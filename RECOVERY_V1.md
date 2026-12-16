@@ -1,0 +1,11 @@
+# V1 — public content discovery and independent reconstruction
+## Findings
+Eight public marketing routes observed (see evidence/routes.json). Direct local HTTP failed DNS. Web-rendered content exposed headings, links, three home use-case controls and billing period controls, but no raw HTML, script URLs, bundle bytes or source maps. robots.txt and sitemap.xml unavailable via the web reader. React/Vite in the original remains a hypothesis; this lab deliberately uses React/Vite as requested.
+## Scope
+Independent code with paraphrased copy, synthetic demo records, neutral visual identity, no third-party media or original source reproduction. No authentication, payment, real data sync, external API calls or credentials. Exact component identifiers, dependencies, environment variables, lazy boundaries, API schemas and visual parity remain HOLD. Source map count and original module count verified: zero; not a claim of absence.
+## Audit method
+Bounded public GETs to the eight observed pages, robots and sitemap; script/link references, same-origin JS imports, standard source map comments/headers and adjacent .map candidate. No guessed directories, login, evasion or private endpoints. Audit records status/type/size/hash and map metadata, not raw bodies or source contents. Stop on 401/403/429; do not claim successful retrieval from HTML fallback. Results remain NOT_RUN until CI evidence.
+## Acceptance
+Local routes: implemented, runtime HOLD until tests execute. Unit/browser/build: NOT_RUN at commit. Original pixel/behavior parity: HOLD. Original JS mapping: HOLD. No public deployment.
+## Sources
+Public route URLs recorded in evidence/routes.json. Pricing page observed monthly 79/179/349 USD; annual rates unknown.

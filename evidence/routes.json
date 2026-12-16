@@ -1,0 +1,58 @@
+[
+  {
+    "id": "R01",
+    "path": "/",
+    "url": "https://www.stackerhq.com/",
+    "status": "VERIFIED_PUBLIC_CONTENT",
+    "rawHttp": "HOLD"
+  },
+  {
+    "id": "R02",
+    "path": "/customer-portals",
+    "url": "https://www.stackerhq.com/customer-portals",
+    "status": "VERIFIED_PUBLIC_CONTENT",
+    "rawHttp": "HOLD"
+  },
+  {
+    "id": "R03",
+    "path": "/internal-tools",
+    "url": "https://www.stackerhq.com/internal-tools",
+    "status": "VERIFIED_PUBLIC_CONTENT",
+    "rawHttp": "HOLD"
+  },
+  {
+    "id": "R04",
+    "path": "/partner-apps",
+    "url": "https://www.stackerhq.com/partner-apps",
+    "status": "VERIFIED_PUBLIC_CONTENT",
+    "rawHttp": "HOLD"
+  },
+  {
+    "id": "R05",
+    "path": "/pricing",
+    "url": "https://www.stackerhq.com/pricing",
+    "status": "VERIFIED_PUBLIC_CONTENT",
+    "rawHttp": "HOLD"
+  },
+  {
+    "id": "R06",
+    "path": "/airtable",
+    "url": "https://www.stackerhq.com/airtable",
+    "status": "VERIFIED_PUBLIC_CONTENT",
+    "rawHttp": "HOLD"
+  },
+  {
+    "id": "R07",
+    "path": "/google-sheets",
+    "url": "https://www.stackerhq.com/google-sheets",
+    "status": "VERIFIED_PUBLIC_CONTENT",
+    "rawHttp": "HOLD"
+  },
+  {
+    "id": "R08",
+    "path": "/data-sources",
+    "url": "https://www.stackerhq.com/data-sources",
+    "status": "VERIFIED_PUBLIC_CONTENT",
+    "rawHttp": "HOLD"
+  }
+]

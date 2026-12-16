@@ -1,0 +1,37 @@
+[
+  {
+    "observed": "Home use-case buttons",
+    "target": "src/components/DemoTabs.jsx",
+    "status": "INFERRED_IMPLEMENTATION"
+  },
+  {
+    "observed": "Portal, orders, partner jobs, connected sources previews",
+    "target": "src/components/demos/Demo.jsx",
+    "status": "INFERRED_IMPLEMENTATION"
+  },
+  {
+    "observed": "Monthly/yearly selector",
+    "target": "src/pages/Pricing.jsx",
+    "status": "INFERRED_IMPLEMENTATION"
+  },
+  {
+    "observed": "Repeated footer links",
+    "target": "src/components/Layout.jsx",
+    "status": "INFERRED_IMPLEMENTATION"
+  },
+  {
+    "observed": "Repeated questions and answers",
+    "target": "src/components/FAQ.jsx",
+    "status": "INFERRED_IMPLEMENTATION"
+  },
+  {
+    "observed": "Source map modules",
+    "target": null,
+    "status": "HOLD"
+  },
+  {
+    "observed": "Original API, authentication, environment variables",
+    "target": null,
+    "status": "HOLD"
+  }
+]
