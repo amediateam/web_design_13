@@ -1,0 +1,229 @@
+{
+  "rows": [
+    {
+      "path": "/",
+      "viewport": "desktop",
+      "sha256": "71357379713a122ad4e01cdbba46cc4c2fab8a1a5bfe24bf96cbbb8d81a3d7a9",
+      "referenceSha256": "71357379713a122ad4e01cdbba46cc4c2fab8a1a5bfe24bf96cbbb8d81a3d7a9",
+      "identical": true,
+      "type": {
+        "size": 72,
+        "weight": "600",
+        "leading": 68.4
+      },
+      "passH1": true,
+      "maeInherited": 0.12288207354958444
+    },
+    {
+      "path": "/customer-portals",
+      "viewport": "desktop",
+      "sha256": "d1e56f1d2665e8f30788c9880aa6bf655aca71b0ce83d5b7fc149fa8d88b7190",
+      "referenceSha256": "d1e56f1d2665e8f30788c9880aa6bf655aca71b0ce83d5b7fc149fa8d88b7190",
+      "identical": true,
+      "type": {
+        "size": 64,
+        "weight": "600",
+        "leading": 64
+      },
+      "passH1": true,
+      "maeInherited": 0.11959746530299363
+    },
+    {
+      "path": "/internal-tools",
+      "viewport": "desktop",
+      "sha256": "7aa3768a7a7c483e680e487787742736cb1f6e3023cfe61cfd809d84b0ad1be7",
+      "referenceSha256": "7aa3768a7a7c483e680e487787742736cb1f6e3023cfe61cfd809d84b0ad1be7",
+      "identical": true,
+      "type": {
+        "size": 64,
+        "weight": "600",
+        "leading": 64
+      },
+      "passH1": true,
+      "maeInherited": 0.12246575385298152
+    },
+    {
+      "path": "/partner-apps",
+      "viewport": "desktop",
+      "sha256": "d203586cc0b6288d7a40ca6f4f08ec874297a525b683f26f043f8b43fc4483ae",
+      "referenceSha256": "d203586cc0b6288d7a40ca6f4f08ec874297a525b683f26f043f8b43fc4483ae",
+      "identical": true,
+      "type": {
+        "size": 64,
+        "weight": "600",
+        "leading": 64
+      },
+      "passH1": true,
+      "maeInherited": 0.12205228556443154
+    },
+    {
+      "path": "/pricing",
+      "viewport": "desktop",
+      "sha256": "a577a14fcaf0491ff75796851c7e57a3fc21d8200567005dc4035b8d70522027",
+      "referenceSha256": "a577a14fcaf0491ff75796851c7e57a3fc21d8200567005dc4035b8d70522027",
+      "identical": true,
+      "type": {
+        "size": 56,
+        "weight": "600",
+        "leading": 53.2
+      },
+      "passH1": true,
+      "maeInherited": 0.05550109638505608
+    },
+    {
+      "path": "/airtable",
+      "viewport": "desktop",
+      "sha256": "dbfec7bb2e957a74f37d409aaef4e90e9a3fd0e65be73d219fdeeda722c070fb",
+      "referenceSha256": "dbfec7bb2e957a74f37d409aaef4e90e9a3fd0e65be73d219fdeeda722c070fb",
+      "identical": true,
+      "type": {
+        "size": 64,
+        "weight": "600",
+        "leading": 64
+      },
+      "passH1": true,
+      "maeInherited": 0.11742207697893972
+    },
+    {
+      "path": "/google-sheets",
+      "viewport": "desktop",
+      "sha256": "279a83a9292f4642145ea7cd047767cd0c6045ac45b309b1c9f68f931bc59cee",
+      "referenceSha256": "279a83a9292f4642145ea7cd047767cd0c6045ac45b309b1c9f68f931bc59cee",
+      "identical": true,
+      "type": {
+        "size": 64,
+        "weight": "600",
+        "leading": 64
+      },
+      "passH1": true,
+      "maeInherited": 0.11629955720971516
+    },
+    {
+      "path": "/data-sources",
+      "viewport": "desktop",
+      "sha256": "fe18b4b51b64ad392c98047c84045a19345c4b8cfff5587222e891c012d3144c",
+      "referenceSha256": "fe18b4b51b64ad392c98047c84045a19345c4b8cfff5587222e891c012d3144c",
+      "identical": true,
+      "type": {
+        "size": 64,
+        "weight": "600",
+        "leading": 64
+      },
+      "passH1": true,
+      "maeInherited": 0.12037247841523441
+    },
+    {
+      "path": "/",
+      "viewport": "mobile",
+      "sha256": "3507b82d1a956fa1f67f805643e07a462c62544c2f7a4fb83f21f5b39a05e833",
+      "referenceSha256": "3507b82d1a956fa1f67f805643e07a462c62544c2f7a4fb83f21f5b39a05e833",
+      "identical": true,
+      "type": {
+        "size": 48,
+        "weight": "600",
+        "leading": 45.6
+      },
+      "passH1": true,
+      "maeInherited": 0.1589099605492134
+    },
+    {
+      "path": "/customer-portals",
+      "viewport": "mobile",
+      "sha256": "cbb742f978e38c265ce89d54588b8434eadb54388bf88ebe456176cfe56e07d9",
+      "referenceSha256": "cbb742f978e38c265ce89d54588b8434eadb54388bf88ebe456176cfe56e07d9",
+      "identical": true,
+      "type": {
+        "size": 41.6,
+        "weight": "600",
+        "leading": 41.6
+      },
+      "passH1": true,
+      "maeInherited": 0.13616448523752678
+    },
+    {
+      "path": "/internal-tools",
+      "viewport": "mobile",
+      "sha256": "4a8b8b0a5fb9a6cb1b631f6424fdf1bd9e537d8ec05772f2b6ffc93d8adedc79",
+      "referenceSha256": "4a8b8b0a5fb9a6cb1b631f6424fdf1bd9e537d8ec05772f2b6ffc93d8adedc79",
+      "identical": true,
+      "type": {
+        "size": 41.6,
+        "weight": "600",
+        "leading": 41.6
+      },
+      "passH1": true,
+      "maeInherited": 0.15322750641958893
+    },
+    {
+      "path": "/partner-apps",
+      "viewport": "mobile",
+      "sha256": "22fb2b12b5bd45e7330b86e9c59e0a973930ea82eef108a39ff44b8a4dcdfdb4",
+      "referenceSha256": "22fb2b12b5bd45e7330b86e9c59e0a973930ea82eef108a39ff44b8a4dcdfdb4",
+      "identical": true,
+      "type": {
+        "size": 41.6,
+        "weight": "600",
+        "leading": 41.6
+      },
+      "passH1": true,
+      "maeInherited": 0.14195172977442283
+    },
+    {
+      "path": "/pricing",
+      "viewport": "mobile",
+      "sha256": "9908093ee1710d9faa6debe3096a28d023c0b0e895173593834027902e36a712",
+      "referenceSha256": "9908093ee1710d9faa6debe3096a28d023c0b0e895173593834027902e36a712",
+      "identical": true,
+      "type": {
+        "size": 36,
+        "weight": "600",
+        "leading": 34.2
+      },
+      "passH1": true,
+      "maeInherited": 0.08121881644463189
+    },
+    {
+      "path": "/airtable",
+      "viewport": "mobile",
+      "sha256": "57e42f9971762328142643e90e3daefa66d49bab25b28b7eb02822ee74b71d42",
+      "referenceSha256": "57e42f9971762328142643e90e3daefa66d49bab25b28b7eb02822ee74b71d42",
+      "identical": true,
+      "type": {
+        "size": 41.6,
+        "weight": "600",
+        "leading": 41.6
+      },
+      "passH1": true,
+      "maeInherited": 0.1373614834194706
+    },
+    {
+      "path": "/google-sheets",
+      "viewport": "mobile",
+      "sha256": "325ae56bab6cde8b225963e5eb3e48cf4d0a381d6c0dfa169ebc70ca9872dfcf",
+      "referenceSha256": "325ae56bab6cde8b225963e5eb3e48cf4d0a381d6c0dfa169ebc70ca9872dfcf",
+      "identical": true,
+      "type": {
+        "size": 41.6,
+        "weight": "600",
+        "leading": 41.6
+      },
+      "passH1": true,
+      "maeInherited": 0.1424870357265116
+    },
+    {
+      "path": "/data-sources",
+      "viewport": "mobile",
+      "sha256": "3a7665daf11154b61e0316a965b48e0c0f00001b104abd7571f4ee08b792e90d",
+      "referenceSha256": "3a7665daf11154b61e0316a965b48e0c0f00001b104abd7571f4ee08b792e90d",
+      "identical": true,
+      "type": {
+        "size": 41.6,
+        "weight": "600",
+        "leading": 41.6
+      },
+      "passH1": true,
+      "maeInherited": 0.15627890602103037
+    }
+  ],
+  "originalRequests": 0
+}

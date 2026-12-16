@@ -1,0 +1,151 @@
+{
+  "rows": [
+    {
+      "trial": 1,
+      "path": "/customer-portals",
+      "viewport": "desktop",
+      "changed": true,
+      "sha256": "b43f66c516c458e2b23b0c74cbb2aa949a0034a9c03f79ed6db4cc249ee537d7",
+      "referenceSha256": "17ef9440fc3568d37af2713f46903b1e940b33fbebaf8224975edb72c2b21a83",
+      "identical": false,
+      "mae": 0.10338235092390866,
+      "expectedMAE": 0.10338234487210522,
+      "threshold": 0.11959746530299363,
+      "h1Match": true,
+      "yDelta": 0,
+      "type": {
+        "size": 64,
+        "weight": "600",
+        "leading": 64,
+        "y": 208,
+        "x": 336,
+        "w": 768,
+        "h": 192
+      },
+      "file": "screens/trial-1-desktop-customer-portals-center-stack.png"
+    },
+    {
+      "trial": 1,
+      "path": "/google-sheets",
+      "viewport": "desktop",
+      "changed": true,
+      "sha256": "1649d85bf7f2b140354d17bc891bdfeb9af2ac21152e1788625e8f5e32edfead",
+      "referenceSha256": "30b8e8f810a630806a63df1b6674f465ecc5d26e0cff147e5b3a974132ed5ae8",
+      "identical": false,
+      "mae": 0.10416910050028241,
+      "expectedMAE": 0.10416911159525538,
+      "threshold": 0.11629955720971516,
+      "h1Match": true,
+      "yDelta": 0,
+      "type": {
+        "size": 64,
+        "weight": "600",
+        "leading": 64,
+        "y": 208,
+        "x": 336,
+        "w": 768,
+        "h": 128
+      },
+      "file": "screens/trial-1-desktop-google-sheets-center-stack.png"
+    },
+    {
+      "trial": 2,
+      "path": "/customer-portals",
+      "viewport": "desktop",
+      "changed": true,
+      "sha256": "b43f66c516c458e2b23b0c74cbb2aa949a0034a9c03f79ed6db4cc249ee537d7",
+      "referenceSha256": "17ef9440fc3568d37af2713f46903b1e940b33fbebaf8224975edb72c2b21a83",
+      "identical": false,
+      "mae": 0.10338235092390866,
+      "expectedMAE": 0.10338234487210522,
+      "threshold": 0.11959746530299363,
+      "h1Match": true,
+      "yDelta": 0,
+      "type": {
+        "size": 64,
+        "weight": "600",
+        "leading": 64,
+        "y": 208,
+        "x": 336,
+        "w": 768,
+        "h": 192
+      },
+      "file": "screens/trial-2-desktop-customer-portals-center-stack.png"
+    },
+    {
+      "trial": 2,
+      "path": "/google-sheets",
+      "viewport": "desktop",
+      "changed": true,
+      "sha256": "1649d85bf7f2b140354d17bc891bdfeb9af2ac21152e1788625e8f5e32edfead",
+      "referenceSha256": "30b8e8f810a630806a63df1b6674f465ecc5d26e0cff147e5b3a974132ed5ae8",
+      "identical": false,
+      "mae": 0.10416910050028241,
+      "expectedMAE": 0.10416911159525538,
+      "threshold": 0.11629955720971516,
+      "h1Match": true,
+      "yDelta": 0,
+      "type": {
+        "size": 64,
+        "weight": "600",
+        "leading": 64,
+        "y": 208,
+        "x": 336,
+        "w": 768,
+        "h": 128
+      },
+      "file": "screens/trial-2-desktop-google-sheets-center-stack.png"
+    },
+    {
+      "trial": 3,
+      "path": "/customer-portals",
+      "viewport": "desktop",
+      "changed": true,
+      "sha256": "b43f66c516c458e2b23b0c74cbb2aa949a0034a9c03f79ed6db4cc249ee537d7",
+      "referenceSha256": "17ef9440fc3568d37af2713f46903b1e940b33fbebaf8224975edb72c2b21a83",
+      "identical": false,
+      "mae": 0.10338235092390866,
+      "expectedMAE": 0.10338234487210522,
+      "threshold": 0.11959746530299363,
+      "h1Match": true,
+      "yDelta": 0,
+      "type": {
+        "size": 64,
+        "weight": "600",
+        "leading": 64,
+        "y": 208,
+        "x": 336,
+        "w": 768,
+        "h": 192
+      },
+      "file": "screens/trial-3-desktop-customer-portals-center-stack.png"
+    },
+    {
+      "trial": 3,
+      "path": "/google-sheets",
+      "viewport": "desktop",
+      "changed": true,
+      "sha256": "1649d85bf7f2b140354d17bc891bdfeb9af2ac21152e1788625e8f5e32edfead",
+      "referenceSha256": "30b8e8f810a630806a63df1b6674f465ecc5d26e0cff147e5b3a974132ed5ae8",
+      "identical": false,
+      "mae": 0.10416910050028241,
+      "expectedMAE": 0.10416911159525538,
+      "threshold": 0.11629955720971516,
+      "h1Match": true,
+      "yDelta": 0,
+      "type": {
+        "size": 64,
+        "weight": "600",
+        "leading": 64,
+        "y": 208,
+        "x": 336,
+        "w": 768,
+        "h": 128
+      },
+      "file": "screens/trial-3-desktop-google-sheets-center-stack.png"
+    }
+  ],
+  "meanMAE": 0.10377572571209553,
+  "blockedExternal": 0,
+  "originalRequests": 0
+}

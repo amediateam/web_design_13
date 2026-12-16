@@ -1,0 +1,31 @@
+{
+  "status": "PARTIAL_ACCEPTANCE",
+  "firstRun": 49742908235,
+  "firstArtifact": 16973297374,
+  "initialCandidateExact": 14,
+  "targetedExact": 0,
+  "targetedTrials": 6,
+  "defaultExact": 16,
+  "strictDesktopGates": 6,
+  "candidateH1": 48,
+  "originalStrict": true,
+  "retestStrict": true,
+  "repeatExact": false,
+  "initialCandidateMAE": 0.12000284883896437,
+  "geometryRecords": 168,
+  "geometryChecks": 1680,
+  "geometryFailures": [],
+  "interactionChecks": 45,
+  "interactionFailures": [],
+  "unchangedScreens": 38,
+  "unchangedScreenFailures": [],
+  "screenHashes": 56,
+  "matrixPass": true,
+  "originalRequests": 0,
+  "accessibility": {
+    "enabledTouchControlObservations": 723,
+    "smallTargets": 415,
+    "smallNonLinks": 0,
+    "fullCompliance": "HOLD"
+  }
+}

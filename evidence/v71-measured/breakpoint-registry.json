@@ -1,0 +1,5840 @@
+[
+  {
+    "profile": "w320",
+    "path": "/",
+    "width": 320,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "splitColumns": [
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "48px",
+      "lineHeight": "45.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w320",
+    "path": "/customer-portals",
+    "width": 320,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w320",
+    "path": "/internal-tools",
+    "width": 320,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w320",
+    "path": "/partner-apps",
+    "width": 320,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w320",
+    "path": "/pricing",
+    "width": 320,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "36px",
+      "lineHeight": "34.2px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w320",
+    "path": "/airtable",
+    "width": 320,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w320",
+    "path": "/google-sheets",
+    "width": 320,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w320",
+    "path": "/data-sources",
+    "width": 320,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w359",
+    "path": "/",
+    "width": 359,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "splitColumns": [
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "48px",
+      "lineHeight": "45.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w359",
+    "path": "/customer-portals",
+    "width": 359,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w359",
+    "path": "/internal-tools",
+    "width": 359,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w359",
+    "path": "/partner-apps",
+    "width": 359,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w359",
+    "path": "/pricing",
+    "width": 359,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "36px",
+      "lineHeight": "34.2px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w359",
+    "path": "/airtable",
+    "width": 359,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w359",
+    "path": "/google-sheets",
+    "width": 359,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w359",
+    "path": "/data-sources",
+    "width": 359,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w360",
+    "path": "/",
+    "width": 360,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "splitColumns": [
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "48px",
+      "lineHeight": "45.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w360",
+    "path": "/customer-portals",
+    "width": 360,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w360",
+    "path": "/internal-tools",
+    "width": 360,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w360",
+    "path": "/partner-apps",
+    "width": 360,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w360",
+    "path": "/pricing",
+    "width": 360,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "36px",
+      "lineHeight": "34.2px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w360",
+    "path": "/airtable",
+    "width": 360,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w360",
+    "path": "/google-sheets",
+    "width": 360,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w360",
+    "path": "/data-sources",
+    "width": 360,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w361",
+    "path": "/",
+    "width": 361,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "splitColumns": [
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "48px",
+      "lineHeight": "45.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w361",
+    "path": "/customer-portals",
+    "width": 361,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w361",
+    "path": "/internal-tools",
+    "width": 361,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w361",
+    "path": "/partner-apps",
+    "width": 361,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w361",
+    "path": "/pricing",
+    "width": 361,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "36px",
+      "lineHeight": "34.2px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w361",
+    "path": "/airtable",
+    "width": 361,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w361",
+    "path": "/google-sheets",
+    "width": 361,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w361",
+    "path": "/data-sources",
+    "width": 361,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w390",
+    "path": "/",
+    "width": 390,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "splitColumns": [
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "48px",
+      "lineHeight": "45.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w390",
+    "path": "/customer-portals",
+    "width": 390,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w390",
+    "path": "/internal-tools",
+    "width": 390,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w390",
+    "path": "/partner-apps",
+    "width": 390,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w390",
+    "path": "/pricing",
+    "width": 390,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "36px",
+      "lineHeight": "34.2px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w390",
+    "path": "/airtable",
+    "width": 390,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w390",
+    "path": "/google-sheets",
+    "width": 390,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w390",
+    "path": "/data-sources",
+    "width": 390,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w519",
+    "path": "/",
+    "width": 519,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "splitColumns": [
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "48px",
+      "lineHeight": "45.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w519",
+    "path": "/customer-portals",
+    "width": 519,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w519",
+    "path": "/internal-tools",
+    "width": 519,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w519",
+    "path": "/partner-apps",
+    "width": 519,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w519",
+    "path": "/pricing",
+    "width": 519,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "36px",
+      "lineHeight": "34.2px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w519",
+    "path": "/airtable",
+    "width": 519,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w519",
+    "path": "/google-sheets",
+    "width": 519,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w519",
+    "path": "/data-sources",
+    "width": 519,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w520",
+    "path": "/",
+    "width": 520,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "splitColumns": [
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "48px",
+      "lineHeight": "45.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w520",
+    "path": "/customer-portals",
+    "width": 520,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w520",
+    "path": "/internal-tools",
+    "width": 520,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w520",
+    "path": "/partner-apps",
+    "width": 520,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w520",
+    "path": "/pricing",
+    "width": 520,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "36px",
+      "lineHeight": "34.2px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w520",
+    "path": "/airtable",
+    "width": 520,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w520",
+    "path": "/google-sheets",
+    "width": 520,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w520",
+    "path": "/data-sources",
+    "width": 520,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w521",
+    "path": "/",
+    "width": 521,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "splitColumns": [
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "48px",
+      "lineHeight": "45.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w521",
+    "path": "/customer-portals",
+    "width": 521,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w521",
+    "path": "/internal-tools",
+    "width": 521,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w521",
+    "path": "/partner-apps",
+    "width": 521,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w521",
+    "path": "/pricing",
+    "width": 521,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "36px",
+      "lineHeight": "34.2px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w521",
+    "path": "/airtable",
+    "width": 521,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w521",
+    "path": "/google-sheets",
+    "width": 521,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w521",
+    "path": "/data-sources",
+    "width": 521,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w768",
+    "path": "/",
+    "width": 768,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "splitColumns": [
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "48px",
+      "lineHeight": "45.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w768",
+    "path": "/customer-portals",
+    "width": 768,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w768",
+    "path": "/internal-tools",
+    "width": 768,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w768",
+    "path": "/partner-apps",
+    "width": 768,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w768",
+    "path": "/pricing",
+    "width": 768,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "36px",
+      "lineHeight": "34.2px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w768",
+    "path": "/airtable",
+    "width": 768,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w768",
+    "path": "/google-sheets",
+    "width": 768,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w768",
+    "path": "/data-sources",
+    "width": 768,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w849",
+    "path": "/",
+    "width": 849,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "splitColumns": [
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "48px",
+      "lineHeight": "45.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w849",
+    "path": "/customer-portals",
+    "width": 849,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w849",
+    "path": "/internal-tools",
+    "width": 849,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w849",
+    "path": "/partner-apps",
+    "width": 849,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w849",
+    "path": "/pricing",
+    "width": 849,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "36px",
+      "lineHeight": "34.2px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w849",
+    "path": "/airtable",
+    "width": 849,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w849",
+    "path": "/google-sheets",
+    "width": 849,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w849",
+    "path": "/data-sources",
+    "width": 849,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w850",
+    "path": "/",
+    "width": 850,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "splitColumns": [
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "48px",
+      "lineHeight": "45.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w850",
+    "path": "/customer-portals",
+    "width": 850,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w850",
+    "path": "/internal-tools",
+    "width": 850,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w850",
+    "path": "/partner-apps",
+    "width": 850,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w850",
+    "path": "/pricing",
+    "width": 850,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "36px",
+      "lineHeight": "34.2px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w850",
+    "path": "/airtable",
+    "width": 850,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w850",
+    "path": "/google-sheets",
+    "width": 850,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w850",
+    "path": "/data-sources",
+    "width": 850,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w851",
+    "path": "/",
+    "width": 851,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "splitColumns": [
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "48px",
+      "lineHeight": "45.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w851",
+    "path": "/customer-portals",
+    "width": 851,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w851",
+    "path": "/internal-tools",
+    "width": 851,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w851",
+    "path": "/partner-apps",
+    "width": 851,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w851",
+    "path": "/pricing",
+    "width": 851,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "36px",
+      "lineHeight": "34.2px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w851",
+    "path": "/airtable",
+    "width": 851,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w851",
+    "path": "/google-sheets",
+    "width": 851,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w851",
+    "path": "/data-sources",
+    "width": 851,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w1024",
+    "path": "/",
+    "width": 1024,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "splitColumns": [
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "51.2px",
+      "lineHeight": "48.64px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w1024",
+    "path": "/customer-portals",
+    "width": 1024,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "45.568px",
+      "lineHeight": "45.568px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w1024",
+    "path": "/internal-tools",
+    "width": 1024,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "45.568px",
+      "lineHeight": "45.568px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w1024",
+    "path": "/partner-apps",
+    "width": 1024,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "45.568px",
+      "lineHeight": "45.568px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w1024",
+    "path": "/pricing",
+    "width": 1024,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "39.8336px",
+      "lineHeight": "37.8419px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w1024",
+    "path": "/airtable",
+    "width": 1024,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "45.568px",
+      "lineHeight": "45.568px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w1024",
+    "path": "/google-sheets",
+    "width": 1024,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "45.568px",
+      "lineHeight": "45.568px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w1024",
+    "path": "/data-sources",
+    "width": 1024,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "45.568px",
+      "lineHeight": "45.568px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w1440",
+    "path": "/",
+    "width": 1440,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "splitColumns": [
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "72px",
+      "lineHeight": "68.4px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w1440",
+    "path": "/customer-portals",
+    "width": 1440,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "64px",
+      "lineHeight": "64px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w1440",
+    "path": "/internal-tools",
+    "width": 1440,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "64px",
+      "lineHeight": "64px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w1440",
+    "path": "/partner-apps",
+    "width": 1440,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "64px",
+      "lineHeight": "64px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w1440",
+    "path": "/pricing",
+    "width": 1440,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "56px",
+      "lineHeight": "53.2px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w1440",
+    "path": "/airtable",
+    "width": 1440,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "64px",
+      "lineHeight": "64px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w1440",
+    "path": "/google-sheets",
+    "width": 1440,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "64px",
+      "lineHeight": "64px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w1440",
+    "path": "/data-sources",
+    "width": 1440,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "64px",
+      "lineHeight": "64px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w1920",
+    "path": "/",
+    "width": 1920,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "splitColumns": [
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "72px",
+      "lineHeight": "68.4px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w1920",
+    "path": "/customer-portals",
+    "width": 1920,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "64px",
+      "lineHeight": "64px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w1920",
+    "path": "/internal-tools",
+    "width": 1920,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "64px",
+      "lineHeight": "64px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w1920",
+    "path": "/partner-apps",
+    "width": 1920,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "64px",
+      "lineHeight": "64px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w1920",
+    "path": "/pricing",
+    "width": 1920,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "56px",
+      "lineHeight": "53.2px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w1920",
+    "path": "/airtable",
+    "width": 1920,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "64px",
+      "lineHeight": "64px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w1920",
+    "path": "/google-sheets",
+    "width": 1920,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "64px",
+      "lineHeight": "64px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "w1920",
+    "path": "/data-sources",
+    "width": 1920,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "64px",
+      "lineHeight": "64px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "phone-portrait",
+    "path": "/",
+    "width": 390,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "splitColumns": [
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "48px",
+      "lineHeight": "45.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "phone-portrait",
+    "path": "/customer-portals",
+    "width": 390,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "phone-portrait",
+    "path": "/internal-tools",
+    "width": 390,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "phone-portrait",
+    "path": "/partner-apps",
+    "width": 390,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "phone-portrait",
+    "path": "/pricing",
+    "width": 390,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "36px",
+      "lineHeight": "34.2px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "phone-portrait",
+    "path": "/airtable",
+    "width": 390,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "phone-portrait",
+    "path": "/google-sheets",
+    "width": 390,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "phone-portrait",
+    "path": "/data-sources",
+    "width": 390,
+    "media": {
+      "small": false,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "phone-landscape",
+    "path": "/",
+    "width": 844,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "splitColumns": [
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "48px",
+      "lineHeight": "45.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "phone-landscape",
+    "path": "/customer-portals",
+    "width": 844,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "phone-landscape",
+    "path": "/internal-tools",
+    "width": 844,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "phone-landscape",
+    "path": "/partner-apps",
+    "width": 844,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "phone-landscape",
+    "path": "/pricing",
+    "width": 844,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "36px",
+      "lineHeight": "34.2px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "phone-landscape",
+    "path": "/airtable",
+    "width": 844,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "phone-landscape",
+    "path": "/google-sheets",
+    "width": 844,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "phone-landscape",
+    "path": "/data-sources",
+    "width": 844,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "tablet-portrait",
+    "path": "/",
+    "width": 768,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "splitColumns": [
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "48px",
+      "lineHeight": "45.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "tablet-portrait",
+    "path": "/customer-portals",
+    "width": 768,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "tablet-portrait",
+    "path": "/internal-tools",
+    "width": 768,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "tablet-portrait",
+    "path": "/partner-apps",
+    "width": 768,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "tablet-portrait",
+    "path": "/pricing",
+    "width": 768,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "36px",
+      "lineHeight": "34.2px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "tablet-portrait",
+    "path": "/airtable",
+    "width": 768,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "tablet-portrait",
+    "path": "/google-sheets",
+    "width": 768,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "tablet-portrait",
+    "path": "/data-sources",
+    "width": 768,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      2,
+      2
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "tablet-landscape",
+    "path": "/",
+    "width": 1024,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "splitColumns": [
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "51.2px",
+      "lineHeight": "48.64px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "tablet-landscape",
+    "path": "/customer-portals",
+    "width": 1024,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "45.568px",
+      "lineHeight": "45.568px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "tablet-landscape",
+    "path": "/internal-tools",
+    "width": 1024,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "45.568px",
+      "lineHeight": "45.568px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "tablet-landscape",
+    "path": "/partner-apps",
+    "width": 1024,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "45.568px",
+      "lineHeight": "45.568px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "tablet-landscape",
+    "path": "/pricing",
+    "width": 1024,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "39.8336px",
+      "lineHeight": "37.8419px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "tablet-landscape",
+    "path": "/airtable",
+    "width": 1024,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "45.568px",
+      "lineHeight": "45.568px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "tablet-landscape",
+    "path": "/google-sheets",
+    "width": 1024,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "45.568px",
+      "lineHeight": "45.568px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "tablet-landscape",
+    "path": "/data-sources",
+    "width": 1024,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "45.568px",
+      "lineHeight": "45.568px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "phone-small",
+    "path": "/",
+    "width": 320,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "splitColumns": [
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "48px",
+      "lineHeight": "45.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "phone-small",
+    "path": "/customer-portals",
+    "width": 320,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "phone-small",
+    "path": "/internal-tools",
+    "width": 320,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "phone-small",
+    "path": "/partner-apps",
+    "width": 320,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "phone-small",
+    "path": "/pricing",
+    "width": 320,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "36px",
+      "lineHeight": "34.2px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "phone-small",
+    "path": "/airtable",
+    "width": 320,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "phone-small",
+    "path": "/google-sheets",
+    "width": 320,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "phone-small",
+    "path": "/data-sources",
+    "width": 320,
+    "media": {
+      "small": true,
+      "mobile": true,
+      "compact": true,
+      "reduced": true,
+      "coarse": true,
+      "hover": false,
+      "scroll": "auto"
+    },
+    "menuVisible": true,
+    "cardColumns": [
+      1,
+      1
+    ],
+    "splitColumns": [
+      1,
+      1
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "41.6px",
+      "lineHeight": "41.6px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "desktop-dpr2",
+    "path": "/",
+    "width": 1440,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "splitColumns": [
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "72px",
+      "lineHeight": "68.4px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "desktop-dpr2",
+    "path": "/customer-portals",
+    "width": 1440,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "64px",
+      "lineHeight": "64px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "desktop-dpr2",
+    "path": "/internal-tools",
+    "width": 1440,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "64px",
+      "lineHeight": "64px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "desktop-dpr2",
+    "path": "/partner-apps",
+    "width": 1440,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "64px",
+      "lineHeight": "64px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "desktop-dpr2",
+    "path": "/pricing",
+    "width": 1440,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "56px",
+      "lineHeight": "53.2px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "desktop-dpr2",
+    "path": "/airtable",
+    "width": 1440,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "64px",
+      "lineHeight": "64px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "desktop-dpr2",
+    "path": "/google-sheets",
+    "width": 1440,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "64px",
+      "lineHeight": "64px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  },
+  {
+    "profile": "desktop-dpr2",
+    "path": "/data-sources",
+    "width": 1440,
+    "media": {
+      "small": false,
+      "mobile": false,
+      "compact": false,
+      "reduced": true,
+      "coarse": false,
+      "hover": true,
+      "scroll": "auto"
+    },
+    "menuVisible": false,
+    "cardColumns": [
+      3,
+      3
+    ],
+    "splitColumns": [
+      1,
+      2
+    ],
+    "h1": {
+      "display": "block",
+      "grid": "none",
+      "gap": "normal",
+      "padding": "0px",
+      "fontSize": "64px",
+      "lineHeight": "64px",
+      "fontWeight": "600",
+      "overflowX": "visible",
+      "animation": "none",
+      "transition": "0s"
+    }
+  }
+]

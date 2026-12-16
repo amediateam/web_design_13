@@ -1,0 +1,16 @@
+{
+  "profiles": 21,
+  "routes": 8,
+  "geometryRecords": 168,
+  "geometryChecks": 1680,
+  "geometryFailures": [],
+  "errors": [],
+  "interactionChecks": 45,
+  "interactionFailures": [],
+  "screens": 56,
+  "unchangedScreens": 38,
+  "unchangedScreenFailures": [],
+  "originalRequests": 0,
+  "blockedExternal": 0,
+  "scope": "Local Chromium CSS viewport/DPR/touch emulation; not physical-device certification. Original responsive parity outside archived endpoints HOLD."
+}
