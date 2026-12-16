@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from './RendererLink.jsx';
 import {Section,Cards} from './Section.jsx';
 import {routes} from '../config/routes.js';
 export function SourceOverview(){return <Section sectionKey="home-sources" title="Explore example data sources"><div className="cards">{routes.filter(r=>['/airtable','/google-sheets','/data-sources'].includes(r.path)).map(r=><article className="card" key={r.path}><h3>{r.label}</h3><p>{r.description}</p><Link href={r.path}>Explore {r.label}</Link></article>)}</div></Section>}

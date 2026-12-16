@@ -1,0 +1,8 @@
+/* V7.1 opt-in archive candidate only. No change to canonical routes. */
+[data-renderer="center-stack"]{display:contents}
+@media (min-width:851px){
+ :where([data-renderer="center-stack"]) [data-section=solution-hero]{grid-template-columns:minmax(0,1fr);align-items:start;justify-items:center;padding-top:calc(var(--ds-section-y) - 9.921875px);text-align:center}
+ :where([data-renderer="center-stack"]) [data-section=solution-hero]>div:first-child{width:min(768px,100%)}
+ :where([data-renderer="center-stack"]) [data-section=solution-hero] h1,:where([data-renderer="center-stack"]) [data-section=solution-hero] .lead{margin-inline:auto}
+ :where([data-renderer="center-stack"]) [data-section=solution-hero]>.demo,:where([data-renderer="center-stack"]) [data-section=solution-hero]>.sync{width:100%;max-width:920px}
+}

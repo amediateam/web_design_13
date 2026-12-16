@@ -1,0 +1,24 @@
+{
+  "baseline": "6ccfe2f101701bb27accf888f529ed5ad3e7452e",
+  "historicalTests": 134,
+  "geometryChecks": 1512,
+  "adaptiveChecks": 44,
+  "protectedPNG": 16,
+  "h1Matches": 48,
+  "componentROI": 1034,
+  "visualRegions": 384,
+  "verifiedComparisons": 46,
+  "defaultMAE": 0.12526204442820832,
+  "expectedCandidateMAE": 0.12000284915416247,
+  "renderer": {
+    "prefix": "/lab/center-stack",
+    "default": "canonical",
+    "scope": "solution hero >=851px",
+    "status": "PENDING_CI"
+  },
+  "originalRequests": 0,
+  "originalParity": "HOLD",
+  "independentHoldout": "HOLD",
+  "deployment": "NOT_RUN",
+  "v8": "NOT_STARTED"
+}

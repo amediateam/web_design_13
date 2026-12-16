@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '../components/RendererLink.jsx';
 import HomeHero from '../components/home/HomeHero.jsx';
 import {SourceOverview,AccessOverview} from '../components/ContentSections.jsx';
 import DemoTabs from '../components/DemoTabs.jsx';

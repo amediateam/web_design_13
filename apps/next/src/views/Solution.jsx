@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '../components/RendererLink.jsx';
 import SolutionHero from '../components/solution/SolutionHero.jsx';
 import {SolutionWorkflow,SolutionScope} from '../components/ContentSections.jsx';
 import FAQ from '../components/FAQ.jsx';

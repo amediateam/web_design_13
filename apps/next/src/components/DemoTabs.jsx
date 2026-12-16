@@ -1,6 +1,6 @@
 'use client';
 import {useId,useRef} from 'react';
-import Link from 'next/link';
+import Link from './RendererLink.jsx';
 import {solutionTabs} from '../config/routes.js';
 import {useSelection} from '../hooks/useSelection.js';
 import {tabKey} from '../utils/interactionState.js';
