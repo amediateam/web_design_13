@@ -1,0 +1,12 @@
+{
+  "baseline": "V3 historical 85/85; final CI registry test regression fixed in V4",
+  "lockfile": "PRESERVED",
+  "local": "PENDING_CI",
+  "originalGeometry": "HOLD_PENDING_MEASUREMENT",
+  "originalTypography": "HOLD_PENDING_MEASUREMENT",
+  "originalSectionMapping": "HOLD",
+  "originalVisualParity": "HOLD",
+  "pricing": "HOLD_PENDING_CARD_CONTEXT",
+  "originalSource": "HOLD",
+  "deployment": "NOT_RUN"
+}

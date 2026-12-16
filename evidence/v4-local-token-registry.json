@@ -1,0 +1,128 @@
+[
+  {
+    "name": "--ds-font",
+    "value": "system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif",
+    "source": "V3 local values; refactor only",
+    "originalMapping": "HOLD"
+  },
+  {
+    "name": "--ds-ink",
+    "value": "#18251f",
+    "source": "V3 local values; refactor only",
+    "originalMapping": "HOLD"
+  },
+  {
+    "name": "--ds-page",
+    "value": "#fbfcf9",
+    "source": "V3 local values; refactor only",
+    "originalMapping": "HOLD"
+  },
+  {
+    "name": "--accent",
+    "value": "#155b46",
+    "source": "V3 local values; refactor only",
+    "originalMapping": "HOLD"
+  },
+  {
+    "name": "--line",
+    "value": "#dce4dd",
+    "source": "V3 local values; refactor only",
+    "originalMapping": "HOLD"
+  },
+  {
+    "name": "--surface",
+    "value": "#fff",
+    "source": "V3 local values; refactor only",
+    "originalMapping": "HOLD"
+  },
+  {
+    "name": "--muted",
+    "value": "#52645c",
+    "source": "V3 local values; refactor only",
+    "originalMapping": "HOLD"
+  },
+  {
+    "name": "--ds-focus",
+    "value": "#137b66",
+    "source": "V3 local values; refactor only",
+    "originalMapping": "HOLD"
+  },
+  {
+    "name": "--ds-header-width",
+    "value": "1220px",
+    "source": "V3 local values; refactor only",
+    "originalMapping": "HOLD"
+  },
+  {
+    "name": "--ds-content-width",
+    "value": "1160px",
+    "source": "V3 local values; refactor only",
+    "originalMapping": "HOLD"
+  },
+  {
+    "name": "--ds-gutter",
+    "value": "1.5rem",
+    "source": "V3 local values; refactor only",
+    "originalMapping": "HOLD"
+  },
+  {
+    "name": "--ds-section-y",
+    "value": "clamp(2.5rem,6vw,6rem)",
+    "source": "V3 local values; refactor only",
+    "originalMapping": "HOLD"
+  },
+  {
+    "name": "--ds-h1-size",
+    "value": "clamp(2.25rem,5vw,4.5rem)",
+    "source": "V3 local values; refactor only",
+    "originalMapping": "HOLD"
+  },
+  {
+    "name": "--ds-h2-size",
+    "value": "clamp(1.6rem,3vw,2.7rem)",
+    "source": "V3 local values; refactor only",
+    "originalMapping": "HOLD"
+  },
+  {
+    "name": "--ds-h1-leading",
+    "value": "1.08",
+    "source": "V3 local values; refactor only",
+    "originalMapping": "HOLD"
+  },
+  {
+    "name": "--ds-h2-leading",
+    "value": "1.16",
+    "source": "V3 local values; refactor only",
+    "originalMapping": "HOLD"
+  },
+  {
+    "name": "--ds-card-radius",
+    "value": "14px",
+    "source": "V3 local values; refactor only",
+    "originalMapping": "HOLD"
+  },
+  {
+    "name": "--ds-control-radius",
+    "value": "7px",
+    "source": "V3 local values; refactor only",
+    "originalMapping": "HOLD"
+  },
+  {
+    "name": "--ds-cta-radius",
+    "value": "8px",
+    "source": "V3 local values; refactor only",
+    "originalMapping": "HOLD"
+  },
+  {
+    "name": "--ds-grid-gap",
+    "value": "1rem",
+    "source": "V3 local values; refactor only",
+    "originalMapping": "HOLD"
+  },
+  {
+    "name": "--ds-split-gap",
+    "value": "2rem",
+    "source": "V3 local values; refactor only",
+    "originalMapping": "HOLD"
+  }
+]

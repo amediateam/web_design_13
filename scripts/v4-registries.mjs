@@ -1,0 +1,11 @@
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+const r=JSON.parse(await readFile('audit-output/v4/measurement.json','utf8'));
+const out='evidence/v4-measured';await mkdir(out,{recursive:true});
+const save=(n,v)=>writeFile(out+'/'+n+'.json',JSON.stringify(v,null,2)+'\n');
+const profiles=r.profiles.filter(p=>p.samples);
+await save('design-token-registry',profiles.map(p=>({path:p.path,viewport:p.viewport,side:p.side,variables:p.variables,styles:Object.fromEntries(Object.entries(p.samples).map(([k,v])=>[k,v.map(x=>x.style)]))})));
+await save('typography-registry',profiles.flatMap(p=>Object.entries(p.samples).flatMap(([selector,items])=>items.map((x,i)=>({path:p.path,viewport:p.viewport,side:p.side,selector,ordinal:i+1,fontFamily:x.style.fontFamily,fontSize:x.style.fontSize,fontWeight:x.style.fontWeight,lineHeight:x.style.lineHeight,letterSpacing:x.style.letterSpacing})))));
+await save('geometry-registry',profiles.map(p=>({path:p.path,viewport:p.viewport,side:p.side,document:p.document,sections:p.sections.map(s=>({ordinal:s.ordinal,key:s.key,box:s.box,headings:s.headings,images:s.images,links:s.links,buttons:s.buttons})),samples:Object.fromEntries(Object.entries(p.samples).map(([k,v])=>[k,v.map(x=>x.box)]))})));
+await save('visual-comparison-register',r.pairs);
+await save('pricing-observations',r.pricing);
+await save('summary',{method:r.method,profiles:profiles.length,localProfiles:profiles.filter(p=>p.side==='local').length,originalProfiles:profiles.filter(p=>p.side==='original').length,pairs:r.pairs.length,pricingStates:r.pricing.length,stop:r.stop,errors:r.profiles.filter(p=>p.error||p.status==='HOLD'),originalParity:'HOLD'});

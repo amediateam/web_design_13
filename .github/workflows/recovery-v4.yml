@@ -1,0 +1,54 @@
+name: V4 design and geometry acceptance
+on:
+  push:
+    branches: [recovery/production-audit]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  measure:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[v4-run]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+        working-directory: apps/next
+      - run: npm test
+        working-directory: apps/next
+      - run: npm run build
+        working-directory: apps/next
+      - run: npx playwright install --with-deps chromium
+        working-directory: apps/next
+      - run: npm run test:browser
+        working-directory: apps/next
+      - name: Measure public and local pages
+        working-directory: apps/next
+        run: |
+          npm run start -- --hostname 127.0.0.1 --port 4173 > /tmp/v4-next.log 2>&1 &
+          trap 'kill $! 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do if curl -fsS http://127.0.0.1:4173/ >/dev/null; then break; fi; sleep 1; done
+          node scripts/measure-v4.mjs
+      - run: node scripts/v4-registries.mjs
+      - name: Preserve measured metadata
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add evidence/v4-measured
+          if ! git diff --cached --quiet; then
+            git commit -m "V4 preserve measured design and geometry registers"
+            git push origin HEAD:recovery/production-audit
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v4-design-evidence
+          path: |
+            apps/next/test-results/
+            audit-output/v4/
+            evidence/v4-measured/

@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';import {createHash} from 'node:crypto';
+const read=p=>JSON.parse(readFileSync(new URL('../../../evidence/'+p,import.meta.url)));
+test('verified lock byte identity',()=>assert.equal(createHash('sha256').update(readFileSync(new URL('../package-lock.json',import.meta.url))).digest('hex'),'6963a22d253d1cdc8149fbd8387f784ad373743571c393c3957240566a1a5cb7'));
+test('V4 section expansion preserves all V3 sections in order',()=>{const rows=read('v4-section-mapping-registry.json');assert.equal(rows.length,8);assert.equal(rows.reduce((n,r)=>n+r.localSections.length,0),46);for(const r of rows){assert.deepEqual(r.localSections.filter(k=>r.protectedV3.includes(k)),r.protectedV3);assert.equal(r.ordinalMapping,'HOLD')}});
+test('local CSS tokens declared',()=>{const css=readFileSync(new URL('../src/styles/tokens.css',import.meta.url),'utf8');const tokens=read('v4-local-token-registry.json');assert.equal(tokens.length,21);for(const t of tokens)assert.ok(css.includes(t.name+': '+t.value+';'))});

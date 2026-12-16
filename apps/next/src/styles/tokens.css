@@ -1,0 +1,24 @@
+/* Independent local design system; V3 values preserved. */
+:root {
+  --ds-font: system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --ds-ink: #18251f;
+  --ds-page: #fbfcf9;
+  --accent: #155b46;
+  --line: #dce4dd;
+  --surface: #fff;
+  --muted: #52645c;
+  --ds-focus: #137b66;
+  --ds-header-width: 1220px;
+  --ds-content-width: 1160px;
+  --ds-gutter: 1.5rem;
+  --ds-section-y: clamp(2.5rem,6vw,6rem);
+  --ds-h1-size: clamp(2.25rem,5vw,4.5rem);
+  --ds-h2-size: clamp(1.6rem,3vw,2.7rem);
+  --ds-h1-leading: 1.08;
+  --ds-h2-leading: 1.16;
+  --ds-card-radius: 14px;
+  --ds-control-radius: 7px;
+  --ds-cta-radius: 8px;
+  --ds-grid-gap: 1rem;
+  --ds-split-gap: 2rem;
+}

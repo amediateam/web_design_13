@@ -1,0 +1,36 @@
+import {chromium} from '@playwright/test';
+import {mkdir,writeFile,readFile} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+const out='../../audit-output/v4';await mkdir(out+'/screens',{recursive:true});
+const origin='https://www.stackerhq.com',local='http://127.0.0.1:4173';
+const routes=JSON.parse(await readFile('../../evidence/v4-section-mapping-registry.json','utf8')).map(r=>r.path);
+const historical=JSON.parse(await readFile('../../evidence/v3-measured/runtime-summary.json','utf8'));
+const report={method:'Chromium rendered DOM, desktop/mobile, same viewport, local vs public; no third-party requests, fonts may differ; not source reconstruction',profiles:[],pairs:[],pricing:[],stop:null};
+const browser=await chromium.launch();let stopped=Boolean(historical.stop);
+const hash=b=>createHash('sha256').update(b).digest('hex');
+async function snapshot(page){return page.evaluate(()=>{
+ const props=['fontFamily','fontSize','fontWeight','lineHeight','letterSpacing','color','backgroundColor','borderTopColor','borderTopWidth','borderRadius','paddingTop','paddingRight','paddingBottom','paddingLeft','marginTop','marginBottom','display','gap','gridTemplateColumns','maxWidth','width','height','boxShadow'];
+ const box=e=>{const r=e.getBoundingClientRect();return {x:r.x,y:r.y+scrollY,w:r.width,h:r.height}};
+ const style=e=>{const c=getComputedStyle(e);return Object.fromEntries(props.map(p=>[p,c[p]]))};
+ const visible=e=>e.getClientRects().length>0&&getComputedStyle(e).visibility!=='hidden';
+ const samples={};for(const selector of ['header','nav','main','footer','h1','h2','h3','p','button','a','section','article','summary','[role=tab]'])samples[selector]=[...document.querySelectorAll(selector)].filter(visible).slice(0,12).map(e=>({box:box(e),style:style(e),tag:e.tagName,role:e.getAttribute('role')}));
+ const roots=[document.documentElement,document.body];const variables={};for(const e of roots){const c=getComputedStyle(e);for(let i=0;i<c.length;i++){const n=c[i];if(n.startsWith('--'))variables[n]=c.getPropertyValue(n).trim().slice(0,220)}}
+ const sections=[...document.querySelectorAll('section')].filter(visible).map((e,i)=>({ordinal:i+1,key:e.dataset.section??null,box:box(e),style:style(e),headings:[...e.querySelectorAll('h1,h2,h3')].map(h=>({level:Number(h.tagName.slice(1)),length:h.innerText.trim().length})),images:e.querySelectorAll('img').length,links:e.querySelectorAll('a').length,buttons:e.querySelectorAll('button').length}));
+ return {viewport:{width:innerWidth,height:innerHeight},document:{w:document.documentElement.scrollWidth,h:document.documentElement.scrollHeight},fontStatus:document.fonts.status,variables,samples,sections};
+ })}
+async function pricing(page){return page.evaluate(()=>{const isVisible=e=>e.getClientRects().length>0&&getComputedStyle(e).visibility!=='hidden';const prices=[...document.querySelectorAll('body *')].filter(e=>e.childElementCount===0&&isVisible(e)&&/^\s*\$\s?\d[\d,.]*(?:\s*\/\s*(?:mo|month|yr|year))?\s*$/i.test(e.innerText||''));return prices.slice(0,12).map(e=>{let p=e.parentElement;const contexts=[];for(let i=0;p&&i<5;i++,p=p.parentElement){const s=p.innerText.trim().replace(/\s+/g,' ');if(s.length>350)break;contexts.push({text:s.slice(0,350),headings:[...p.querySelectorAll('h2,h3,h4')].map(h=>h.innerText.trim()).slice(0,4)})}return {amount:e.innerText.trim(),contexts}})})}
+async function compare(a,b,page){return page.evaluate(async ({a,b})=>{const load=async x=>{const i=new Image();i.src='data:image/png;base64,'+x;await i.decode();return i};const [i,j]=await Promise.all([load(a),load(b)]);const c=document.createElement('canvas');c.width=i.width;c.height=i.height;const ctx=c.getContext('2d');ctx.drawImage(i,0,0);const x=ctx.getImageData(0,0,c.width,c.height).data;ctx.clearRect(0,0,c.width,c.height);ctx.drawImage(j,0,0);const y=ctx.getImageData(0,0,c.width,c.height).data;let sum=0,diff=0;for(let k=0;k<x.length;k+=4){let d=0;for(let q=0;q<3;q++)d+=Math.abs(x[k+q]-y[k+q]);sum+=d;if(d)diff++}return {width:c.width,height:c.height,mae:sum/(c.width*c.height*3*255),changedPixels:diff,pixelCount:c.width*c.height}}, {a:a.toString('base64'),b:b.toString('base64')})}
+try{for(const v of [{name:'desktop',width:1440,height:900},{name:'mobile',width:390,height:844}]){
+ const lc=await browser.newContext({viewport:{width:v.width,height:v.height},deviceScaleFactor:1,reducedMotion:'reduce'});const oc=await browser.newContext({viewport:{width:v.width,height:v.height},deviceScaleFactor:1,reducedMotion:'reduce',serviceWorkers:'block'});
+ await oc.route('**/*',r=>{const u=new URL(r.request().url());return !stopped&&u.origin===origin&&['GET','HEAD'].includes(r.request().method())?r.continue():r.abort()});
+ for(const path of routes){const slug=path==='/'?'home':path.slice(1);const lp=await lc.newPage();const op=await oc.newPage();op.on('response',r=>{if(new URL(r.url()).origin===origin&&[401,403,429].includes(r.status())){stopped=true;report.stop='HTTP '+r.status()}});
+ try{const lr=await lp.goto(local+path,{waitUntil:'networkidle',timeout:20000});await lp.evaluate(()=>document.fonts.ready);const l=await snapshot(lp);const a=await lp.screenshot({animations:'disabled',timeout:10000});const localFile='screens/'+v.name+'-'+slug+'-local.png';await writeFile(out+'/'+localFile,a);report.profiles.push({path,viewport:v.name,side:'local',http:lr.status(),screenshot:localFile,sha256:hash(a),...l});
+ if(stopped)continue;
+ const rr=await op.goto(origin+path,{waitUntil:'domcontentloaded',timeout:20000});if(stopped||rr?.status()!==200){report.profiles.push({path,viewport:v.name,side:'original',http:rr?.status(),status:'HOLD'});continue}
+ await op.evaluate(()=>Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,2000))]));await op.waitForTimeout(500);if(stopped)continue;
+ const o=await snapshot(op);const b=await op.screenshot({animations:'disabled',timeout:10000});const originalFile='screens/'+v.name+'-'+slug+'-original.png';await writeFile(out+'/'+originalFile,b);report.profiles.push({path,viewport:v.name,side:'original',http:rr.status(),screenshot:originalFile,sha256:hash(b),...o});
+ report.pairs.push({path,viewport:v.name,localFile,originalFile,metrics:await compare(a,b,lp),sectionCountGap:o.sections.length-l.sections.length,documentHeightDelta:l.document.h-o.document.h,status:'MEASURED_NOT_PARITY'});
+ if(path==='/pricing'&&v.name==='desktop'){for(const period of ['initial','Yearly','Monthly']){if(stopped)break;try{if(period!=='initial'){const btn=op.getByRole('button',{name:period,exact:true});if(await btn.count()!==1){report.pricing.push({period,status:'CONTROL_NOT_UNIQUE'});continue}await btn.click({timeout:4000});await op.waitForTimeout(300)}report.pricing.push({period,prices:await pricing(op),urlUnchanged:op.url()===origin+'/pricing'})}catch(e){report.pricing.push({period,error:String(e).slice(0,240)})}}}
+ }catch(e){report.profiles.push({path,viewport:v.name,side:'error',error:String(e).slice(0,350)})}finally{await lp.close();await op.close()}
+ }await lc.close();await oc.close()
+}}finally{await browser.close();await writeFile(out+'/measurement.json',JSON.stringify(report,null,2));console.log(JSON.stringify({profiles:report.profiles.length,pairs:report.pairs.length,pricing:report.pricing.length,stop:report.stop}))}

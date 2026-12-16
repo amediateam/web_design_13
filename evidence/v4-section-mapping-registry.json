@@ -1,0 +1,167 @@
+[
+  {
+    "path": "/",
+    "localSections": [
+      "home-hero",
+      "home-examples",
+      "home-process",
+      "home-capabilities",
+      "home-sources",
+      "home-access",
+      "home-next"
+    ],
+    "originalSectionMapping": "HOLD",
+    "source": "V4 independent content expansion, not verified original section identity",
+    "protectedV3": [
+      "home-hero",
+      "home-examples",
+      "home-process",
+      "home-capabilities",
+      "home-next"
+    ],
+    "originalSectionCount": 8,
+    "ordinalMapping": "HOLD"
+  },
+  {
+    "path": "/customer-portals",
+    "localSections": [
+      "solution-hero",
+      "solution-capabilities",
+      "solution-workflow",
+      "solution-scope",
+      "faq",
+      "solution-next"
+    ],
+    "originalSectionMapping": "HOLD",
+    "source": "V4 independent content expansion, not verified original section identity",
+    "protectedV3": [
+      "solution-hero",
+      "solution-capabilities",
+      "faq",
+      "solution-next"
+    ],
+    "originalSectionCount": 7,
+    "ordinalMapping": "HOLD"
+  },
+  {
+    "path": "/internal-tools",
+    "localSections": [
+      "solution-hero",
+      "solution-capabilities",
+      "solution-workflow",
+      "solution-scope",
+      "faq",
+      "solution-next"
+    ],
+    "originalSectionMapping": "HOLD",
+    "source": "V4 independent content expansion, not verified original section identity",
+    "protectedV3": [
+      "solution-hero",
+      "solution-capabilities",
+      "faq",
+      "solution-next"
+    ],
+    "originalSectionCount": 7,
+    "ordinalMapping": "HOLD"
+  },
+  {
+    "path": "/partner-apps",
+    "localSections": [
+      "solution-hero",
+      "solution-capabilities",
+      "solution-workflow",
+      "solution-scope",
+      "faq",
+      "solution-next"
+    ],
+    "originalSectionMapping": "HOLD",
+    "source": "V4 independent content expansion, not verified original section identity",
+    "protectedV3": [
+      "solution-hero",
+      "solution-capabilities",
+      "faq",
+      "solution-next"
+    ],
+    "originalSectionCount": 7,
+    "ordinalMapping": "HOLD"
+  },
+  {
+    "path": "/pricing",
+    "localSections": [
+      "pricing-plans",
+      "pricing-guide",
+      "faq"
+    ],
+    "originalSectionMapping": "HOLD",
+    "source": "V4 independent content expansion, not verified original section identity",
+    "protectedV3": [
+      "pricing-plans",
+      "faq"
+    ],
+    "originalSectionCount": 4,
+    "ordinalMapping": "HOLD"
+  },
+  {
+    "path": "/airtable",
+    "localSections": [
+      "solution-hero",
+      "solution-capabilities",
+      "solution-workflow",
+      "solution-scope",
+      "faq",
+      "solution-next"
+    ],
+    "originalSectionMapping": "HOLD",
+    "source": "V4 independent content expansion, not verified original section identity",
+    "protectedV3": [
+      "solution-hero",
+      "solution-capabilities",
+      "faq",
+      "solution-next"
+    ],
+    "originalSectionCount": 7,
+    "ordinalMapping": "HOLD"
+  },
+  {
+    "path": "/google-sheets",
+    "localSections": [
+      "solution-hero",
+      "solution-capabilities",
+      "solution-workflow",
+      "solution-scope",
+      "faq",
+      "solution-next"
+    ],
+    "originalSectionMapping": "HOLD",
+    "source": "V4 independent content expansion, not verified original section identity",
+    "protectedV3": [
+      "solution-hero",
+      "solution-capabilities",
+      "faq",
+      "solution-next"
+    ],
+    "originalSectionCount": 7,
+    "ordinalMapping": "HOLD"
+  },
+  {
+    "path": "/data-sources",
+    "localSections": [
+      "solution-hero",
+      "solution-capabilities",
+      "solution-workflow",
+      "solution-scope",
+      "faq",
+      "solution-next"
+    ],
+    "originalSectionMapping": "HOLD",
+    "source": "V4 independent content expansion, not verified original section identity",
+    "protectedV3": [
+      "solution-hero",
+      "solution-capabilities",
+      "faq",
+      "solution-next"
+    ],
+    "originalSectionCount": 7,
+    "ordinalMapping": "HOLD"
+  }
+]
