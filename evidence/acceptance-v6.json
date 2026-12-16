@@ -9,7 +9,7 @@
     "run": 49730696496,
     "artifact": 16968725541,
     "artifactSha256": "01f3a593406d8731d6900ebb63767c34ed37c951455bdc734208541cfd0b14b1",
-    "status": "PASS_GEOMETRY__TOUCH_TEST_LOCATOR_RETEST",
+    "status": "PASS_GEOMETRY__INITIAL_LOCATOR_FAILURE_PRESERVED",
     "profiles": 168,
     "geometryChecks": 1512,
     "geometryFailures": 0,
@@ -49,10 +49,45 @@
     "lockBlob": "a13d05c7f656fc1458455b1c9d71cccec21bddb6",
     "viteChanges": 0
   },
-  "stageStatus": "PENDING_TARGETED_TOUCH_RETEST",
+  "stageStatus": "PASS_SCOPED_LOCAL_RESPONSIVE__ORIGINAL_PARITY_HOLD",
   "accessibilityDiagnostics": {
     "enabledTouchControlObservations": 723,
     "below24pxEitherDimension": 415,
+    "allBelow24AreLinks": true,
+    "observedNonLinkControls": 212,
+    "nonLinkBelow24": 0,
+    "smallTargetSpacingScreen": {
+      "checked": 415,
+      "overlaps": 0,
+      "method": "24px diameter centered on each undersized target; compare against other undersized circles or other target rectangles; archive boxes only"
+    },
     "fullCompliance": "HOLD"
+  },
+  "touchRetest": {
+    "status": "PASS",
+    "testedCommit": "482ab181509a0001ff039d993895f83c93999524",
+    "run": 49731350029,
+    "artifact": 16967947505,
+    "artifactSha256": "44c446a4a643c7f190d4dced1eb07d9644259d2a19849fc127850016e9e48c19",
+    "touchProfiles": 5,
+    "touchChecks": 42,
+    "liveResizeChecks": 2,
+    "combinedInteractionChecks": 44,
+    "errors": 0,
+    "originalRequests": 0
+  },
+  "finalMeasured": {
+    "status": "PASS_SCOPED_LOCAL_RESPONSIVE",
+    "geometryRecords": 168,
+    "geometryChecks": 1512,
+    "geometryFailures": 0,
+    "interactionChecks": 44,
+    "screenHashes": 56,
+    "screenDimensions": 56,
+    "protectedPng": 16,
+    "h1Matches": 48,
+    "mae": 0.12526204442820832,
+    "registry": "evidence/v6-measured/summary.json",
+    "evidenceCommit": "76e6676ef804f3aa90d2c7374557920abdf0e381"
   }
 }
