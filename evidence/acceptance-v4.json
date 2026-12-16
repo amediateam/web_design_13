@@ -186,5 +186,51 @@
       "decision": "Retain verified computed H1 targets; investigate region and layout contribution before changing code."
     }
   ],
-  "finalStageStatus": "PARTIAL_ACCEPTANCE__V5_NOT_STARTED"
+  "finalStageStatus": "PASS_SCOPED_V4_1_NONREGRESSION__ORIGINAL_PARITY_HOLD__V5_NOT_STARTED",
+  "v41Resolution": {
+    "status": "PASS_ARCHIVED_THRESHOLDS",
+    "testedCommit": "86334b6777044bbddd052ed3a5ca45bbd33cc0b8",
+    "run": 49721648963,
+    "artifact": 16964851210,
+    "gate": "evidence/acceptance-v41.json",
+    "resolvedHistoricalHolds": [
+      {
+        "path": "/customer-portals",
+        "viewport": "mobile",
+        "priorStatus": "HOLD",
+        "resolution": "PASS_ARCHIVED_MAE_THRESHOLD",
+        "currentMAE": 0.13616448523752678
+      },
+      {
+        "path": "/internal-tools",
+        "viewport": "mobile",
+        "priorStatus": "HOLD",
+        "resolution": "PASS_ARCHIVED_MAE_THRESHOLD",
+        "currentMAE": 0.15322750641958893
+      },
+      {
+        "path": "/airtable",
+        "viewport": "mobile",
+        "priorStatus": "HOLD",
+        "resolution": "PASS_ARCHIVED_MAE_THRESHOLD",
+        "currentMAE": 0.1373614834194706
+      },
+      {
+        "path": "/google-sheets",
+        "viewport": "mobile",
+        "priorStatus": "HOLD",
+        "resolution": "PASS_ARCHIVED_MAE_THRESHOLD",
+        "currentMAE": 0.1424870357265116
+      },
+      {
+        "path": "/data-sources",
+        "viewport": "mobile",
+        "priorStatus": "HOLD",
+        "resolution": "PASS_ARCHIVED_MAE_THRESHOLD",
+        "currentMAE": 0.15627890602103037
+      }
+    ],
+    "originalVisualParity": "HOLD",
+    "v5": "NOT_STARTED"
+  }
 }

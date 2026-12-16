@@ -23,9 +23,224 @@
     ],
     "selected": "lead-min-gap-24"
   },
-  "integration": "PENDING_FINAL_CI",
-  "mobileRegression": "HOLD_PENDING_INTEGRATED_REPLAY",
+  "integration": {
+    "status": "PASS",
+    "testedCommit": "86334b6777044bbddd052ed3a5ca45bbd33cc0b8",
+    "run": 49721648963,
+    "artifact": 16964851210,
+    "artifactSha256": "f20a3977810d88e284d36517e98d9e5fddcf87326e4e09486c3f67bade4e8f57",
+    "pngMatches": 16,
+    "protectedOriginalControlPngs": 10,
+    "independentFinalPngAndMAEChecks": 16,
+    "thresholds": 16,
+    "h1Matches": 48,
+    "unit": 12,
+    "browser": 62,
+    "viteUnit": 5,
+    "viteBrowser": 20,
+    "totalTests": 99,
+    "viteRun": 49721648851,
+    "failed": 0,
+    "flaky": 0,
+    "viewportFunctionalChecks": {
+      "widths": [
+        320,
+        390,
+        520,
+        768,
+        1440
+      ],
+      "routes": 6,
+      "browserContexts": 2
+    },
+    "registryFiles": 20,
+    "measuredCommit": "627419af50d24dea443b69e9ebb56aebab02a43f"
+  },
+  "mobileRegression": "PASS_ALL_FIVE_ARCHIVED_THRESHOLDS",
   "originalParity": "HOLD",
-  "v5": "BLOCKED",
-  "deployment": "NOT_RUN"
+  "v5": "NOT_STARTED",
+  "deployment": "NOT_RUN",
+  "protectedPairs": "PASS_11_OF_11",
+  "archiveVerification": {
+    "historicalPng": 48,
+    "historicalMAE": 32,
+    "experimentPNGAndMAE": 174,
+    "integratedPNGAndMAE": 16
+  },
+  "metrics": {
+    "baseline": 0.1314688299487617,
+    "v4Calibrated": 0.1309145158210268,
+    "v41": 0.12526204442820832,
+    "desktop": 0.11207409840736707,
+    "mobile": 0.13844999044904957
+  },
+  "rows": [
+    {
+      "path": "/",
+      "viewport": "desktop",
+      "threshold": 0.12288207354958444,
+      "mae": 0.12288207354958444,
+      "previousMAE": 0.12288207354958444,
+      "status": "PASS_ARCHIVED_MAE_THRESHOLD",
+      "sha256": "71357379713a122ad4e01cdbba46cc4c2fab8a1a5bfe24bf96cbbb8d81a3d7a9",
+      "protectedH1": true
+    },
+    {
+      "path": "/customer-portals",
+      "viewport": "desktop",
+      "threshold": 0.11959746530299363,
+      "mae": 0.11959746530299363,
+      "previousMAE": 0.11959746530299363,
+      "status": "PASS_ARCHIVED_MAE_THRESHOLD",
+      "sha256": "d1e56f1d2665e8f30788c9880aa6bf655aca71b0ce83d5b7fc149fa8d88b7190",
+      "protectedH1": true
+    },
+    {
+      "path": "/internal-tools",
+      "viewport": "desktop",
+      "threshold": 0.12246575385298152,
+      "mae": 0.12246575385298152,
+      "previousMAE": 0.12246575385298152,
+      "status": "PASS_ARCHIVED_MAE_THRESHOLD",
+      "sha256": "7aa3768a7a7c483e680e487787742736cb1f6e3023cfe61cfd809d84b0ad1be7",
+      "protectedH1": true
+    },
+    {
+      "path": "/partner-apps",
+      "viewport": "desktop",
+      "threshold": 0.12205228556443154,
+      "mae": 0.12205228556443154,
+      "previousMAE": 0.12205228556443154,
+      "status": "PASS_ARCHIVED_MAE_THRESHOLD",
+      "sha256": "d203586cc0b6288d7a40ca6f4f08ec874297a525b683f26f043f8b43fc4483ae",
+      "protectedH1": true
+    },
+    {
+      "path": "/pricing",
+      "viewport": "desktop",
+      "threshold": 0.05550109638505608,
+      "mae": 0.05550109638505608,
+      "previousMAE": 0.05550109638505608,
+      "status": "PASS_ARCHIVED_MAE_THRESHOLD",
+      "sha256": "a577a14fcaf0491ff75796851c7e57a3fc21d8200567005dc4035b8d70522027",
+      "protectedH1": true
+    },
+    {
+      "path": "/airtable",
+      "viewport": "desktop",
+      "threshold": 0.11742207697893972,
+      "mae": 0.11742207697893972,
+      "previousMAE": 0.11742207697893972,
+      "status": "PASS_ARCHIVED_MAE_THRESHOLD",
+      "sha256": "dbfec7bb2e957a74f37d409aaef4e90e9a3fd0e65be73d219fdeeda722c070fb",
+      "protectedH1": true
+    },
+    {
+      "path": "/google-sheets",
+      "viewport": "desktop",
+      "threshold": 0.11629955720971516,
+      "mae": 0.11629955720971516,
+      "previousMAE": 0.11629955720971516,
+      "status": "PASS_ARCHIVED_MAE_THRESHOLD",
+      "sha256": "279a83a9292f4642145ea7cd047767cd0c6045ac45b309b1c9f68f931bc59cee",
+      "protectedH1": true
+    },
+    {
+      "path": "/data-sources",
+      "viewport": "desktop",
+      "threshold": 0.12037247841523441,
+      "mae": 0.12037247841523441,
+      "previousMAE": 0.12037247841523441,
+      "status": "PASS_ARCHIVED_MAE_THRESHOLD",
+      "sha256": "fe18b4b51b64ad392c98047c84045a19345c4b8cfff5587222e891c012d3144c",
+      "protectedH1": true
+    },
+    {
+      "path": "/",
+      "viewport": "mobile",
+      "threshold": 0.1589099605492134,
+      "mae": 0.1589099605492134,
+      "previousMAE": 0.1589099605492134,
+      "status": "PASS_ARCHIVED_MAE_THRESHOLD",
+      "sha256": "3507b82d1a956fa1f67f805643e07a462c62544c2f7a4fb83f21f5b39a05e833",
+      "protectedH1": true
+    },
+    {
+      "path": "/customer-portals",
+      "viewport": "mobile",
+      "threshold": 0.15245835507614153,
+      "mae": 0.13616448523752678,
+      "previousMAE": 0.15982704241416257,
+      "status": "PASS_ARCHIVED_MAE_THRESHOLD",
+      "sha256": "cbb742f978e38c265ce89d54588b8434eadb54388bf88ebe456176cfe56e07d9",
+      "protectedH1": true
+    },
+    {
+      "path": "/internal-tools",
+      "viewport": "mobile",
+      "threshold": 0.1540407271589318,
+      "mae": 0.15322750641958893,
+      "previousMAE": 0.15849273690924096,
+      "status": "PASS_ARCHIVED_MAE_THRESHOLD",
+      "sha256": "4a8b8b0a5fb9a6cb1b631f6424fdf1bd9e537d8ec05772f2b6ffc93d8adedc79",
+      "protectedH1": true
+    },
+    {
+      "path": "/partner-apps",
+      "viewport": "mobile",
+      "threshold": 0.1528288485564761,
+      "mae": 0.14195172977442283,
+      "previousMAE": 0.1528288485564761,
+      "status": "PASS_ARCHIVED_MAE_THRESHOLD",
+      "sha256": "22fb2b12b5bd45e7330b86e9c59e0a973930ea82eef108a39ff44b8a4dcdfdb4",
+      "protectedH1": true
+    },
+    {
+      "path": "/pricing",
+      "viewport": "mobile",
+      "threshold": 0.08121881644463189,
+      "mae": 0.08121881644463189,
+      "previousMAE": 0.08121881644463189,
+      "status": "PASS_ARCHIVED_MAE_THRESHOLD",
+      "sha256": "9908093ee1710d9faa6debe3096a28d023c0b0e895173593834027902e36a712",
+      "protectedH1": true
+    },
+    {
+      "path": "/airtable",
+      "viewport": "mobile",
+      "threshold": 0.1535486328042782,
+      "mae": 0.1373614834194706,
+      "previousMAE": 0.16124771948719538,
+      "status": "PASS_ARCHIVED_MAE_THRESHOLD",
+      "sha256": "57e42f9971762328142643e90e3daefa66d49bab25b28b7eb02822ee74b71d42",
+      "protectedH1": true
+    },
+    {
+      "path": "/google-sheets",
+      "viewport": "mobile",
+      "threshold": 0.1554343518101533,
+      "mae": 0.1424870357265116,
+      "previousMAE": 0.1652146759785455,
+      "status": "PASS_ARCHIVED_MAE_THRESHOLD",
+      "sha256": "325ae56bab6cde8b225963e5eb3e48cf4d0a381d6c0dfa169ebc70ca9872dfcf",
+      "protectedH1": true
+    },
+    {
+      "path": "/data-sources",
+      "viewport": "mobile",
+      "threshold": 0.15638808867412157,
+      "mae": 0.15627890602103037,
+      "previousMAE": 0.1602996655380263,
+      "status": "PASS_ARCHIVED_MAE_THRESHOLD",
+      "sha256": "3a7665daf11154b61e0316a965b48e0c0f00001b104abd7571f4ee08b792e90d",
+      "protectedH1": true
+    }
+  ],
+  "stageStatus": "PASS_SCOPED_MOBILE_NONREGRESSION_ORIGINAL_PARITY_HOLD",
+  "limitations": [
+    "Same archived calibration references, no independent original holdout frames",
+    "Original exact font, copy, images, component identity and semantic mapping HOLD",
+    "Smallest margin on Data Sources; only sampled 390px visual threshold proven",
+    "No visual parity claim at intermediate widths; functional tests only"
+  ]
 }

@@ -21,3 +21,6 @@ Archived artifact 16963330932: 16 new PNG, 60 browser PASS, zero unexpected/flak
 Mean normalized RGB MAE (equal pair weights): 0.1314688299487617 -> 0.1309145158210268; desktop 0.11602070372387638 -> 0.11207409840736707, mobile 0.146916956173647 -> 0.1497549332346865. 11 pairs improved, 5 mobile pairs regressed (Customer Portals, Internal Tools, Airtable, Google Sheets, Data Sources). No blanket visual PASS. Retain verified H1 values; aggregate MAE does not isolate a causal typography defect. Five explicit regression HOLD entries remain for regional analysis. No speculative fix or rollback. All 100 V3 files still present; 90 identical Git blobs, 10 modified, zero deleted, Vite code and committed lockfile preserved. No original-site requests during final comparison. No deployment or V5 work.
 
 Final status: local functionality and sampled H1/pricing accepted; full visual non-regression and original parity HOLD. V4 overall PARTIAL ACCEPTANCE. See evidence/v4-final-calibration.json and evidence/acceptance-v4.json.
+
+## V4.1 resolution
+See RECOVERY_V4_1.md and evidence/acceptance-v41.json. All five archived mobile MAE regression thresholds passed on integrated build 86334b6777044bbddd052ed3a5ca45bbd33cc0b8, run 49721648963. Historical V4 results retained. Original parity remains HOLD. V5 not started.
