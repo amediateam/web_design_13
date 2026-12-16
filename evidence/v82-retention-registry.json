@@ -1,0 +1,164 @@
+{
+  "run": 49751447038,
+  "artifact": 16977340172,
+  "sha256": "c4b1c9a178ef7aac419d22166d950964994bd3481bfa3b0b5188fd39a46b4db7",
+  "registrySha256": "c9aa33b74b0da4ebaa602b98d24b3af73a7d901c7b2dcdd12b352df09259fb6e",
+  "initial": {
+    "sessions": 6,
+    "snapshots": 12,
+    "graphNodes": 812735,
+    "graphEdges": 3609391,
+    "rootPaths": 600,
+    "completePaths": 600,
+    "interactionCycles": 360,
+    "idleDeltas": [
+      0,
+      0,
+      0
+    ],
+    "interactionDeltas": [
+      1777544,
+      1781420,
+      1778332
+    ],
+    "interactionMedian": 1778332,
+    "lateDeltas": [
+      82484,
+      82440,
+      80572
+    ],
+    "medianLate": 82440,
+    "locatorDOMCounters": {
+      "documents": 1,
+      "nodes": 472,
+      "jsEventListeners": 340
+    },
+    "medianElapsedMs": {
+      "idle": 10409,
+      "interaction": 8700
+    },
+    "scope": "Fixed idle duration, not exact elapsed matching. First interaction includes Playwright injected script and V8 warmup."
+  },
+  "nativeObjectEvidence": {
+    "allThreeInteractionAfter": {
+      "LayoutShift": {
+        "count": 150,
+        "selfBytes": 24000
+      },
+      "LayoutShiftAttribution": {
+        "count": 450,
+        "selfBytes": 18000
+      },
+      "DOMRectReadOnly": {
+        "count": 900,
+        "selfBytes": 50400
+      },
+      "PerformanceEventTiming": {
+        "count": 12,
+        "selfBytes": 3072
+      }
+    },
+    "allIdleAndInitialBefore": "zero of these native types except Performance itself",
+    "representativeRootPath": {
+      "snapshot": "interaction-1-after.heapsnapshot",
+      "chain": [
+        "synthetic root",
+        "Window object",
+        "native Window",
+        "InternalNode",
+        "InternalNode",
+        "Performance",
+        "InternalNode",
+        "LayoutShift",
+        "LayoutShiftAttribution",
+        "DOMRectReadOnly"
+      ],
+      "scope": "Actual non-weak path in snapshot; not exclusive dominator or retained-size attribution"
+    },
+    "injectedScriptStringSelfBytes": 293612,
+    "observedCodeGrowthBytes": [
+      334744,
+      337304,
+      334744
+    ]
+  },
+  "inputControl": {
+    "run": 49752159846,
+    "artifact": 16976467771,
+    "sha256": "7c52ea21a62e4462580e3c3b85ed1dfae5a52a729a5f7839894c70b32af22d40",
+    "registrySha256": "c69195b253b7379620c1eeab61a8032f77d14ebb92524c81cb859f5f1ac84050",
+    "sessions": 6,
+    "snapshots": 12,
+    "graphNodes": 890603,
+    "graphEdges": 3980297,
+    "rootPaths": 600,
+    "completePaths": 600,
+    "warmupCycles": 180,
+    "measuredCycles": 720,
+    "locator": {
+      "deltas": [
+        343740,
+        343524,
+        344212
+      ],
+      "median": 343740,
+      "lateMedian": 75840,
+      "elapsedMs": [
+        9061,
+        8540,
+        8831
+      ],
+      "beforeLayoutShift": 60,
+      "afterLayoutShift": 150,
+      "beforeDOMRect": 360,
+      "afterDOMRect": 900
+    },
+    "directCDP": {
+      "deltas": [
+        149128,
+        138064,
+        142676
+      ],
+      "median": 142676,
+      "lateMedian": 42332,
+      "elapsedMs": [
+        2156,
+        2027,
+        2058
+      ],
+      "beforeLayoutShift": 60,
+      "afterLayoutShift": 150,
+      "beforeDOMRect": [
+        130,
+        130,
+        140
+      ],
+      "afterDOMRect": [
+        300,
+        320,
+        310
+      ]
+    },
+    "scope": "Real CDP mouse/keyboard input with state assertions; different elapsed time and scroll path, not isolated causal estimate of automation overhead. DOM counters fluctuate under direct CDP; not stable in all modes."
+  },
+  "total": {
+    "snapshots": 24,
+    "independentSnapshotHashes": 24,
+    "graphNodes": 1703338,
+    "graphEdges": 7589688,
+    "rootPaths": 1200,
+    "completePaths": 1200,
+    "measuredInteractionCycles": 1080,
+    "warmupCycles": 180,
+    "detachednessFlag2Nodes": 0
+  },
+  "findings": {
+    "idle": "PASS_SCOPED_ZERO_POST_GC_GROWTH",
+    "detachedNodes": "NONE_OBSERVED_IN_24_SNAPSHOTS",
+    "retention": "PARTIAL_ATTRIBUTION_BROWSER_PERFORMANCE_NATIVE_OBJECTS_AND_V8_CODE_GROWTH",
+    "leakCertification": "HOLD_POSITIVE_POST_WARMUP_DIRECT_CDP_GROWTH",
+    "retainedSize": "HOLD_NO_DOMINATOR_ANALYSIS",
+    "longDuration": "HOLD_SECONDS_SCALE_SESSIONS_NOT_LONG_DURATION"
+  },
+  "originalRequests": 0
+}

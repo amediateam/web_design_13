@@ -1,0 +1,183 @@
+{
+  "scope": "CDP profile call-frame URL and renderer trace overlap on V8.1 unchanged app; no isolated hydration duration or Lighthouse TBT claim",
+  "run": 49751447038,
+  "artifact": 16975289697,
+  "sha256": "faf4b8e8dc8cc24dc42deb53bce6a1545d61c0644a09cdb784f2e16f54e71c7e",
+  "registrySha256": "ba3af4680cee254097873d7ee1989c0fc603a08e22e887f795d5028b8a17cd48",
+  "profiles": 12,
+  "independentProfileChecks": 12,
+  "samples": 14833,
+  "firstAttemptInteractions": 12,
+  "errors": 0,
+  "targets": [
+    {
+      "file": "2r5mcnuwuqmrz.js",
+      "bytes": 234757,
+      "sha256": "be548cff6c5c9b75d6eb5c15ccff2299a11b23370c5709094e9f22278152897e",
+      "selfUs1x": 122027,
+      "selfUs4x": 556883
+    },
+    {
+      "file": "1cjjgoqyuobrw.js",
+      "bytes": 191240,
+      "sha256": "5db6b2803a36bcb1f26b5ba5099ae0c067dbbe16d0b7a1f7b2d87ff1b4563f6f",
+      "selfUs1x": 69583,
+      "selfUs4x": 288184
+    }
+  ],
+  "runtime": {
+    "file": "turbopack-2lihmh2pdnr2x.js",
+    "selfUs1x": 98197,
+    "selfUs4x": 443404
+  },
+  "namedScriptSelfUs": {
+    "oneX": 349722,
+    "fourX": 1578409
+  },
+  "longTasks": {
+    "oneX": 0,
+    "fourX": 12,
+    "fourXDurationMs": 1190,
+    "over50MsSum": 590,
+    "notLighthouseTBT": true
+  },
+  "groups": [
+    {
+      "path": "/",
+      "rate": 1,
+      "samples": 3291,
+      "longTasks": 0,
+      "medianEarlyMs": 118,
+      "medianLCP": 80
+    },
+    {
+      "path": "/",
+      "rate": 4,
+      "samples": 4316,
+      "longTasks": 3,
+      "medianEarlyMs": 301.9,
+      "medianLCP": 100
+    },
+    {
+      "path": "/lab/center-stack/airtable",
+      "rate": 1,
+      "samples": 3183,
+      "longTasks": 0,
+      "medianEarlyMs": 83.7,
+      "medianLCP": 56
+    },
+    {
+      "path": "/lab/center-stack/airtable",
+      "rate": 4,
+      "samples": 4043,
+      "longTasks": 9,
+      "medianEarlyMs": 220.3,
+      "medianLCP": 96
+    }
+  ],
+  "trace": {
+    "run": 49752159846,
+    "artifact": 16976303352,
+    "sha256": "615e32df6b84d31733d64b37fadb041bf626f5f96e55ab941c88c20e04ecccb0",
+    "registrySha256": "fb96371adfb90dc671f14c6fc5702b3a7dbe2aa9a7346d6d29e7697376057ca5",
+    "traces": 6,
+    "events": 17471,
+    "longTaskWindows": 11,
+    "matchedMainThreadRunTask": 11,
+    "scope": "Separate trace trials; anchored performance mark converts long-task start into trace clock. Nested event intervals overlap and are not additive.",
+    "observations": [
+      {
+        "route": "/",
+        "trial": 1,
+        "durationMs": 94,
+        "event": "EvaluateScript",
+        "file": "1cjjgoqyuobrw.js",
+        "overlapMs": 91.42
+      },
+      {
+        "route": "/",
+        "trial": 1,
+        "durationMs": 75,
+        "event": "FunctionCall",
+        "file": "2r5mcnuwuqmrz.js",
+        "function": "lV",
+        "overlapMs": 52.49
+      },
+      {
+        "route": "/lab/center-stack/airtable",
+        "trial": 1,
+        "durationMs": 99,
+        "event": "EvaluateScript",
+        "file": "1cjjgoqyuobrw.js",
+        "overlapMs": 96.49
+      },
+      {
+        "route": "/lab/center-stack/airtable",
+        "trial": 1,
+        "durationMs": 77,
+        "event": "FunctionCall",
+        "file": "2r5mcnuwuqmrz.js",
+        "function": "lV",
+        "overlapMs": 72.94
+      },
+      {
+        "route": "/",
+        "trial": 2,
+        "durationMs": 94,
+        "event": "EvaluateScript",
+        "file": "0_h7853ss-zdb.js",
+        "overlapMs": 91.21
+      },
+      {
+        "route": "/lab/center-stack/airtable",
+        "trial": 2,
+        "durationMs": 100,
+        "event": "EvaluateScript",
+        "file": "1cjjgoqyuobrw.js",
+        "overlapMs": 97.1
+      },
+      {
+        "route": "/lab/center-stack/airtable",
+        "trial": 2,
+        "durationMs": 95,
+        "event": "FunctionCall",
+        "file": "2r5mcnuwuqmrz.js",
+        "function": "lV",
+        "overlapMs": 89.75
+      },
+      {
+        "route": "/",
+        "trial": 3,
+        "durationMs": 86,
+        "event": "EvaluateScript",
+        "file": "2r5mcnuwuqmrz.js",
+        "overlapMs": 86
+      },
+      {
+        "route": "/lab/center-stack/airtable",
+        "trial": 3,
+        "durationMs": 98,
+        "event": "EvaluateScript",
+        "file": "2r5mcnuwuqmrz.js",
+        "overlapMs": 95.71
+      },
+      {
+        "route": "/lab/center-stack/airtable",
+        "trial": 3,
+        "durationMs": 61,
+        "event": "FunctionCall",
+        "file": "2r5mcnuwuqmrz.js",
+        "function": "lV",
+        "overlapMs": 55.95
+      }
+    ]
+  },
+  "findings": {
+    "scriptAttribution": "PASS_SCOPED_PROFILE_AND_TRACE_URL",
+    "exactModuleAndFunctionSemantics": "HOLD_MINIFIED_NO_SOURCE_MAP",
+    "hydration": "HOLD_NO_REACT_SPECIFIC_MARKS",
+    "historicalTBTRestoration": "HOLD_NOT_RETESTED_NO_APP_CHANGE",
+    "fieldCWV": "HOLD"
+  },
+  "originalRequests": 0
+}

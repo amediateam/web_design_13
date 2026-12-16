@@ -1,6 +1,6 @@
 {
   "baseline": "cec02bd6c7aa77f723ea43c6ecbafd83b321bda5",
-  "status": "PENDING_CI",
+  "status": "PASS_SCOPED_CPU_TRACE_HEAP_AND_ISOLATED_DEPENDENCY_LAB__TBT_MEMORY_MAIN_SECURITY_HOLD",
   "protected": {
     "tests": 151,
     "png": 32,
@@ -23,5 +23,113 @@
   "productionDependencyUpgrade": "NOT_AUTHORIZED",
   "originalRequests": 0,
   "deployment": "NOT_RUN",
-  "v9": "NOT_STARTED"
+  "v9": "NOT_STARTED",
+  "profile": {
+    "run": 49751447038,
+    "artifact": 16975289697,
+    "profiles": 12,
+    "samples": 14833,
+    "traceRun": 49752159846,
+    "traceArtifact": 16976303352,
+    "traceWindows": 11,
+    "matched": 11,
+    "registry": "evidence/v82-performance-attribution.json"
+  },
+  "memory": {
+    "snapshots": 24,
+    "measuredCycles": 1080,
+    "warmupCycles": 180,
+    "rootPaths": 1200,
+    "detachedFlagged": 0,
+    "locatorMedianAfterWarmup": 343740,
+    "directCDPMedianAfterWarmup": 142676,
+    "registry": "evidence/v82-retention-registry.json"
+  },
+  "dependencies": {
+    "run": 49751447038,
+    "artifact": 16977390472,
+    "sha256": "5737ddb428bc2f41892ce8edff27a2927bc5ce8147d2c792d5b7255d8b2f2c5c",
+    "advisory": "GHSA-7mvr-c777-76hp",
+    "baseline": {
+      "version": "1.55.0",
+      "auditExit": 1,
+      "highEntries": 2
+    },
+    "isolated": {
+      "version": "1.55.1",
+      "auditExit": 0,
+      "productionAuditExit": 0,
+      "reportedVulnerabilities": 0,
+      "installedPackages": [
+        "@playwright/test",
+        "playwright",
+        "playwright-core"
+      ],
+      "changedLockPackageEntries": [
+        "",
+        "node_modules/@playwright/test",
+        "node_modules/playwright",
+        "node_modules/playwright-core"
+      ],
+      "installScripts": false,
+      "browserDownloaded": false
+    },
+    "mainLockSha256": "6963a22d253d1cdc8149fbd8387f784ad373743571c393c3957240566a1a5cb7",
+    "mainLockGitBlob": "a13d05c7f656fc1458455b1c9d71cccec21bddb6",
+    "mainLockChanged": false,
+    "mainUpgrade": "NOT_AUTHORIZED",
+    "status": "PASS_ISOLATED_AUDIT__MAIN_DEPENDENCY_REMEDIATION_HOLD",
+    "browserRegression": "NOT_RUN_HOLD",
+    "scope": "Registry audit at execution time, not comprehensive security guarantee. Candidate lock archived only; no application or browser update.",
+    "registry": "evidence/v82-dependency-lab.json"
+  },
+  "preservation": {
+    "baselineFiles": 280,
+    "identical": 280,
+    "deleted": 0,
+    "modified": 0,
+    "lockBlob": "a13d05c7f656fc1458455b1c9d71cccec21bddb6",
+    "mainAppChanges": 0,
+    "verifiedHistoricalPNG": 32,
+    "h1Historical": 96,
+    "defaultMAE": 0.12526204442820832,
+    "candidateMAE": 0.12000284883896437,
+    "geometryAdaptiveClean": "HISTORICAL_NOT_REPEATED"
+  },
+  "regression": {
+    "firstRun": 49751446960,
+    "firstNextBrowser": {
+      "passed": 105,
+      "failed": 1,
+      "error": "apiRequestContext.get: read ECONNRESET",
+      "test": "[mobile] server HTML includes primary heading and noindex; GET /customer-portals",
+      "cause": "HOLD_TRANSIENT_TRANSPORT_FAILURE"
+    },
+    "latestNextRun": 49752160228,
+    "latestViteRun": 49752159737,
+    "nextUnit": 20,
+    "nextBrowser": 106,
+    "viteUnit": 5,
+    "viteBrowser": 20,
+    "total": 151,
+    "latestStatus": "PASS",
+    "note": "First failure preserved, subsequent unmodified application full suite passed; no confirmed application defect or proven infrastructure cause."
+  },
+  "gates": {
+    "functional": "PASS_LATEST_151_OF_151_FIRST_TRANSPORT_FAILURE_PRESERVED",
+    "protectedPNG": "PASS_HISTORICAL_HASH_32_OF_32",
+    "cpu": "PASS_12_PROFILES",
+    "trace": "PASS_11_OF_11_WINDOW_MATCHES",
+    "heap": "PASS_24_SNAPSHOT_INTEGRITY",
+    "retainerPaths": "PASS_SCOPED_1200_PATHS_NOT_DOMINATORS",
+    "isolatedDependency": "PASS_AUDIT_ZERO",
+    "mainDependency": "HOLD_NOT_AUTHORIZED",
+    "tbt": "HOLD",
+    "hydrationDuration": "HOLD",
+    "memoryLeakCertification": "HOLD",
+    "fullWCAG": "HOLD",
+    "originalParity": "HOLD",
+    "deployment": "NOT_RUN",
+    "v9": "NOT_STARTED"
+  }
 }

@@ -1,0 +1,37 @@
+{
+  "run": 49751447038,
+  "artifact": 16977390472,
+  "sha256": "5737ddb428bc2f41892ce8edff27a2927bc5ce8147d2c792d5b7255d8b2f2c5c",
+  "advisory": "GHSA-7mvr-c777-76hp",
+  "baseline": {
+    "version": "1.55.0",
+    "auditExit": 1,
+    "highEntries": 2
+  },
+  "isolated": {
+    "version": "1.55.1",
+    "auditExit": 0,
+    "productionAuditExit": 0,
+    "reportedVulnerabilities": 0,
+    "installedPackages": [
+      "@playwright/test",
+      "playwright",
+      "playwright-core"
+    ],
+    "changedLockPackageEntries": [
+      "",
+      "node_modules/@playwright/test",
+      "node_modules/playwright",
+      "node_modules/playwright-core"
+    ],
+    "installScripts": false,
+    "browserDownloaded": false
+  },
+  "mainLockSha256": "6963a22d253d1cdc8149fbd8387f784ad373743571c393c3957240566a1a5cb7",
+  "mainLockGitBlob": "a13d05c7f656fc1458455b1c9d71cccec21bddb6",
+  "mainLockChanged": false,
+  "mainUpgrade": "NOT_AUTHORIZED",
+  "status": "PASS_ISOLATED_AUDIT__MAIN_DEPENDENCY_REMEDIATION_HOLD",
+  "browserRegression": "NOT_RUN_HOLD",
+  "scope": "Registry audit at execution time, not comprehensive security guarantee. Candidate lock archived only; no application or browser update."
+}
