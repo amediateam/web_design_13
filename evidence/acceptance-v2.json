@@ -23,8 +23,30 @@
     "implementationCommit": "e3abb7808d18a3aa7bf08719f32b2464cb3b549c",
     "run": 49716669470,
     "build": "PASS",
-    "unit": "PASS",
-    "browser": "PENDING_FINAL_LOGS"
+    "unit": {
+      "pass": 5,
+      "fail": 0
+    },
+    "browser": {
+      "status": "PASS",
+      "pass": 28,
+      "fail": 0,
+      "skipped": 0,
+      "flaky": 0
+    },
+    "resolved": {
+      "next": "16.5.2",
+      "react": "19.3.1",
+      "reactDom": "19.3.1"
+    },
+    "bundler": "Turbopack",
+    "compileMs": 1909,
+    "manifestUserRoutes": 8,
+    "artifact": 16962596440,
+    "zipSha256": "3a1732ca29fcf00ef354488980f1f4856adab06d320eb9e1ac4aacbda0a5aa29",
+    "lockfileSha256": "6963a22d253d1cdc8149fbd8387f784ad373743571c393c3957240566a1a5cb7",
+    "lockfileStatus": "CI_ARTIFACT_NOT_COMMITTED",
+    "localAcceptance": "PASS"
   },
   "original": {
     "moduleGraph": "HOLD",
@@ -34,5 +56,6 @@
     "api": "HOLD",
     "yearlyPrice": "HOLD"
   },
-  "deployment": "NOT_RUN"
+  "deployment": "NOT_RUN",
+  "v2Status": "LOCAL_PASS_ORIGINAL_PARITY_HOLD"
 }
