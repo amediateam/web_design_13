@@ -1,0 +1,379 @@
+{
+  "sourceArtifact": 16964851210,
+  "sourceRegistry": "evidence/v41-measured/final/h1-geometry-registry.json",
+  "scope": "Archived endpoint geometry; no fresh original observations",
+  "rows": [
+    {
+      "path": "/",
+      "viewport": "desktop",
+      "original": {
+        "x": 336,
+        "y": 176,
+        "w": 768,
+        "h": 205.171875
+      },
+      "local": {
+        "x": 336,
+        "y": 217.921875,
+        "w": 768,
+        "h": 205.171875
+      },
+      "delta": {
+        "x": 0,
+        "y": 41.921875,
+        "w": 0,
+        "h": 0
+      },
+      "exactGeometry": false
+    },
+    {
+      "path": "/customer-portals",
+      "viewport": "desktop",
+      "original": {
+        "x": 336,
+        "y": 208,
+        "w": 768,
+        "h": 128
+      },
+      "local": {
+        "x": 164,
+        "y": 248.9375,
+        "w": 540,
+        "h": 192
+      },
+      "delta": {
+        "x": -172,
+        "y": 40.9375,
+        "w": -228,
+        "h": 64
+      },
+      "exactGeometry": false
+    },
+    {
+      "path": "/internal-tools",
+      "viewport": "desktop",
+      "original": {
+        "x": 336,
+        "y": 208,
+        "w": 768,
+        "h": 192
+      },
+      "local": {
+        "x": 164,
+        "y": 227.734375,
+        "w": 540,
+        "h": 192
+      },
+      "delta": {
+        "x": -172,
+        "y": 19.734375,
+        "w": -228,
+        "h": 0
+      },
+      "exactGeometry": false
+    },
+    {
+      "path": "/partner-apps",
+      "viewport": "desktop",
+      "original": {
+        "x": 336,
+        "y": 208,
+        "w": 768,
+        "h": 192
+      },
+      "local": {
+        "x": 164,
+        "y": 217.921875,
+        "w": 540,
+        "h": 256
+      },
+      "delta": {
+        "x": -172,
+        "y": 9.921875,
+        "w": -228,
+        "h": 64
+      },
+      "exactGeometry": false
+    },
+    {
+      "path": "/pricing",
+      "viewport": "desktop",
+      "original": {
+        "x": 120,
+        "y": 160,
+        "w": 1200,
+        "h": 53.1875
+      },
+      "local": {
+        "x": 164,
+        "y": 217.921875,
+        "w": 900,
+        "h": 53.1875
+      },
+      "delta": {
+        "x": 44,
+        "y": 57.921875,
+        "w": -300,
+        "h": 0
+      },
+      "exactGeometry": false
+    },
+    {
+      "path": "/airtable",
+      "viewport": "desktop",
+      "original": {
+        "x": 336,
+        "y": 208,
+        "w": 768,
+        "h": 192
+      },
+      "local": {
+        "x": 164,
+        "y": 477.4375,
+        "w": 540,
+        "h": 192
+      },
+      "delta": {
+        "x": -172,
+        "y": 269.4375,
+        "w": -228,
+        "h": 0
+      },
+      "exactGeometry": false
+    },
+    {
+      "path": "/google-sheets",
+      "viewport": "desktop",
+      "original": {
+        "x": 336,
+        "y": 208,
+        "w": 768,
+        "h": 128
+      },
+      "local": {
+        "x": 164,
+        "y": 477.4375,
+        "w": 540,
+        "h": 192
+      },
+      "delta": {
+        "x": -172,
+        "y": 269.4375,
+        "w": -228,
+        "h": 64
+      },
+      "exactGeometry": false
+    },
+    {
+      "path": "/data-sources",
+      "viewport": "desktop",
+      "original": {
+        "x": 336,
+        "y": 208,
+        "w": 768,
+        "h": 192
+      },
+      "local": {
+        "x": 164,
+        "y": 254.40625,
+        "w": 540,
+        "h": 192
+      },
+      "delta": {
+        "x": -172,
+        "y": 46.40625,
+        "w": -228,
+        "h": 0
+      },
+      "exactGeometry": false
+    },
+    {
+      "path": "/",
+      "viewport": "mobile",
+      "original": {
+        "x": 24,
+        "y": 160,
+        "w": 342,
+        "h": 227.96875
+      },
+      "local": {
+        "x": 24,
+        "y": 204.40625,
+        "w": 342,
+        "h": 227.96875
+      },
+      "delta": {
+        "x": 0,
+        "y": 44.40625,
+        "w": 0,
+        "h": 0
+      },
+      "exactGeometry": false
+    },
+    {
+      "path": "/customer-portals",
+      "viewport": "mobile",
+      "original": {
+        "x": 24,
+        "y": 192,
+        "w": 342,
+        "h": 124.78125
+      },
+      "local": {
+        "x": 24,
+        "y": 192,
+        "w": 342,
+        "h": 124.78125
+      },
+      "delta": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "exactGeometry": true
+    },
+    {
+      "path": "/internal-tools",
+      "viewport": "mobile",
+      "original": {
+        "x": 24,
+        "y": 192,
+        "w": 342,
+        "h": 166.375
+      },
+      "local": {
+        "x": 24,
+        "y": 192,
+        "w": 342,
+        "h": 124.78125
+      },
+      "delta": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": -41.59375
+      },
+      "exactGeometry": false
+    },
+    {
+      "path": "/partner-apps",
+      "viewport": "mobile",
+      "original": {
+        "x": 24,
+        "y": 192,
+        "w": 342,
+        "h": 166.375
+      },
+      "local": {
+        "x": 24,
+        "y": 192,
+        "w": 342,
+        "h": 166.375
+      },
+      "delta": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "exactGeometry": true
+    },
+    {
+      "path": "/pricing",
+      "viewport": "mobile",
+      "original": {
+        "x": 24,
+        "y": 144,
+        "w": 342,
+        "h": 34.1875
+      },
+      "local": {
+        "x": 24,
+        "y": 204.40625,
+        "w": 342,
+        "h": 34.1875
+      },
+      "delta": {
+        "x": 0,
+        "y": 60.40625,
+        "w": 0,
+        "h": 0
+      },
+      "exactGeometry": false
+    },
+    {
+      "path": "/airtable",
+      "viewport": "mobile",
+      "original": {
+        "x": 24,
+        "y": 192,
+        "w": 342,
+        "h": 124.78125
+      },
+      "local": {
+        "x": 24,
+        "y": 192,
+        "w": 342,
+        "h": 124.78125
+      },
+      "delta": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "exactGeometry": true
+    },
+    {
+      "path": "/google-sheets",
+      "viewport": "mobile",
+      "original": {
+        "x": 24,
+        "y": 192,
+        "w": 342,
+        "h": 166.375
+      },
+      "local": {
+        "x": 24,
+        "y": 192,
+        "w": 342,
+        "h": 166.375
+      },
+      "delta": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "exactGeometry": true
+    },
+    {
+      "path": "/data-sources",
+      "viewport": "mobile",
+      "original": {
+        "x": 24,
+        "y": 192,
+        "w": 342,
+        "h": 166.375
+      },
+      "local": {
+        "x": 24,
+        "y": 192,
+        "w": 342,
+        "h": 124.78125
+      },
+      "delta": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": -41.59375
+      },
+      "exactGeometry": false
+    }
+  ],
+  "exact": 4,
+  "mobileExact": 4,
+  "desktopExact": 0,
+  "originalIntermediateWidths": "HOLD"
+}

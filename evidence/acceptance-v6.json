@@ -5,9 +5,42 @@
   "h1Matches": 48,
   "mae": 0.12526204442820832,
   "originalRequests": 0,
-  "matrix": "PENDING_CI",
+  "matrix": {
+    "run": 49730696496,
+    "status": "PENDING_FINAL_ARTIFACT_INSPECTION",
+    "plannedProfiles": 168,
+    "plannedScreenshots": 56
+  },
   "originalResponsiveParity": "HOLD",
   "deviceCertification": "HOLD",
   "deployment": "NOT_RUN",
-  "v7": "NOT_STARTED"
+  "v7": "NOT_STARTED",
+  "functional": {
+    "status": "PASS",
+    "testedCommit": "a3ef23542e783a89c5ba0f83cf486d8cc260fa9b",
+    "nextUnit": 19,
+    "nextBrowser": 90,
+    "viteUnit": 5,
+    "viteBrowser": 20,
+    "total": 134,
+    "runs": [
+      49730696335,
+      49730696353
+    ]
+  },
+  "archivedGeometry": {
+    "status": "OBSERVED_ENDPOINTS_ONLY",
+    "pairs": 16,
+    "exactGeometry": 4,
+    "originalIntermediateWidths": "HOLD",
+    "file": "evidence/v6-archived-endpoints.json"
+  },
+  "preservation": {
+    "baselineFiles": 196,
+    "identical": 196,
+    "deleted": 0,
+    "lockBlob": "a13d05c7f656fc1458455b1c9d71cccec21bddb6",
+    "viteChanges": 0
+  },
+  "stageStatus": "FUNCTIONAL_PASS_MATRIX_ACCEPTANCE_PENDING"
 }
