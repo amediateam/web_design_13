@@ -1,0 +1,152 @@
+name: V8.4 secure Playwright migration
+on:
+  push:
+    branches: [recovery/v84-secure-playwright]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  candidate:
+    if: contains(github.event.head_commit.message, '[v84-run]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [regression, lighthouse, security]
+    env:
+      PLAYWRIGHT_BROWSERS_PATH: ${{ runner.temp }}/v84-browser
+      NODE_TLS_REJECT_UNAUTHORIZED: '1'
+      PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Secure provisioning and package integrity
+        run: |
+          mkdir -p audit-output/v84 historical/v84-old
+          test "$(sha256sum apps/next/package-lock.json | cut -d' ' -f1)" = b8fe9dfde3db14d7c8189bc00c236d80713ba7d9b8088a13a3b8c513d308edee
+          test "$(npm config get strict-ssl)" = true
+          test "${NODE_TLS_REJECT_UNAUTHORIZED:-1}" != 0
+          npm pack playwright-core@1.55.0 --ignore-scripts --pack-destination historical/v84-old
+          tar -xOf historical/v84-old/playwright-core-1.55.0.tgz package/browsers.json > historical/v84-old/browsers.json
+          (cd apps/next && npm ci --ignore-scripts --no-audit --no-fund)
+          (cd apps/next && npx --no-install playwright install --with-deps chromium) 2>&1 | tee audit-output/v84/install.log
+          (cd apps/next && node scripts/v84-browser-integrity.mjs)
+      - name: Audit dependency candidate
+        if: matrix.mode == 'security'
+        run: |
+          set +e
+          (cd apps/next && npm audit --json) > audit-output/v84/npm-audit.json
+          echo $? > audit-output/v84/npm-audit.exit
+          (cd apps/next && npm audit --omit=dev --json) > audit-output/v84/npm-audit-production.json
+          echo $? > audit-output/v84/npm-audit-production.exit
+          npm install --ignore-scripts --no-audit --no-fund
+          npm audit --json > audit-output/v84/vite-audit.json
+          echo $? > audit-output/v84/vite-audit.exit
+          exit 0
+      - name: Build and test Vite
+        if: matrix.mode == 'regression'
+        run: |
+          npm install --ignore-scripts --no-audit --no-fund
+          npm test
+          npm run build
+          npm run test:browser
+      - name: Build Next
+        if: matrix.mode != 'security'
+        working-directory: apps/next
+        run: npm test && npm run build
+      - if: matrix.mode == 'regression'
+        uses: actions/download-artifact@v4
+        with:
+          name: v4-design-evidence
+          run-id: 49718528343
+          github-token: ${{ github.token }}
+          path: historical/v4
+      - if: matrix.mode == 'regression'
+        uses: actions/download-artifact@v4
+        with:
+          name: v41-final-evidence
+          run-id: 49721648963
+          github-token: ${{ github.token }}
+          path: historical/v41
+      - if: matrix.mode == 'regression'
+        uses: actions/download-artifact@v4
+        with:
+          name: v7-visual-evidence
+          run-id: 49732432998
+          github-token: ${{ github.token }}
+          path: historical/v7
+      - if: matrix.mode == 'regression'
+        uses: actions/download-artifact@v4
+        with:
+          name: v71-renderer-evidence
+          run-id: 49742908235
+          github-token: ${{ github.token }}
+          path: historical/v71-first
+      - if: matrix.mode == 'regression'
+        uses: actions/download-artifact@v4
+        with:
+          name: v6-responsive-evidence
+          run-id: 49730696496
+          github-token: ${{ github.token }}
+          path: historical/v6
+      - if: matrix.mode == 'regression'
+        uses: actions/download-artifact@v4
+        with:
+          name: v71-retest-evidence
+          run-id: 49743439959
+          github-token: ${{ github.token }}
+          path: historical/v71-matrix
+      - if: matrix.mode == 'lighthouse'
+        uses: actions/download-artifact@v4
+        with:
+          name: v8-hardening-evidence
+          run-id: 49746330740
+          github-token: ${{ github.token }}
+          path: historical/v8-first
+      - name: Restore isolated Lighthouse tools
+        if: matrix.mode == 'lighthouse'
+        run: |
+          mkdir -p historical/audit-tools
+          cp historical/v8-first/historical/audit-tools/package-lock.json historical/audit-tools/
+          node -e 'const fs=require("node:fs"),p="historical/audit-tools/",l=JSON.parse(fs.readFileSync(p+"package-lock.json"));fs.writeFileSync(p+"package.json",JSON.stringify({...l.packages[""],private:true}))'
+          npm ci --prefix historical/audit-tools --ignore-scripts --no-audit --no-fund
+      - name: Full browser suite
+        if: matrix.mode == 'regression'
+        working-directory: apps/next
+        run: npm run test:browser
+      - name: Both renderer matrices and protected replay
+        if: matrix.mode == 'regression'
+        working-directory: apps/next
+        run: |
+          npm run start -- --hostname 127.0.0.1 --port 4173 >/tmp/v84.log 2>&1 &
+          trap 'kill $! 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do if curl -fsS http://127.0.0.1:4173/ >/dev/null; then break; fi; sleep 1; done
+          node scripts/v5-replay.mjs
+          node scripts/v8-candidate-replay.mjs
+          node scripts/v84-default-matrix.mjs
+          node scripts/v71-matrix.mjs
+          cd ../..
+          node scripts/v84-accept.mjs
+      - name: Three independent Lighthouse trials for each route and renderer
+        if: matrix.mode == 'lighthouse'
+        working-directory: apps/next
+        run: |
+          npm run start -- --hostname 127.0.0.1 --port 4173 >/tmp/v84-lh.log 2>&1 &
+          trap 'kill $! 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do if curl -fsS http://127.0.0.1:4173/ >/dev/null; then break; fi; sleep 1; done
+          node scripts/v84-lighthouse.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v84-${{ matrix.mode }}-evidence
+          path: |
+            audit-output/v84/
+            audit-output/v5/
+            audit-output/v8-candidate/
+            audit-output/v6/
+            audit-output/v71-matrix/
+            apps/next/test-results/
+            test-results/

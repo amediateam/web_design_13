@@ -1,0 +1,25 @@
+{
+  "baseline": "a16889de8fabcd1d1c770c2bc953f3f4b8da4e87",
+  "branch": "recovery/v84-secure-playwright",
+  "status": "PENDING_ISOLATED_CI",
+  "authorization": "CONDITIONAL_AFTER_ACCEPTANCE",
+  "candidateVersion": "1.55.1",
+  "protected": {
+    "tests": 151,
+    "png": 32,
+    "h1": 96,
+    "geometry": 1680,
+    "adaptive": 45,
+    "snapshots": 36,
+    "nodes": 2518089,
+    "edges": 11215916,
+    "defaultMAE": 0.12526204442820832,
+    "candidateMAE": 0.12000284883896437
+  },
+  "baselineLockSHA256": "6963a22d253d1cdc8149fbd8387f784ad373743571c393c3957240566a1a5cb7",
+  "candidateLockSHA256": "b8fe9dfde3db14d7c8189bc00c236d80713ba7d9b8088a13a3b8c513d308edee",
+  "mainIntegration": "NOT_RUN",
+  "originalRequests": 0,
+  "deployment": "NOT_RUN",
+  "v9": "NOT_STARTED"
+}

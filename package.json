@@ -19,7 +19,7 @@
   "devDependencies": {
     "vite": "6.3.6",
     "@vitejs/plugin-react": "4.7.0",
-    "@playwright/test": "1.55.0"
+    "@playwright/test": "1.55.1"
   },
   "engines": {
     "node": ">=22"
