@@ -1,0 +1,253 @@
+{
+  "run": 49749358948,
+  "artifact": 16975128521,
+  "sha256": "680f237380d7f8a4485754b616e02bfb00c151fb34f27f1e26dd732b10546238",
+  "summarySha256": "652079775ef0bbcd8bf51e6a327a7c5da1a3d58f28271082012bd499643c0bfb",
+  "reports": 18,
+  "independentlyChecked": 18,
+  "version": "12.6.0",
+  "scope": "Three fresh Lighthouse measurements per route and build; simulated mobile, not field CWV. Combined remediation candidate vs V8; prefetch isolated in third build; no separate causal attribution of all bundled fixes.",
+  "groups": [
+    {
+      "route": "/",
+      "variant": "V8",
+      "tbt": [
+        84,
+        51,
+        53
+      ],
+      "lcp": [
+        2103.0845,
+        2060.3379,
+        2062.5013
+      ],
+      "bytes": 170876,
+      "bootupMedian": 230.89,
+      "mainThreadMedian": 488.5,
+      "network": {
+        "js": 152684,
+        "css": 3282,
+        "html": 5699,
+        "fetch": 8440,
+        "icon": 771
+      },
+      "headingOrderPass": 0,
+      "favicon200": 0,
+      "nav": [
+        101,
+        92,
+        100
+      ],
+      "rscPrefetch": 4,
+      "medians": {
+        "tbt": 53,
+        "lcp": 2062.5013,
+        "navigation": 100
+      }
+    },
+    {
+      "route": "/",
+      "variant": "V8.1",
+      "tbt": [
+        55,
+        53,
+        48
+      ],
+      "lcp": [
+        2073.4502,
+        2061.9402,
+        2057.0595
+      ],
+      "bytes": 167144,
+      "bootupMedian": 246.52,
+      "mainThreadMedian": 478.77,
+      "network": {
+        "js": 148785,
+        "css": 2837,
+        "html": 5873,
+        "fetch": 8636,
+        "icon": 1013
+      },
+      "headingOrderPass": 3,
+      "favicon200": 3,
+      "nav": [
+        87,
+        96,
+        96
+      ],
+      "rscPrefetch": 4,
+      "medians": {
+        "tbt": 53,
+        "lcp": 2061.9402,
+        "navigation": 96
+      }
+    },
+    {
+      "route": "/",
+      "variant": "PREFETCH_OFF",
+      "tbt": [
+        56,
+        51,
+        53
+      ],
+      "lcp": [
+        2074.8991,
+        2065.1072,
+        2064.3443
+      ],
+      "bytes": 156935,
+      "bootupMedian": 195.91,
+      "mainThreadMedian": 436,
+      "network": {
+        "js": 147214,
+        "css": 2837,
+        "html": 5871,
+        "fetch": 0,
+        "icon": 1013
+      },
+      "headingOrderPass": 3,
+      "favicon200": 3,
+      "nav": [
+        875,
+        864,
+        851
+      ],
+      "rscPrefetch": 0,
+      "medians": {
+        "tbt": 53,
+        "lcp": 2065.1072,
+        "navigation": 864
+      }
+    },
+    {
+      "route": "/lab/center-stack/airtable",
+      "variant": "V8",
+      "tbt": [
+        70,
+        56,
+        41
+      ],
+      "lcp": [
+        2080.4613,
+        2064.1532,
+        2051.5971
+      ],
+      "bytes": 169161,
+      "bootupMedian": 196.42,
+      "mainThreadMedian": 463.2,
+      "network": {
+        "js": 151062,
+        "css": 3282,
+        "html": 5219,
+        "fetch": 8827,
+        "icon": 771
+      },
+      "headingOrderPass": 0,
+      "favicon200": 0,
+      "nav": [
+        88,
+        108,
+        90
+      ],
+      "rscPrefetch": 4,
+      "medians": {
+        "tbt": 56,
+        "lcp": 2064.1532,
+        "navigation": 90
+      }
+    },
+    {
+      "route": "/lab/center-stack/airtable",
+      "variant": "V8.1",
+      "tbt": [
+        60,
+        39,
+        52
+      ],
+      "lcp": [
+        2073.8138,
+        2048.1885,
+        2063.8275
+      ],
+      "bytes": 165863,
+      "bootupMedian": 203.43,
+      "mainThreadMedian": 467.76,
+      "network": {
+        "js": 147609,
+        "css": 2837,
+        "html": 5380,
+        "fetch": 9024,
+        "icon": 1013
+      },
+      "headingOrderPass": 3,
+      "favicon200": 3,
+      "nav": [
+        96,
+        86,
+        85
+      ],
+      "rscPrefetch": 4,
+      "medians": {
+        "tbt": 52,
+        "lcp": 2063.8275,
+        "navigation": 86
+      }
+    },
+    {
+      "route": "/lab/center-stack/airtable",
+      "variant": "PREFETCH_OFF",
+      "tbt": [
+        54,
+        54,
+        50
+      ],
+      "lcp": [
+        1509.3099,
+        2062.5399,
+        2058.2453
+      ],
+      "bytes": 156791,
+      "bootupMedian": 196.36,
+      "mainThreadMedian": 403.92,
+      "network": {
+        "js": 147562,
+        "css": 2837,
+        "html": 5379,
+        "fetch": 0,
+        "icon": 1013
+      },
+      "headingOrderPass": 3,
+      "favicon200": 3,
+      "nav": [
+        107,
+        117,
+        97
+      ],
+      "rscPrefetch": 0,
+      "medians": {
+        "tbt": 54,
+        "lcp": 2058.2453,
+        "navigation": 107
+      }
+    }
+  ],
+  "clsZero": 18,
+  "runtimeErrors": 0,
+  "sharedLargestChunks": [
+    {
+      "file": "2r5mcnuwuqmrz.js",
+      "bytes": 234757
+    },
+    {
+      "file": "1cjjgoqyuobrw.js",
+      "bytes": 191240
+    }
+  ],
+  "findings": {
+    "transfer": "PASS: Home -3732 B, Airtable -3298 B vs same-run V8; all three repeats",
+    "tbt": "HOLD: 53→53 and 56→52 ms vs same-run baseline, historical V7.1 target 24/26 not restored",
+    "prefetch": "REJECTED default: median Home navigation 96→864ms; leave normal prefetch",
+    "longTasks": "Largest tasks attributed to unchanged 234757/191240 byte shared chunks; exact internal function and hydration causal identity HOLD",
+    "fieldCWV": "HOLD"
+  }
+}

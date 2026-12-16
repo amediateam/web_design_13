@@ -1,0 +1,93 @@
+{
+  "run": 49749358948,
+  "artifact": 16976600121,
+  "sha256": "2e0a61e6c58656ce09321be6246ceb9d08b8bafb10d7528221a6dbcd13d2fe63",
+  "registryHashes": {
+    "a11y": "54642c1277dfc660063fb6d5d1cfccaac479e90ab35552ecbceeedfad2cbf782",
+    "contrast": "bff84f9f5111b994593f644cbf9995979d1bdaa8d085bf7a7aaef33a27a68fd9",
+    "fault": "0e9edbaf5f06ee0c23f3099bf4bdc401b094bd11541b64c060ac12891f4231ed",
+    "memory": "5bc1b1da28cb6ade296c53720836092b6cc764b69b0b3b988be84ceaabe2fedf",
+    "navigation": "859f8410d9831c02e576a95c2f5130fcf25737a2f20da405dcad463f61c89080",
+    "npmAudit": "75571c6db3e722cdd41f5a24fcae0639e5f9870e0216712e32c17b9916540b8b"
+  },
+  "a11y": {
+    "profiles": 64,
+    "baselineProfiles": 32,
+    "candidateProfiles": 32,
+    "headingOrderFailProfilesBefore": 28,
+    "headingOrderFailProfilesAfter": 0,
+    "candidateViolationsSelectedRules": 0,
+    "contrastNodesBefore": 44,
+    "contrastNodesAfter": 44,
+    "review": {
+      "selector": ".dots[aria-hidden=true]",
+      "text": "● ● ●",
+      "fg": [
+        154,
+        169,
+        158
+      ],
+      "bg": [
+        242,
+        245,
+        241
+      ],
+      "ratio": 2.236541546488722,
+      "classification": "Decorative, no meaning or operation; exempt from meaningful text/nontext contrast requirement in inspected context. Raw axe incomplete observations preserved.",
+      "status": "PASS_SCOPED_MANUAL_REVIEW"
+    },
+    "fullWCAG": "HOLD"
+  },
+  "memory": {
+    "sessions": 6,
+    "cyclesPerSession": 60,
+    "totalCycles": 360,
+    "baselineDeltas": [
+      1587952,
+      1588524,
+      1547072
+    ],
+    "candidateDeltas": [
+      1548048,
+      1547012,
+      1546960
+    ],
+    "baselineLate": [
+      111332,
+      112152,
+      115832
+    ],
+    "candidateLate": [
+      113812,
+      111824,
+      111684
+    ],
+    "medianBefore": 1587952,
+    "medianAfter": 1547012,
+    "lateMedianBefore": 112152,
+    "lateMedianAfter": 111824,
+    "leakCertification": "HOLD_POSITIVE_LATE_GROWTH_NO_LONG_DURATION_PROOF"
+  },
+  "segmentFault": {
+    "isolatedTrials": 3,
+    "fallbackPass": 3,
+    "resetPass": 3
+  },
+  "dependencyAudit": {
+    "bothExitCodes": 1,
+    "highPackageEntries": 2,
+    "uniqueAdvisories": 1,
+    "advisory": "GHSA-7mvr-c777-76hp",
+    "affected": [
+      "playwright@1.55.0",
+      "@playwright/test@1.55.0"
+    ],
+    "lockClassification": "devOptional true; both full and omit=dev audits flagged",
+    "otherReportedAdvisories": 0,
+    "fix": "Audit suggests upgrade; fixed Playwright >=1.55.1 according to report; version selection and browser install integrity revalidation separately required",
+    "status": "HOLD_LOCKFILE_PRESERVATION",
+    "lockChanged": false
+  },
+  "originalRequests": 0,
+  "blockedExternal": 0
+}

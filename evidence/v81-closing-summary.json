@@ -1,0 +1,88 @@
+{
+  "run": 49750428982,
+  "artifact": 16975612975,
+  "sha256": "74d4750e8854bbf67345b31367fc855dfc84521a93cd762c8c39651f6891ec77",
+  "registryHashes": {
+    "bundles": "86bd97f92350c1645bd0b467d891ceb6e86627cff3e81f251aae05b746ccd2b0",
+    "readiness": "60376a0e023be05056e98e3ad0b855a0705e73c469a3eb0f1871c4523b5bcbdf",
+    "headers": "c35fd8cd75d17ec9e465a08025c569cf07c917055149a4860febf35d34823b1a",
+    "rootFault": "f379fa3ec215a56c7ca900f8d3d7700dfe1944055eef5b42832f047f0f0c642f",
+    "summary": "80300d530762b5e4aa39803d4269510c041e118b56487db1e071accfc8fe89b9"
+  },
+  "readiness": {
+    "trials": 12,
+    "firstAttemptPass": 12,
+    "errors": 0,
+    "homeBefore": [
+      101.9,
+      73,
+      62.2
+    ],
+    "homeAfter": [
+      72,
+      84.6,
+      61.6
+    ],
+    "pricingBefore": [
+      98.6,
+      65.9,
+      57.8
+    ],
+    "pricingAfter": [
+      94.6,
+      64.9,
+      64
+    ],
+    "medianHome": [
+      73,
+      72
+    ],
+    "medianPricing": [
+      65.9,
+      64.9
+    ],
+    "scope": "Early DOMContentLoaded-to-successful-action proxy. No React-specific performance marks; exact hydration duration HOLD."
+  },
+  "headers": {
+    "records": 58,
+    "candidateNonstatic": 19,
+    "fullPolicyPass": 19,
+    "candidateStatic": 10,
+    "nosniffPass": 10,
+    "staticDocumentOnlyHeadersAbsent": 10,
+    "unexpected404": 0,
+    "expectedMissing404": 1,
+    "icon200": 1
+  },
+  "bundles": {
+    "baseline": {
+      "js": 616058,
+      "css": 7639,
+      "files": 17,
+      "maps": 0
+    },
+    "candidate": {
+      "js": 616735,
+      "css": 7639,
+      "files": 17,
+      "maps": 0
+    },
+    "sharedByContentHash": 13,
+    "largestUnchangedBytes": 425997,
+    "deltaJS": 677,
+    "manifests": [
+      "build-manifest.json",
+      "server/app-paths-manifest.json",
+      "app-path-routes-manifest.json"
+    ],
+    "exactModuleAttribution": "HOLD"
+  },
+  "rootFault": {
+    "isolatedTrials": 3,
+    "fallbackPass": 3,
+    "resetPass": 3,
+    "errors": 0
+  },
+  "originalRequests": 0,
+  "blockedExternal": 0
+}
