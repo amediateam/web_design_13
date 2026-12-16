@@ -22,10 +22,48 @@
     "originalFrames": 90,
     "firstAttemptRequests": 151,
     "retestRequests": 160,
-    "stop": "REQUEST_BUDGET"
+    "stop": "REQUEST_BUDGET",
+    "totalRequests": 311,
+    "originalObservedActions": 15,
+    "localObservedActions": 25,
+    "unresolvedActions": 2,
+    "originalReducedMotion": "HOLD_BUDGET"
   },
-  "motionIntegration": "PENDING_FINAL_CI",
+  "motionIntegration": {
+    "status": "PASS_SCOPED_CONTROL_TRANSITIONS",
+    "testedCommit": "68ef7deaa7e0f40a8b18e68cf6f0222e8c726f6c",
+    "run": 49725600372,
+    "artifact": 16966570713,
+    "artifactSha256": "3921c83826411f707b0dc278cb040f8a5b9c8abda7583603b6f0116b702b160d",
+    "nextUnit": 16,
+    "nextBrowser": 80,
+    "viteUnit": 5,
+    "viteBrowser": 20,
+    "total": 121,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0,
+    "visualReplay": 16,
+    "h1Matches": 48,
+    "mae": 0.12526204442820832,
+    "originalRequests": 0,
+    "regressionRuns": [
+      49725600167,
+      49725600231
+    ]
+  },
   "originalMotion": "HOLD",
   "deployment": "NOT_RUN",
-  "v6": "NOT_STARTED"
+  "v6": "NOT_STARTED",
+  "originalHolds": [
+    "Original animation target mapping and keyframes",
+    "Header padding trajectory",
+    "Scroll engine and exact easing",
+    "Original FAQ control and interaction",
+    "Mobile menu closing",
+    "Original reduced-motion behavior",
+    "Full dynamic and visual parity",
+    "Original source/module identity"
+  ],
+  "stageStatus": "PASS_LOCAL_AND_SCOPED_MOTION__ORIGINAL_RUNTIME_PARITY_HOLD"
 }

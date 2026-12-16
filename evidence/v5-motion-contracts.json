@@ -19,7 +19,7 @@
           "border-color"
         ]
       },
-      "status": "IMPLEMENTED_PENDING_CI",
+      "status": "PASS_LOCAL_SAMPLED_CSS_CONTRACT",
       "limits": "No original transform, panel or per-frame parity claimed"
     },
     {
@@ -38,7 +38,7 @@
           "border-color"
         ]
       },
-      "status": "IMPLEMENTED_PENDING_CI",
+      "status": "PASS_LOCAL_SAMPLED_CSS_CONTRACT",
       "limits": "Preserve immediate price text update; no counter animation inferred"
     },
     {
@@ -57,7 +57,7 @@
         ],
         "hover": "existing local ink"
       },
-      "status": "IMPLEMENTED_PENDING_CI",
+      "status": "PASS_LOCAL_SAMPLED_CSS_CONTRACT",
       "limits": "Independent local palette, retain visible focus"
     },
     {
@@ -103,5 +103,7 @@
       "local": "disable scoped transitions, retain states",
       "status": "LOCAL_ACCESSIBILITY_ORIGINAL_HOLD"
     }
-  ]
+  ],
+  "finalAcceptanceRun": 49725600372,
+  "originalExactMotionParity": "HOLD"
 }

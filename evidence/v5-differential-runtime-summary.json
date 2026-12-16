@@ -1,0 +1,50 @@
+{
+  "sourceArtifact": 16966116540,
+  "scope": "Sampled original vs previous local states; not final per-frame visual equality",
+  "records": [
+    {
+      "action": "Home pointer tabs",
+      "contexts": [
+        "desktop",
+        "mobile"
+      ],
+      "status": "PASS_SAMPLED_SELECTED_STATE",
+      "detail": "ordinal 1 then 2 selected by first post-action sample"
+    },
+    {
+      "action": "Pricing Yearly/Monthly",
+      "status": "PASS_SAMPLED_PRICE_AND_PRESSED_STATE",
+      "detail": "59/149/290 then 79/179/349, pressed state switches; first post-action sample"
+    },
+    {
+      "action": "Home key",
+      "status": "DIFFERENCE_RETAIN_LOCAL_ACCESSIBILITY",
+      "detail": "original retains tab 2 and scrolls top; local selects first tab"
+    },
+    {
+      "action": "Navigation hover/focus",
+      "status": "OBSERVED_SCOPED_CSS_CONTRACT",
+      "detail": "original nav color change and focus outline; independent local colors and focus retained"
+    },
+    {
+      "action": "Mobile menu open",
+      "status": "OBSERVED_OPEN_ONLY",
+      "detail": "visible nav count 0 to 1; exact layout and closing HOLD"
+    },
+    {
+      "action": "FAQ",
+      "status": "HOLD_NATIVE_CONTROL_NOT_FOUND"
+    },
+    {
+      "action": "Scroll",
+      "status": "HOLD_ENGINE",
+      "detail": "multi-sample original scroll position differs from immediate local scroll"
+    },
+    {
+      "action": "Original reduced motion",
+      "status": "HOLD_REQUEST_BUDGET"
+    }
+  ],
+  "finalLocalMotionTests": 6,
+  "exactTimelineParity": "HOLD"
+}
