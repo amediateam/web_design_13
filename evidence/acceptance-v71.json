@@ -14,7 +14,7 @@
     "prefix": "/lab/center-stack",
     "default": "canonical",
     "scope": "solution hero >=851px",
-    "status": "PENDING_TARGETED_RASTER_AND_FULL_MATRIX"
+    "status": "IMPLEMENTED_OPT_IN__PASS_FUNCTIONAL_RESPONSIVE_AND_STRICT_MAE__EXACT_ARCHIVE_REPLAY_HOLD"
   },
   "originalRequests": 0,
   "originalParity": "HOLD",
@@ -63,5 +63,85 @@
     ],
     "rootCause": "HOLD_NO_CONFIRMED_APPLICATION_DEFECT"
   },
-  "stageStatus": "PENDING_RETEST"
+  "stageStatus": "PASS_OPT_IN_FUNCTIONAL_RESPONSIVE_STRICT_MAE__EXACT_ARCHIVE_REPLAY_AND_ORIGINAL_PARITY_HOLD",
+  "functional": {
+    "status": "PASS",
+    "testedCommit": "b1f2d379604d9fbba1a3802bec91e9356006ddba",
+    "nextUnit": 20,
+    "nextBrowser": 96,
+    "viteUnit": 5,
+    "viteBrowser": 20,
+    "total": 141,
+    "runs": [
+      49742908128,
+      49742908042
+    ],
+    "unexpected": 0,
+    "flaky": 0,
+    "skipped": 0
+  },
+  "retest": {
+    "status": "PARTIAL_ACCEPTANCE",
+    "run": 49743439959,
+    "artifact": 16972823209,
+    "archiveSha256": "20e1837593cfdcc7754d3614e02ef65304ce89e654091afa6b2cacd012b0a0f0",
+    "testedCommit": "71d3fa5ab63c5fee22d54a2dd1f1e8aa1f6f7d17",
+    "measuredCommit": "6e632f637b2544565ee5e97062178c98718bce72",
+    "independentScreenHashAndDimensionChecks": 56,
+    "independentTargetedPNGAndMAEChecks": 6,
+    "repeatProductionHashMatches": 6,
+    "repeatArchiveHashMatches": 0,
+    "firstRun": 49742908235,
+    "firstArtifact": 16973297374,
+    "initialCandidateExact": 14,
+    "targetedExact": 0,
+    "targetedTrials": 6,
+    "defaultExact": 16,
+    "strictDesktopGates": 6,
+    "candidateH1": 48,
+    "originalStrict": true,
+    "retestStrict": true,
+    "repeatExact": false,
+    "initialCandidateMAE": 0.12000284883896437,
+    "geometryRecords": 168,
+    "geometryChecks": 1680,
+    "geometryFailures": [],
+    "interactionChecks": 45,
+    "interactionFailures": [],
+    "unchangedScreens": 38,
+    "unchangedScreenFailures": [],
+    "screenHashes": 56,
+    "matrixPass": true,
+    "originalRequests": 0,
+    "accessibility": {
+      "enabledTouchControlObservations": 723,
+      "smallTargets": 415,
+      "smallNonLinks": 0,
+      "fullCompliance": "HOLD"
+    }
+  },
+  "candidateMAE": 0.12000284883896437,
+  "preservation": {
+    "historicalFiles": 226,
+    "identicalAtImplementation": 218,
+    "modifiedForScopedRouting": 8,
+    "deleted": 0,
+    "priorEvidenceFiles": 93,
+    "priorEvidenceIdentical": 93,
+    "lockBlob": "a13d05c7f656fc1458455b1c9d71cccec21bddb6",
+    "viteChanges": 0,
+    "defaultProtectedPNG": 16,
+    "unchangedCandidateMatrixPNG": 38
+  },
+  "exactCandidateReplay": {
+    "status": "HOLD_TWO_ARCHIVED_REFERENCE_DIFFERENCES",
+    "exactPairs": 14,
+    "total": 16,
+    "repeatedProductionMatches": 6,
+    "repeatedArchiveMatches": 0,
+    "discrepancyPixels": 3,
+    "thresholdRelaxed": false,
+    "rootCause": "HOLD; archived stray pixels coincide with prior layout raster in other variant captures; stale incremental paint is a plausible hypothesis, not independently established",
+    "productionHashStable": true
+  }
 }

@@ -4,8 +4,8 @@
   "rows": [
     {
       "roi": "original-header",
-      "baseline": 0.15627,
-      "candidate": 0.15627,
+      "baseline": 0.15627008862529923,
+      "candidate": 0.15627008862529923,
       "improved": 0,
       "worse": 0,
       "pairs": 6,
@@ -13,8 +13,8 @@
     },
     {
       "roi": "original-nav",
-      "baseline": 0.129422,
-      "candidate": 0.129422,
+      "baseline": 0.12942187044776887,
+      "candidate": 0.12942187044776887,
       "improved": 0,
       "worse": 0,
       "pairs": 6,
@@ -22,8 +22,8 @@
     },
     {
       "roi": "original-h1",
-      "baseline": 0.228642,
-      "candidate": 0.239686,
+      "baseline": 0.22864215364181453,
+      "candidate": 0.2396862649652116,
       "improved": 3,
       "worse": 3,
       "pairs": 6,
@@ -31,8 +31,8 @@
     },
     {
       "roi": "original-p",
-      "baseline": 0.114893,
-      "candidate": 0.138845,
+      "baseline": 0.11489300848544548,
+      "candidate": 0.13884542777224848,
       "improved": 1,
       "worse": 5,
       "pairs": 6,
@@ -40,8 +40,8 @@
     },
     {
       "roi": "local-cta-0",
-      "baseline": 0.598821,
-      "candidate": 0.084537,
+      "baseline": 0.5988210395269219,
+      "candidate": 0.08453659241474366,
       "improved": 6,
       "worse": 0,
       "pairs": 6,
@@ -49,8 +49,8 @@
     },
     {
       "roi": "local-demo-0",
-      "baseline": 0.124143,
-      "candidate": 0.13171,
+      "baseline": 0.12414299532833308,
+      "candidate": 0.1317100536906799,
       "improved": 1,
       "worse": 5,
       "pairs": 6,
@@ -101,7 +101,35 @@
       0.0484,
       0.0078
     ],
-    "exactCardMapping": "HOLD"
+    "exactCardMapping": "HOLD",
+    "mobileH1": {
+      "original": {
+        "x": 24,
+        "y": 144,
+        "w": 342,
+        "h": 34.1875
+      },
+      "local": {
+        "x": 24,
+        "y": 204.40625,
+        "w": 342,
+        "h": 34.1875
+      }
+    },
+    "mobileHeader": {
+      "original": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 76
+      },
+      "local": {
+        "x": 0,
+        "y": 54.03125,
+        "w": 390,
+        "h": 78.984375
+      }
+    }
   },
   "notes": [
     "Header includes intentionally retained independent reconstruction notice above local header; no attempt to remove",
@@ -109,5 +137,11 @@
     "Original H1 and paragraph ROI worsen on average despite global MAE gain",
     "Original fonts and exact line wrapping HOLD",
     "Pricing controls retained; no new pricing visual change"
-  ]
+  ],
+  "typography": {
+    "originalComputedStack": "\"PP Mori\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+    "localStack": "system-ui fallback",
+    "fontIdentity": "HOLD",
+    "exactWrapping": "HOLD"
+  }
 }
