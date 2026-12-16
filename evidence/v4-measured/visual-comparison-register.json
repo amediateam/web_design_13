@@ -1,0 +1,258 @@
+[
+  {
+    "path": "/",
+    "viewport": "desktop",
+    "localFile": "screens/desktop-home-local.png",
+    "originalFile": "screens/desktop-home-original.png",
+    "metrics": {
+      "width": 1440,
+      "height": 900,
+      "mae": 0.1252096364883402,
+      "changedPixels": 1232845,
+      "pixelCount": 1296000
+    },
+    "sectionCountGap": 1,
+    "documentHeightDelta": -1413,
+    "status": "MEASURED_NOT_PARITY"
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "desktop",
+    "localFile": "screens/desktop-customer-portals-local.png",
+    "originalFile": "screens/desktop-customer-portals-original.png",
+    "metrics": {
+      "width": 1440,
+      "height": 900,
+      "mae": 0.1229936607358993,
+      "changedPixels": 1267501,
+      "pixelCount": 1296000
+    },
+    "sectionCountGap": 1,
+    "documentHeightDelta": -2253,
+    "status": "MEASURED_NOT_PARITY"
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "desktop",
+    "localFile": "screens/desktop-internal-tools-local.png",
+    "originalFile": "screens/desktop-internal-tools-original.png",
+    "metrics": {
+      "width": 1440,
+      "height": 900,
+      "mae": 0.12308139473896554,
+      "changedPixels": 1296000,
+      "pixelCount": 1296000
+    },
+    "sectionCountGap": 1,
+    "documentHeightDelta": -2168,
+    "status": "MEASURED_NOT_PARITY"
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "desktop",
+    "localFile": "screens/desktop-partner-apps-local.png",
+    "originalFile": "screens/desktop-partner-apps-original.png",
+    "metrics": {
+      "width": 1440,
+      "height": 900,
+      "mae": 0.1278548000887598,
+      "changedPixels": 1296000,
+      "pixelCount": 1296000
+    },
+    "sectionCountGap": 1,
+    "documentHeightDelta": -2224,
+    "status": "MEASURED_NOT_PARITY"
+  },
+  {
+    "path": "/pricing",
+    "viewport": "desktop",
+    "localFile": "screens/desktop-pricing-local.png",
+    "originalFile": "screens/desktop-pricing-original.png",
+    "metrics": {
+      "width": 1440,
+      "height": 900,
+      "mae": 0.05863192628903413,
+      "changedPixels": 961789,
+      "pixelCount": 1296000
+    },
+    "sectionCountGap": 1,
+    "documentHeightDelta": -1669,
+    "status": "MEASURED_NOT_PARITY"
+  },
+  {
+    "path": "/airtable",
+    "viewport": "desktop",
+    "localFile": "screens/desktop-airtable-local.png",
+    "originalFile": "screens/desktop-airtable-original.png",
+    "metrics": {
+      "width": 1440,
+      "height": 900,
+      "mae": 0.12209647280722989,
+      "changedPixels": 1218139,
+      "pixelCount": 1296000
+    },
+    "sectionCountGap": 1,
+    "documentHeightDelta": -2628,
+    "status": "MEASURED_NOT_PARITY"
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "desktop",
+    "localFile": "screens/desktop-google-sheets-local.png",
+    "originalFile": "screens/desktop-google-sheets-original.png",
+    "metrics": {
+      "width": 1440,
+      "height": 900,
+      "mae": 0.12312080004841443,
+      "changedPixels": 1196226,
+      "pixelCount": 1296000
+    },
+    "sectionCountGap": 1,
+    "documentHeightDelta": -1854,
+    "status": "MEASURED_NOT_PARITY"
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "desktop",
+    "localFile": "screens/desktop-data-sources-local.png",
+    "originalFile": "screens/desktop-data-sources-original.png",
+    "metrics": {
+      "width": 1440,
+      "height": 900,
+      "mae": 0.1251769385943678,
+      "changedPixels": 1296000,
+      "pixelCount": 1296000
+    },
+    "sectionCountGap": 1,
+    "documentHeightDelta": -2282,
+    "status": "MEASURED_NOT_PARITY"
+  },
+  {
+    "path": "/",
+    "viewport": "mobile",
+    "localFile": "screens/mobile-home-local.png",
+    "originalFile": "screens/mobile-home-original.png",
+    "metrics": {
+      "width": 390,
+      "height": 844,
+      "mae": 0.16258864513115975,
+      "changedPixels": 329160,
+      "pixelCount": 329160
+    },
+    "sectionCountGap": 1,
+    "documentHeightDelta": -3202,
+    "status": "MEASURED_NOT_PARITY"
+  },
+  {
+    "path": "/customer-portals",
+    "viewport": "mobile",
+    "localFile": "screens/mobile-customer-portals-local.png",
+    "originalFile": "screens/mobile-customer-portals-original.png",
+    "metrics": {
+      "width": 390,
+      "height": 844,
+      "mae": 0.15245835507614153,
+      "changedPixels": 267542,
+      "pixelCount": 329160
+    },
+    "sectionCountGap": 1,
+    "documentHeightDelta": -4346,
+    "status": "MEASURED_NOT_PARITY"
+  },
+  {
+    "path": "/internal-tools",
+    "viewport": "mobile",
+    "localFile": "screens/mobile-internal-tools-local.png",
+    "originalFile": "screens/mobile-internal-tools-original.png",
+    "metrics": {
+      "width": 390,
+      "height": 844,
+      "mae": 0.1540407271589318,
+      "changedPixels": 276165,
+      "pixelCount": 329160
+    },
+    "sectionCountGap": 1,
+    "documentHeightDelta": -4327,
+    "status": "MEASURED_NOT_PARITY"
+  },
+  {
+    "path": "/partner-apps",
+    "viewport": "mobile",
+    "localFile": "screens/mobile-partner-apps-local.png",
+    "originalFile": "screens/mobile-partner-apps-original.png",
+    "metrics": {
+      "width": 390,
+      "height": 844,
+      "mae": 0.15933476538020724,
+      "changedPixels": 277266,
+      "pixelCount": 329160
+    },
+    "sectionCountGap": 1,
+    "documentHeightDelta": -4579,
+    "status": "MEASURED_NOT_PARITY"
+  },
+  {
+    "path": "/pricing",
+    "viewport": "mobile",
+    "localFile": "screens/mobile-pricing-local.png",
+    "originalFile": "screens/mobile-pricing-original.png",
+    "metrics": {
+      "width": 390,
+      "height": 844,
+      "mae": 0.0815420833541826,
+      "changedPixels": 206349,
+      "pixelCount": 329160
+    },
+    "sectionCountGap": 1,
+    "documentHeightDelta": -3703,
+    "status": "MEASURED_NOT_PARITY"
+  },
+  {
+    "path": "/airtable",
+    "viewport": "mobile",
+    "localFile": "screens/mobile-airtable-local.png",
+    "originalFile": "screens/mobile-airtable-original.png",
+    "metrics": {
+      "width": 390,
+      "height": 844,
+      "mae": 0.1535486328042782,
+      "changedPixels": 293175,
+      "pixelCount": 329160
+    },
+    "sectionCountGap": 1,
+    "documentHeightDelta": -5676,
+    "status": "MEASURED_NOT_PARITY"
+  },
+  {
+    "path": "/google-sheets",
+    "viewport": "mobile",
+    "localFile": "screens/mobile-google-sheets-local.png",
+    "originalFile": "screens/mobile-google-sheets-original.png",
+    "metrics": {
+      "width": 390,
+      "height": 844,
+      "mae": 0.1554343518101533,
+      "changedPixels": 298891,
+      "pixelCount": 329160
+    },
+    "sectionCountGap": 1,
+    "documentHeightDelta": -4526,
+    "status": "MEASURED_NOT_PARITY"
+  },
+  {
+    "path": "/data-sources",
+    "viewport": "mobile",
+    "localFile": "screens/mobile-data-sources-local.png",
+    "originalFile": "screens/mobile-data-sources-original.png",
+    "metrics": {
+      "width": 390,
+      "height": 844,
+      "mae": 0.15638808867412157,
+      "changedPixels": 294127,
+      "pixelCount": 329160
+    },
+    "sectionCountGap": 1,
+    "documentHeightDelta": -4901,
+    "status": "MEASURED_NOT_PARITY"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "method": "Chromium rendered DOM, desktop/mobile, same viewport, local vs public; no third-party requests, fonts may differ; not source reconstruction",
+  "profiles": 32,
+  "localProfiles": 16,
+  "originalProfiles": 16,
+  "pairs": 16,
+  "pricingStates": 3,
+  "stop": null,
+  "errors": [],
+  "originalParity": "HOLD"
+}

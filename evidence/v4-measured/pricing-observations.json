@@ -1,0 +1,155 @@
+[
+  {
+    "period": "initial",
+    "prices": [
+      {
+        "amount": "$79",
+        "contexts": [
+          {
+            "text": "$79 /mo",
+            "headings": []
+          },
+          {
+            "text": "Starter For small teams just getting started. Starts at $79 /mo per month, billed monthly 1 app 10,000 records Unlimited external users 1 collaborator seat Record permissions Community support Start free trial 30-day free trial · no credit card required",
+            "headings": [
+              "Starter"
+            ]
+          }
+        ]
+      },
+      {
+        "amount": "$179",
+        "contexts": [
+          {
+            "text": "$179 /mo",
+            "headings": []
+          },
+          {
+            "text": "Plus For growing teams running real processes. Starts at $179 /mo per month, billed monthly Everything in Starter, and 3 apps Unlimited records 3 collaborator seats Record permissions Kanban & inbox views Comments & notifications Chat support Start free trial 30-day free trial · no credit card required",
+            "headings": [
+              "Plus"
+            ]
+          }
+        ]
+      },
+      {
+        "amount": "$349",
+        "contexts": [
+          {
+            "text": "$349 /mo",
+            "headings": []
+          },
+          {
+            "text": "BEST VALUE Pro For larger teams with advanced needs. Starts at $349 /mo per month, billed monthly Everything in Plus, and Unlimited apps Unlimited records 10+ collaborator seats Roles & advanced permissions Kanban & inbox views Custom CSS Custom domain Chat support Start free trial 30-day free trial · no credit card required",
+            "headings": [
+              "Pro"
+            ]
+          }
+        ]
+      }
+    ],
+    "urlUnchanged": true
+  },
+  {
+    "period": "Yearly",
+    "prices": [
+      {
+        "amount": "$59",
+        "contexts": [
+          {
+            "text": "$59 /mo",
+            "headings": []
+          },
+          {
+            "text": "Starter For small teams just getting started. Starts at $59 /mo per month, billed yearly 1 app 10,000 records Unlimited external users 1 collaborator seat Record permissions Community support Start free trial 30-day free trial · no credit card required",
+            "headings": [
+              "Starter"
+            ]
+          }
+        ]
+      },
+      {
+        "amount": "$149",
+        "contexts": [
+          {
+            "text": "$149 /mo",
+            "headings": []
+          },
+          {
+            "text": "Plus For growing teams running real processes. Starts at $149 /mo per month, billed yearly Everything in Starter, and 3 apps Unlimited records 3 collaborator seats Record permissions Kanban & inbox views Comments & notifications Chat support Start free trial 30-day free trial · no credit card required",
+            "headings": [
+              "Plus"
+            ]
+          }
+        ]
+      },
+      {
+        "amount": "$290",
+        "contexts": [
+          {
+            "text": "$290 /mo",
+            "headings": []
+          },
+          {
+            "text": "BEST VALUE Pro For larger teams with advanced needs. Starts at $290 /mo per month, billed yearly Everything in Plus, and Unlimited apps Unlimited records 10+ collaborator seats Roles & advanced permissions Kanban & inbox views Custom CSS Custom domain Chat support Start free trial 30-day free trial · no credit card required",
+            "headings": [
+              "Pro"
+            ]
+          }
+        ]
+      }
+    ],
+    "urlUnchanged": true
+  },
+  {
+    "period": "Monthly",
+    "prices": [
+      {
+        "amount": "$79",
+        "contexts": [
+          {
+            "text": "$79 /mo",
+            "headings": []
+          },
+          {
+            "text": "Starter For small teams just getting started. Starts at $79 /mo per month, billed monthly 1 app 10,000 records Unlimited external users 1 collaborator seat Record permissions Community support Start free trial 30-day free trial · no credit card required",
+            "headings": [
+              "Starter"
+            ]
+          }
+        ]
+      },
+      {
+        "amount": "$179",
+        "contexts": [
+          {
+            "text": "$179 /mo",
+            "headings": []
+          },
+          {
+            "text": "Plus For growing teams running real processes. Starts at $179 /mo per month, billed monthly Everything in Starter, and 3 apps Unlimited records 3 collaborator seats Record permissions Kanban & inbox views Comments & notifications Chat support Start free trial 30-day free trial · no credit card required",
+            "headings": [
+              "Plus"
+            ]
+          }
+        ]
+      },
+      {
+        "amount": "$349",
+        "contexts": [
+          {
+            "text": "$349 /mo",
+            "headings": []
+          },
+          {
+            "text": "BEST VALUE Pro For larger teams with advanced needs. Starts at $349 /mo per month, billed monthly Everything in Plus, and Unlimited apps Unlimited records 10+ collaborator seats Roles & advanced permissions Kanban & inbox views Custom CSS Custom domain Chat support Start free trial 30-day free trial · no credit card required",
+            "headings": [
+              "Pro"
+            ]
+          }
+        ]
+      }
+    ],
+    "urlUnchanged": true
+  }
+]
