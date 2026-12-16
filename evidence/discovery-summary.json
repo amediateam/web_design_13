@@ -1,0 +1,93 @@
+{
+  "runId": 49716084959,
+  "artifactId": 16961114130,
+  "commit": "1cba42d9cf3585a81e3a3b8535071ccefe533177",
+  "requests": 30,
+  "http200": 20,
+  "http404": 10,
+  "html200": 8,
+  "htmlBytes": 1077409,
+  "scriptBytes": 624865,
+  "framework": "Next.js signals on all eight pages; Turbopack-named runtime asset",
+  "mapsVerified": 0,
+  "unit": {
+    "pass": 5,
+    "fail": 0
+  },
+  "build": "PASS",
+  "browser": "BLOCKED_UNSUPPORTED_UBUNTU_26_04",
+  "sourceAudit": "PASS_BOUNDED_DISCOVERY",
+  "chunks": [
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/0lr72eghii3x2.js",
+      "bytes": 5600,
+      "http": 200,
+      "mapHttp": 404,
+      "moduleIdentity": "HOLD"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/2b29-a9qs47jb.js",
+      "bytes": 29236,
+      "http": 200,
+      "mapHttp": 404,
+      "moduleIdentity": "HOLD"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/3nq4zu2upabtu.js",
+      "bytes": 229049,
+      "http": 200,
+      "mapHttp": 404,
+      "moduleIdentity": "HOLD"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/3cnuwom3i6us1.js",
+      "bytes": 169895,
+      "http": 200,
+      "mapHttp": 404,
+      "moduleIdentity": "HOLD"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+      "bytes": 9974,
+      "http": 200,
+      "mapHttp": 404,
+      "moduleIdentity": "HOLD"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/3rbea9-187so9.js",
+      "bytes": 13995,
+      "http": 200,
+      "mapHttp": 404,
+      "moduleIdentity": "HOLD"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/17jpd2d-trcaj.js",
+      "bytes": 16380,
+      "http": 200,
+      "mapHttp": 404,
+      "moduleIdentity": "HOLD"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/2xk2-849l7th8.js",
+      "bytes": 33522,
+      "http": 200,
+      "mapHttp": 404,
+      "moduleIdentity": "HOLD"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "bytes": 112594,
+      "http": 200,
+      "mapHttp": 404,
+      "moduleIdentity": "HOLD"
+    },
+    {
+      "url": "https://www.stackerhq.com/_next/static/chunks/34kfukjlfan9a.js",
+      "bytes": 4620,
+      "http": 200,
+      "mapHttp": 404,
+      "moduleIdentity": "HOLD"
+    }
+  ],
+  "hashEvidence": "See original discovery.json in artifact 16961114130"
+}
